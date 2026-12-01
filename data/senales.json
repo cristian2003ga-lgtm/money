@@ -1,272 +1,284 @@
 {
-  "actualizado": "2026-11-27T21:56:17Z",
+  "actualizado": "2026-12-01T03:47:33Z",
   "demo": false,
-  "resumen_mercado": "El mercado muestra un buen ánimo tras el Black Friday con alzas impulsadas por el consumo y la tecnología. Sin embargo, persisten tensiones geopolíticas y dudas sobre los altos costos en infraestructura de inteligencia artificial.",
+  "resumen_mercado": "El mercado muestra un leve rebote técnico impulsado por las grandes tecnológicas, aunque persiste la cautela tras un noviembre negativo. La atención de la semana se centra en audiencias regulatorias en EE. UU. y datos macroeconómicos. En el plano geopolítico y de materias primas, persisten tensiones en Medio Oriente sin un impacto desbordado en los precios.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
-      "simbolo": "SPY",
-      "nombre": "ETF S&P 500",
-      "precio": 728.32,
-      "cambio_pct": 1.62,
-      "senal": "COMPRAR",
-      "confianza": 75,
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet (Google)",
+      "precio": 295.16,
+      "cambio_pct": 7.35,
+      "senal": "MANTENER",
+      "confianza": 60,
       "razones": [
-        "El mercado general muestra un fuerte repunte tras el Black Friday.",
-        "Buen cierre de semana para los principales índices bursátiles."
+        "El fuerte salto de 7.35% ya descontó las noticias favorables del día.",
+        "Comprar tras un alza tan abrupta en un solo día eleva el riesgo de corrección inmediata."
       ],
       "riesgos": [
-        "Riesgos macroeconómicos globales como tensiones geopolíticas y petróleo."
+        "Recortes en financiamiento de energía de proyectos de infraestructura y toma de utilidades."
       ],
       "noticias": [
         {
-          "titulo": "Stock Market Today: Markets Off to a Strong Black Friday Start",
+          "titulo": "Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=5b1c67c57bf857b213429b4149e45abe6fa1a35440baf83821650461d5d1e4d0",
-          "fecha": "2026-11-27T15:03:13Z"
+          "url": "https://finnhub.io/api/news?id=62b06dcb5742da26db5e14025ec1c688a8a6410978e916f8eba7e47af7ccbd0e",
+          "fecha": "2026-11-30T22:10:22Z"
         },
         {
-          "titulo": "Pre-Markets Up Ahead of Shortened Trading Session",
+          "titulo": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a4097e73b39547900fc525f59d343e26948fa740ad63129eb3344da62a9db01c",
-          "fecha": "2026-11-27T14:14:00Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "TSLA",
-      "nombre": "Tesla",
-      "precio": 400,
-      "cambio_pct": 5.22,
-      "senal": "COMPRAR",
-      "confianza": 70,
-      "razones": [
-        "Cierra su mejor semana en 18 meses con un fuerte incremento de precio.",
-        "Avanza en planes de expansión y adquisición de tecnología."
-      ],
-      "riesgos": [
-        "Es una acción históricamente muy volátil con correcciones rápidas."
-      ],
-      "noticias": [
-        {
-          "titulo": "TSLA Stock Clocks Best Week In 18 Months: Tesla Reportedly Eyes Buying German Toolmaker Amid Cybercab, Optimus Scaling Plans",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ca84633dd52240b00db7b72a75d92570875cda4eec12ac7da9ffc80aa5298d64",
-          "fecha": "2026-11-27T19:55:54Z"
-        },
-        {
-          "titulo": "Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=126cc66e9d953c9bb16d9401242ac8190d5d0bd2982e39f54e833a14a4715a66",
-          "fecha": "2026-11-27T19:19:22Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AMZN",
-      "nombre": "Amazon",
-      "precio": 254.12,
-      "cambio_pct": 3.96,
-      "senal": "COMPRAR",
-      "confianza": 65,
-      "razones": [
-        "Fuertes ventas en línea durante Acción de Gracias impulsan el optimismo.",
-        "AWS muestra alta rentabilidad a pesar de las grandes inversiones."
-      ],
-      "riesgos": [
-        "Gastos de capital muy elevados que preocupan a algunos inversionistas."
-      ],
-      "noticias": [
-        {
-          "titulo": "Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=67220fba4fdf78ca107db2fd963b605d7d1d72851bf5de1d0ac28c5cfa22c77e",
-          "fecha": "2026-11-27T19:18:59Z"
-        },
-        {
-          "titulo": "Amazon Stocks Climb 2.96% as Thanksgiving Online Spending Hits $7.1 Billion",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=874e6051410d724886c815fd1c0fdb6b4cbe8bbb5d334d4bed15e7d0e222b358",
-          "fecha": "2026-11-27T19:09:08Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "META",
-      "nombre": "Meta",
-      "precio": 628.96,
-      "cambio_pct": 3.13,
-      "senal": "COMPRAR",
-      "confianza": 65,
-      "razones": [
-        "El uso de herramientas de IA para compras navideñas atrae buen impulso.",
-        "Buen desempeño en la sesión con un alza superior al 3%."
-      ],
-      "riesgos": [
-        "Riesgos regulatorios estrictos sobre IA en Europa y Australia."
-      ],
-      "noticias": [
-        {
-          "titulo": "Don't have time to shop Black Friday? AI will do it for you",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d9916236f0f3c255d8ae29d8f0c317ca7691690e33eea4891cff4ec337716931",
-          "fecha": "2026-11-27T19:18:03Z"
-        },
-        {
-          "titulo": "What Is Meta Platforms (META) Up Against With Australia And EU AI Rules?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b037b9e29cbf5524ff7543f693b7884973d6912b2a0db4b8d19d7eaf03b4242f",
-          "fecha": "2026-11-27T17:11:48Z"
+          "url": "https://finnhub.io/api/news?id=2f97e1d426f74bdc29e8f387ebc128d6703a78a757ed9f1303535bc74d1f5f79",
+          "fecha": "2026-11-30T21:52:38Z"
         }
       ]
     },
     {
       "simbolo": "AAPL",
       "nombre": "Apple",
-      "precio": 358.54,
-      "cambio_pct": 0.83,
+      "precio": 354,
+      "cambio_pct": -1.27,
       "senal": "MANTENER",
-      "confianza": 60,
+      "confianza": 55,
       "razones": [
-        "Se beneficia de ser vista como un refugio frente al comercio de IA.",
-        "Enfrenta nueva competencia en dispositivos inteligentes."
+        "Mantiene alta presencia en fondos de inversión pero sin catalizadores inmediatos de subida.",
+        "El retroceso de 1.27% refleja toma de beneficios en megacapitalizaciones."
       ],
       "riesgos": [
-        "La presión general sobre el sector tecnológico este mes."
+        "Presión sobre valoraciones elevadas frente a otras opciones de crecimiento tecnológico."
       ],
       "noticias": [
         {
-          "titulo": "New $799 smart glasses challenge Apple, but with a major catch",
+          "titulo": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick.",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=df3420d27b98f5d43714b8aae10b4aad058833a88850c06784ee14ab7c50ec45",
-          "fecha": "2026-11-27T17:17:00Z"
+          "url": "https://finnhub.io/api/news?id=a723521305cee898146c4240209e440d98689247fe59b4adef93756b23f50cf7",
+          "fecha": "2026-12-01T00:05:01Z"
         },
         {
-          "titulo": "Apple Stock Isn’t Just an Anti-AI Haven. It’s an All-Purpose Winner.",
+          "titulo": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=82a2afb0830760585c89b97c5dd6a62b95fb7e4ac487ad399956bbc6a3265a4b",
-          "fecha": "2026-11-27T15:18:00Z"
+          "url": "https://finnhub.io/api/news?id=87d3cca067fb451ef8bb14c0a4375d08bd2a1c2839d3a198607029e9919b7bf9",
+          "fecha": "2026-11-30T22:45:14Z"
         }
       ]
     },
     {
-      "simbolo": "NVDA",
-      "nombre": "Nvidia",
-      "precio": 150.49,
-      "cambio_pct": 0.8,
+      "simbolo": "AMZN",
+      "nombre": "Amazon",
+      "precio": 258.74,
+      "cambio_pct": 1.82,
       "senal": "MANTENER",
-      "confianza": 60,
+      "confianza": 55,
       "razones": [
-        "El mercado tecnológico repunta tras una semana positiva.",
-        "Próxima audiencia del CEO Jensen Huang en el Congreso genera expectativa."
+        "Subió 1.82% apoyada por buenas lecturas del consumo en Black Friday y mejoras en AWS.",
+        "El movimiento positivo ya incorporó parte del optimismo navideño."
       ],
       "riesgos": [
-        "Alta volatilidad ante posibles regulaciones o cambios en la demanda de IA."
+        "Posible desaceleración del consumo tras los días de descuentos iniciales."
       ],
       "noticias": [
         {
-          "titulo": "Should You Buy Nvidia Stock Before CEO Jensen Huang Testifies in Front of Congress on Dec. 1 and Dec. 3?",
+          "titulo": "Cohesity Data Protection Technology Helps Extend AWS Backup to On-Premises and Self-Managed Workloads",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6485c9afc0ccda7c8349157b048306d43cc7dfa4db44f087308da73de51263b5",
-          "fecha": "2026-11-27T19:48:09Z"
+          "url": "https://finnhub.io/api/news?id=08d557395dcf462ce2cce80ad1c820fd6873c2d1a9f38f713afce03835d28b02",
+          "fecha": "2026-12-01T01:00:00Z"
         },
         {
-          "titulo": "Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years",
+          "titulo": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=126cc66e9d953c9bb16d9401242ac8190d5d0bd2982e39f54e833a14a4715a66",
-          "fecha": "2026-11-27T19:19:22Z"
+          "url": "https://finnhub.io/api/news?id=0213851760e6c374cae185d1a8b155bb41083da8f57206fdc159692ea4bed2e2",
+          "fecha": "2026-11-30T21:23:00Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "SPY",
+      "nombre": "ETF S&P 500",
+      "precio": 732.92,
+      "cambio_pct": 0.63,
+      "senal": "MANTENER",
+      "confianza": 55,
+      "razones": [
+        "Subida moderada de 0.63% que busca estabilizar las pérdidas de noviembre.",
+        "Existe respaldo en proyecciones de fin de año, pero el mercado espera catalizadores macro."
+      ],
+      "riesgos": [
+        "Incertidumbre ante testimonios corporativos clave en Washington y el informe de empleo semanal."
+      ],
+      "noticias": [
+        {
+          "titulo": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month  — ANT, NVDA, HOOD, BE In Focus",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=048707699622a234a3c35d44d2fb69307ae2de19f8bf1fd7b718e1e2593a0422",
+          "fecha": "2026-11-30T23:49:26Z"
+        },
+        {
+          "titulo": "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027—But How Reliable Are His Calls?",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=35f3191b413bac38d49adc41b8cb933d481ad3e08498259273852c8c324ab680",
+          "fecha": "2026-11-30T22:00:06Z"
+        },
+        {
+          "titulo": "U.S. Stock Futures Build on Last Week’s Tech Recovery; All Eyes on Huang’s Congressional Hearings",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e024bf0e1d8c22ac455ce9353a22e57fc2103902b7e7e92a73629b13bc5fbac8",
+          "fecha": "2026-11-30T21:40:01Z"
         }
       ]
     },
     {
       "simbolo": "MSFT",
       "nombre": "Microsoft",
-      "precio": 492.85,
-      "cambio_pct": 0.6,
+      "precio": 487.2,
+      "cambio_pct": -1.15,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "Superó una interrupción global de servicios mejorando su confiabilidad.",
-        "Se ve afectada indirectamente por preocupaciones sobre la nube y ciberseguridad."
+        "El mercado evalúa pausas y moderación en el ritmo de avance de modelos de IA.",
+        "La acción corrigió 1.15%, sugiriendo una pausa saludable sin quiebre de tendencia."
       ],
       "riesgos": [
-        "Vulnerabilidades en plataformas de nube y altos gastos de capital."
+        "Dudas de corto plazo sobre el retorno del gasto en infraestructura de inteligencia artificial."
       ],
       "noticias": [
         {
-          "titulo": "Microsoft Stocks Rise 0.26% as Code Red Targets One-Hour Outage Recovery",
+          "titulo": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b01b1b43c7fc14689e5ddc05cc999caaff5b4b4626020bab18fff3a3bd53b140",
-          "fecha": "2026-11-27T18:23:20Z"
+          "url": "https://finnhub.io/api/news?id=2735af4a04e384d77d915e995df1f7771838eac24f4e71665028a5642290325c",
+          "fecha": "2026-11-30T22:24:58Z"
         },
         {
-          "titulo": "What Does Alphabet (GOOGL) Need To Prove After The Air Force Cloud Breach?",
+          "titulo": "Is oversupply contributing to rising GPU prices, falling token costs?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=09420bdb8738b20d8df31ee16ba375a402049e78b854c752e3203a8091b3651f",
-          "fecha": "2026-11-27T18:10:25Z"
+          "url": "https://finnhub.io/api/news?id=b2bb51d3c2c10855e296a401b598ed1f67cbe83d8c871038dbf93b7edfd58ece",
+          "fecha": "2026-11-30T22:06:21Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "NVDA",
+      "nombre": "Nvidia",
+      "precio": 152.55,
+      "cambio_pct": 1.37,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "Rebotó 1.37% acompañando la recuperación del sector de semiconductores.",
+        "Hay debate en el mercado sobre la sostenibilidad del rally reciente."
+      ],
+      "riesgos": [
+        "Volatilidad inminente por la comparecencia de su CEO ante el Congreso de EE. UU."
+      ],
+      "noticias": [
+        {
+          "titulo": "Is the Jensen Huang Rally a Dead-Cat Bounce? 3 Industrial Stocks I'd Buy Either Way.",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=81ac80fc346b9e474996e6a3c53fc98c3bf20a13032838e257c1a18e44c80792",
+          "fecha": "2026-12-01T01:20:02Z"
+        },
+        {
+          "titulo": "Silicon Motion Technology (SIMO) Stock May Be A Bargain After AI Leadership News",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=870f32948849219fdc64e2eef728eb78531334b1f320676e1d88bdd815e0f3b9",
+          "fecha": "2026-12-01T01:10:36Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "META",
+      "nombre": "Meta",
+      "precio": 633.47,
+      "cambio_pct": 0.72,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "Movimiento estable (+0.72%) en línea con el promedio del mercado.",
+        "Noticias mixtas sobre el desempeño real de sus herramientas comerciales de IA."
+      ],
+      "riesgos": [
+        "Cuestionamientos sobre el nivel de deuda y gasto operativo en centros de datos."
+      ],
+      "noticias": [
+        {
+          "titulo": "CoreWeave's $4.3 billion loan sends a warning to AI stock investors",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8dc5b822f7be911dae5fa305a75bf04e07d00542bf91ab351736059baf2f74b7",
+          "fecha": "2026-12-01T01:37:00Z"
+        },
+        {
+          "titulo": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test — and Amazon blocked it entirely",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5197e90e9b61351d572aa3ae1a59c9048e3cabd5fd04eb43bcfc239f09335df4",
+          "fecha": "2026-11-30T19:45:00Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "TSLA",
+      "nombre": "Tesla",
+      "precio": 413.73,
+      "cambio_pct": 3.43,
+      "senal": "MANTENER",
+      "confianza": 45,
+      "razones": [
+        "Avanzó 3.43% alimentada por rumores y reportes de una fusión con SpaceX.",
+        "Las opiniones de analistas están fuertemente divididas y el rumor ya generó alzas previas."
+      ],
+      "riesgos": [
+        "Extrema volatilidad si la transacción se desmiente, retrasa o no convence a los inversores."
+      ],
+      "noticias": [
+        {
+          "titulo": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e15661bef30469fc090f4bbc7d679dcab0634cae5f4052134cd8a3dcdb49f078",
+          "fecha": "2026-12-01T01:42:59Z"
+        },
+        {
+          "titulo": "Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d44dcf45423d17f3b31b276644409d89ee9e10ce25f60cdbf585006cb6d1496f",
+          "fecha": "2026-11-30T23:29:06Z"
+        },
+        {
+          "titulo": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=dfd861e3371af28aa3bcd786d90a2a20ba539a6bfc9d6fe0dea673a991b3cc76",
+          "fecha": "2026-11-30T22:49:00Z"
         }
       ]
     },
     {
       "simbolo": "EC",
       "nombre": "Ecopetrol (ADR)",
-      "precio": 13.48,
-      "cambio_pct": 1.13,
+      "precio": 13.57,
+      "cambio_pct": 0.67,
       "senal": "MANTENER",
-      "confianza": 50,
+      "confianza": 40,
       "razones": [
-        "No hay noticias recientes que afecten directamente a la compañía.",
-        "Se mantiene estable a pesar de la volatilidad general."
+        "No presenta noticias corporativas recientes.",
+        "El precio mostró una leve variación positiva del 0.67% en el día."
       ],
       "riesgos": [
-        "Sensibilidad alta al precio internacional del petróleo y la política local."
+        "Alta dependencia de las fluctuaciones del crudo y del panorama político colombiano."
       ],
       "noticias": []
     },
     {
       "simbolo": "CIB",
       "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 84.69,
-      "cambio_pct": 2.43,
+      "precio": 83.83,
+      "cambio_pct": -1.02,
       "senal": "MANTENER",
-      "confianza": 50,
+      "confianza": 40,
       "razones": [
-        "El precio subió levemente hoy sin noticias directas.",
-        "Ausencia de catalizadores fuertes para un movimiento a corto plazo."
+        "Ausencia de hechos noticiosos directos en las últimas horas.",
+        "La caída de 1.02% entra en el rango normal de volatilidad del sector financiero."
       ],
       "riesgos": [
-        "Dependencia de las tasas de interés en Colombia y la tasa de cambio."
+        "Sensibilidad a movimientos en las tasas de interés locales y depreciación del peso."
       ],
       "noticias": []
-    },
-    {
-      "simbolo": "GOOGL",
-      "nombre": "Alphabet (Google)",
-      "precio": 274.96,
-      "cambio_pct": 0.68,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "El repunte tecnológico ayuda, pero enfrenta dudas por altos gastos en IA.",
-        "Involucrada en el incidente de seguridad en la nube del gobierno."
-      ],
-      "riesgos": [
-        "Presión en el flujo de caja libre por inversiones masivas."
-      ],
-      "noticias": [
-        {
-          "titulo": "Alphabet Stocks Move Lower as Record Credit Spreads Shadow AI Spending",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c4f248232a08a6eeada46dedfc8efb6cc06860300056a0f6da493d69ad558f9f",
-          "fecha": "2026-11-27T19:18:39Z"
-        },
-        {
-          "titulo": "What Does Alphabet (GOOGL) Need To Prove After The Air Force Cloud Breach?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=09420bdb8738b20d8df31ee16ba375a402049e78b854c752e3203a8091b3651f",
-          "fecha": "2026-11-27T18:10:25Z"
-        }
-      ]
     }
   ]
 }

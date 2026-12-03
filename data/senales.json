@@ -1,53 +1,59 @@
 {
-  "actualizado": "2026-12-02T11:47:24Z",
+  "actualizado": "2026-12-03T15:50:27Z",
   "demo": false,
-  "resumen_mercado": "El mercado muestra un optimismo moderado impulsado por el rebote en acciones tecnológicas y de chips, a pesar de la preocupación global por tensiones geopolíticas y el incremento en los precios del petróleo. La atención de Wall Street se centra en la defensa del CEO de Nvidia ante el Congreso y el luto por el fallecimiento de Warren Buffett.",
+  "resumen_mercado": "El mercado accionario muestra una tendencia a la baja presionado por temores de ciberseguridad, un desplome en el bitcoin y tensiones geopolíticas globales.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
       "simbolo": "SPY",
       "nombre": "ETF S&P 500",
-      "precio": 739.05,
-      "cambio_pct": 0.84,
-      "senal": "COMPRAR",
-      "confianza": 70,
+      "precio": 735.8,
+      "cambio_pct": -0.41,
+      "senal": "MANTENER",
+      "confianza": 60,
       "razones": [
-        "El mercado general intenta recuperarse tras un noviembre difícil y muestra un tono positivo hoy.",
-        "Los datos de empleo y el impulso del sector tecnológico apoyan una perspectiva moderadamente alcista a corto plazo."
+        "El S&P 500 retrocede ligeramente presionado por la caída del bitcoin y tensiones geopolíticas",
+        "Es mejor esperar a que se estabilice la tendencia general antes de meter nuevo capital"
       ],
       "riesgos": [
-        "Incertidumbre macroeconómica global por tensiones geopolíticas y tasas de interés elevadas."
+        "Incertidumbre macroeconómica global y cambios regulatorios"
       ],
       "noticias": [
         {
-          "titulo": "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\"",
-          "fuente": "ChartMill",
-          "url": "https://finnhub.io/api/news?id=ceb40db30928993028b20af789eca729bc46325640f60e3d3b746da1d4fca65c",
-          "fecha": "2026-12-02T09:21:56Z"
+          "titulo": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=141b3ddec75d24bd656a003a9b1f66d6591f6ba597fc58a39f3a39c3ab76f1f5",
+          "fecha": "2026-12-03T14:04:53Z"
         },
         {
-          "titulo": "Stock Market: Will S&P 500 Open Up or Down Today?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0f09cb1fbfc6e5a65400207601c7911508dcc819067ac66c5af4f0cfd8da7a38",
-          "fecha": "2026-12-02T06:06:01Z"
+          "titulo": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Iran’s Operation Economic Outcast— CRM, SNOW, MSTR in Focus (UPDATED)",
+          "fuente": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=995b9d9707a271280f533b73514bdd1d91ec347a66fbd063e05a15ebd2f6d459",
+          "fecha": "2026-12-03T09:37:45Z"
         }
       ]
     },
     {
       "simbolo": "CIB",
       "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 84.48,
-      "cambio_pct": 0.78,
-      "senal": "COMPRAR",
-      "confianza": 65,
+      "precio": 80.19,
+      "cambio_pct": -2.56,
+      "senal": "MANTENER",
+      "confianza": 50,
       "razones": [
-        "Nueva alianza estratégica con Mastercard para transformar tarjetas en receptores de pagos.",
-        "Buen desempeño acumulado en el año que respalda la confianza de los inversionistas."
+        "Bancolombia cerró la compra de activos logísticos importantes en Bogotá",
+        "El precio baja levemente en línea con la jornada roja"
       ],
       "riesgos": [
-        "Sensibilidad a las decisiones de tasas de interés del Banco de la República y fluctuaciones del peso."
+        "Fluctuaciones en la tasa de cambio y tasas de interés locales"
       ],
       "noticias": [
+        {
+          "titulo": "Logistic Properties of the Americas Closes Largest Asset Sale in Company History",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3e97ec6c1fbf474080ac1aad2058f077b1a97c43b4f541edd63a087d3adb5bec",
+          "fecha": "2026-12-02T21:10:00Z"
+        },
         {
           "titulo": "What Grupo Cibest Holders Got Right",
           "fuente": "Yahoo",
@@ -57,209 +63,228 @@
       ]
     },
     {
-      "simbolo": "GOOGL",
-      "nombre": "Alphabet (Google)",
-      "precio": 299.975,
-      "cambio_pct": 1.63,
-      "senal": "COMPRAR",
-      "confianza": 65,
+      "simbolo": "AAPL",
+      "nombre": "Apple",
+      "precio": 345,
+      "cambio_pct": -1.7,
+      "senal": "MANTENER",
+      "confianza": 50,
       "razones": [
-        "Inversión institucional relevante por parte de Cathie Wood (ARK Invest) comprando acciones recientemente.",
-        "Avances sólidos en infraestructura de IA y alianzas estratégicas en centros de datos."
+        "Apple respalda la encriptación post-cuántica y sus ventas del iPhone Duo van bien",
+        "El precio baja 1.69% en un entorno de cautela en tecnología"
       ],
       "riesgos": [
-        "Vulnerabilidad general ante regulaciones antimonopolio en el sector tecnológico."
+        "Valuación alta comparada con el promedio del mercado"
       ],
       "noticias": [
         {
-          "titulo": "Cathie Wood Just Bought $8 Million of Alphabet",
+          "titulo": "Apple’s iPhone Duo closes in on Samsung’s Fold8 in early sales",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=aa37bdf6c5b416b33445d5a5c9290531e54cfc8ae4c739d44b000d2fa12fa225",
-          "fecha": "2026-12-02T09:16:22Z"
+          "url": "https://finnhub.io/api/news?id=c76533155b2d74dcdcfd291ca15f6bede46537df687c12dbebd7584a51d6a2bd",
+          "fecha": "2026-12-03T13:24:17Z"
         },
         {
-          "titulo": "Deutsche Bank doubles down on SpaceX as Google eyes more compute",
+          "titulo": "How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c1d7c3124166dd31b4232d19bf95b82a4737668cc63db947753c0450dfc3cfc5",
-          "fecha": "2026-12-02T04:33:00Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "META",
-      "nombre": "Meta",
-      "precio": 647.97,
-      "cambio_pct": 2.29,
-      "senal": "COMPRAR",
-      "confianza": 65,
-      "razones": [
-        "Participación destacada en cumbres de comercio conversacional potenciado por inteligencia artificial.",
-        "Buen momento en bolsa con un incremento superior al 2% en la sesión de hoy."
-      ],
-      "riesgos": [
-        "Sostenibilidad del crecimiento en ingresos por publicidad digital frente a nuevos competidores como Reddit."
-      ],
-      "noticias": [
-        {
-          "titulo": "Omnichat and ECCO Explore the Next Era of AI-Powered Conversational Commerce",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1350944a8f91264e04ae89412d0890bd6286ba7fd4d05772119407b8d9a10751",
-          "fecha": "2026-12-02T01:30:00Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "NVDA",
-      "nombre": "Nvidia",
-      "precio": 156.67,
-      "cambio_pct": 2.7,
-      "senal": "COMPRAR",
-      "confianza": 60,
-      "razones": [
-        "El CEO Jensen Huang defendió con éxito su postura ante el Congreso, calmando temores regulatorios inmediatos.",
-        "Las acciones de chips lideran el repunte técnico del Nasdaq con una ganancia diaria cercana al 2.7%."
-      ],
-      "riesgos": [
-        "Escrutinio político continuo sobre restricciones de exportación de chips a China."
-      ],
-      "noticias": [
-        {
-          "titulo": "Trump Says He “Stopped A Market Collapse” By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e531328fbcd5e19b2dd8e5ff0464daea93bb04c1fbcedf7d876b1e46dafa06e3",
-          "fecha": "2026-12-02T09:27:23Z"
-        },
-        {
-          "titulo": "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\"",
-          "fuente": "ChartMill",
-          "url": "https://finnhub.io/api/news?id=ceb40db30928993028b20af789eca729bc46325640f60e3d3b746da1d4fca65c",
-          "fecha": "2026-12-02T09:21:56Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AMZN",
-      "nombre": "Amazon",
-      "precio": 262.48,
-      "cambio_pct": 1.45,
-      "senal": "COMPRAR",
-      "confianza": 60,
-      "razones": [
-        "Nueva alianza con Allegiant Air para integrar internet satelital Amazon Leo en su flota.",
-        "Buenas expectativas de ventas para el último trimestre del año."
-      ],
-      "riesgos": [
-        "Competencia agresiva en el sector de comercio electrónico y servicios en la nube."
-      ],
-      "noticias": [
-        {
-          "titulo": "Fast, Free Wi-Fi Powered by Amazon Leo Is Taking Off on Allegiant Flights Beginning in 2028",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a2d5a734e5d477acb50803c9102012bb6684d5a73a8dd22dd80cd450d9b65dbd",
-          "fecha": "2026-12-02T06:00:00Z"
-        },
-        {
-          "titulo": "Amazon's Holiday Quarter Could Be Its Biggest Ever. Here's Why I'd Buy the Stock Before 2027.",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=5a65b7988b8f375d67ab5a6c156643579ac203407db486cf57cbc1bc0d136320",
-          "fecha": "2026-12-02T05:50:02Z"
+          "url": "https://finnhub.io/api/news?id=5012b10b1d3b98c8ab4e82d1cf900fe84d46fbf83bf4c26100f4580b0d087624",
+          "fecha": "2026-12-03T13:10:50Z"
         }
       ]
     },
     {
       "simbolo": "MSFT",
       "nombre": "Microsoft",
-      "precio": 475.46,
-      "cambio_pct": -2.41,
+      "precio": 466.5,
+      "cambio_pct": -2.11,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "Anuncio de un programa de retiro para empleados que genera incertidumbre a corto plazo.",
-        "Buenas asociaciones en la nube e inteligencia artificial que sostienen el valor a largo plazo."
+        "La demanda por IA sigue fuerte y se beneficia de la alianza ampliada con Snowflake",
+        "El precio retrocede por el sentimiento bajista general"
       ],
       "riesgos": [
-        "Corrección en el precio hoy superior al 2% por asimilación de noticias internas."
+        "Alta presión sobre la valuación por expectativas de flujo de caja"
       ],
       "noticias": [
         {
-          "titulo": "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
+          "titulo": "Snowflake shares rise as revenue beat and AI demand offset earnings miss",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a04165f9a894801c6b7218c0fa0d947256257561ef0af1fe91561bb73f3bb156",
-          "fecha": "2026-12-02T02:13:00Z"
+          "url": "https://finnhub.io/api/news?id=90cbcf64c7fc782194204af6fa78cdb39ab0788edd57cf3ea48a3465a6c73589",
+          "fecha": "2026-12-03T13:50:00Z"
+        },
+        {
+          "titulo": "Can Microsoft (MSFT) Be Undervalued If AI Spending Keeps Rising?",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0764c4a35528e27828170e37db3555e51ad8da73954d5c88516aab00c8a87929",
+          "fecha": "2026-12-03T13:12:24Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AMZN",
+      "nombre": "Amazon",
+      "precio": 258.23,
+      "cambio_pct": -1.62,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "AWS sigue expandiendo sus ingresos con la tecnología de IA",
+        "El precio acompaña la caída moderada del mercado"
+      ],
+      "riesgos": [
+        "Competencia intensa en la nube y el comercio electrónico"
+      ],
+      "noticias": [
+        {
+          "titulo": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=eb663b9dabdb9aaf9a0615970fab2d8e67c448e34072d54a25573b74e6b8d99b",
+          "fecha": "2026-12-03T13:28:12Z"
+        },
+        {
+          "titulo": "What Is Netskope (NTSK) Really Adding With Its New Cloud And AI Security Launch?",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7e18bf130ae4f89498cc271ffb22098b483da1531ae62b4d16137901a880d5e9",
+          "fecha": "2026-12-03T13:15:54Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet (Google)",
+      "precio": 290.78,
+      "cambio_pct": -0.29,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "Avanza en acuerdos para infraestructura de IA",
+        "El precio se mantiene relativamente estable con una caída mínima hoy"
+      ],
+      "riesgos": [
+        "Presión regulatoria y miedos sobre estándares de criptografía"
+      ],
+      "noticias": [
+        {
+          "titulo": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=17a76c0f39e55fbbaf58bca9bde90724a436327175a44647617e559911a5926b",
+          "fecha": "2026-12-03T13:43:20Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "NVDA",
+      "nombre": "Nvidia",
+      "precio": 148.34,
+      "cambio_pct": -2.23,
+      "senal": "MANTENER",
+      "confianza": 45,
+      "razones": [
+        "El CEO se enfrenta a una audiencia en el Senado",
+        "Las acciones han caído con fuerza recientemente a pesar de buenos resultados trimestrales"
+      ],
+      "riesgos": [
+        "Riesgos regulatorios y alta volatilidad en semiconductores"
+      ],
+      "noticias": [
+        {
+          "titulo": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=4feb5c38aed492894b411d2b25f1ebd054c2d0fa69036b286b28d941474a33a7",
+          "fecha": "2026-12-03T13:52:31Z"
+        },
+        {
+          "titulo": "The Gap Between Nvidia and Its Competitors Is Getting Harder to Ignore",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d196cacca6950efcff39f33ab5037061bca8bee0976170f810b46339be3562ab",
+          "fecha": "2026-12-03T13:47:16Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "META",
+      "nombre": "Meta",
+      "precio": 631.82,
+      "cambio_pct": -2.24,
+      "senal": "MANTENER",
+      "confianza": 45,
+      "razones": [
+        "Cierra tratos para rentar chips de IA y optimiza su infraestructura en la nube",
+        "Enfrenta escrutinio regulatorio en la Unión Europea"
+      ],
+      "riesgos": [
+        "Multas y regulaciones más estrictas en Europa"
+      ],
+      "noticias": [
+        {
+          "titulo": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=17a76c0f39e55fbbaf58bca9bde90724a436327175a44647617e559911a5926b",
+          "fecha": "2026-12-03T13:43:20Z"
+        },
+        {
+          "titulo": "Update: Meta Faces EU Scrutiny Over Failure to Address Scam Advertisements",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a47e4a032f01045d4b039d02401bc3e0e5cfa4e810a508e6dfd9e670529c5c09",
+          "fecha": "2026-12-03T12:32:06Z"
         }
       ]
     },
     {
       "simbolo": "EC",
       "nombre": "Ecopetrol (ADR)",
-      "precio": 13.98,
-      "cambio_pct": 3.02,
+      "precio": 13.01,
+      "cambio_pct": -4.83,
       "senal": "MANTENER",
-      "confianza": 50,
+      "confianza": 40,
       "razones": [
-        "El precio subió más de 3% hoy acompañando el salto internacional del petróleo.",
-        "No hay noticias corporativas recientes específicas de Ecopetrol."
+        "El precio cae más de 4% reflejando la debilidad general",
+        "No hay noticias específicas recientes sobre Ecopetrol que justifiquen una compra o venta rápida"
       ],
       "riesgos": [
-        "Alta volatilidad en los precios del petróleo por conflictos geopolíticos en Medio Oriente."
-      ],
-      "noticias": []
-    },
-    {
-      "simbolo": "AAPL",
-      "nombre": "Apple",
-      "precio": 351.19,
-      "cambio_pct": -0.79,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "Las noticias se centran principalmente en homenajes al fallecido inversionista Warren Buffett, sin impacto operativo directo.",
-        "El precio muestra una leve caída que ya refleja la pausa general del mercado."
-      ],
-      "riesgos": [
-        "Sentimiento general negativo tras la pérdida de una figura clave del mercado."
+        "Alta volatilidad en los precios internacionales del petróleo"
       ],
       "noticias": [
         {
-          "titulo": "Warren Buffett dies aged 96, leaving behind a towering legacy in global investing",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=198e98a1b4f582f572796fdea2560b484e948fd585ae995b3a7fb92662e3ca16",
-          "fecha": "2026-12-02T08:13:00Z"
-        },
-        {
-          "titulo": "Investing legend and billionaire philantropist Warren Buffett dies at age 96",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=290b2479eeec963995b4fcfcafb9e4442fbd15d779e37508faee2eac78085ba6",
-          "fecha": "2026-12-02T07:59:47Z"
+          "titulo": "ONEOK shares are trading higher after Jefferies upgraded its rating on the stock from Hold to Buy and raised its price target from $85 to $98.",
+          "fuente": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=a58b5870c2e32f9ad63d126e3c03e095e60c27e823e997cb113b6497191ad173",
+          "fecha": "2026-12-01T13:44:59Z"
         }
       ]
     },
     {
       "simbolo": "TSLA",
       "nombre": "Tesla",
-      "precio": 424.46,
-      "cambio_pct": 2.59,
+      "precio": 424.99,
+      "cambio_pct": 0.09,
       "senal": "MANTENER",
-      "confianza": 45,
+      "confianza": 40,
       "razones": [
-        "Fuertes rumores y conversaciones sobre una posible fusión con SpaceX que generan alta especulación.",
-        "Fondos importantes como ARK están rebalanceando posiciones vendiendo parte de Tesla."
+        "Cancelación de un chip de IA por problemas técnicos y críticas sobre su sistema FSD",
+        "Rumores sobre una posible fusión con SpaceX"
       ],
       "riesgos": [
-        "Acción extremadamente volátil donde la especulación de fusiones puede generar bandazos bruscos en el precio."
+        "Altísima volatilidad y dependencia de la venta de vehículos que genera menos ingresos"
       ],
       "noticias": [
         {
-          "titulo": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+          "titulo": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a45da7798a1f844795b2be5c21047778e256c52a113e186291d4ca714f92f459",
-          "fecha": "2026-12-02T07:07:02Z"
+          "url": "https://finnhub.io/api/news?id=9d4367acb30f2a5518c97b42b205573c006e0258f4f2ce0b98e0f9ab12c679c9",
+          "fecha": "2026-12-03T13:39:14Z"
         },
         {
-          "titulo": "Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock",
+          "titulo": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=65ec874711f6ff4bac0d7b292f55a8b33a2a3da70fd3b6cf6188718569d83eb1",
-          "fecha": "2026-12-02T05:52:31Z"
+          "url": "https://finnhub.io/api/news?id=3daec3da63fff565dc34ff966dcbd24fb15273a878b4c324d7c00d626e54591a",
+          "fecha": "2026-12-03T13:32:40Z"
+        },
+        {
+          "titulo": "Tesla-SpaceX Merger Odds on Kalshi Top 75%. Here's Why Investors Might Love It.",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=34ca5d9481bb0541900ffead5ad869ac52ccc8abb57da1bd260d097f0c97b225",
+          "fecha": "2026-12-03T13:15:02Z"
         }
       ]
     }

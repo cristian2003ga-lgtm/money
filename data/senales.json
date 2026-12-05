@@ -1,29 +1,41 @@
 {
-  "actualizado": "2026-12-04T21:31:40Z",
+  "actualizado": "2026-12-05T03:02:40Z",
   "demo": false,
-  "resumen_mercado": "El mercado accionario estadounidense sufre una caída generalizada debido a temores sobre el sector de inteligencia artificial tras reportes de OpenAI, sumado a una baja en el empleo de EE. UU. y la caída en los precios del petróleo.",
+  "resumen_mercado": "El mercado global muestra nerviosismo y volatilidad arrastrado por tensiones geopolíticas en Medio Oriente y dudas sobre el sector tecnológico. La debilidad en gigantes como Nvidia y las noticias de menores ingresos en firmas de inteligencia artificial generaron caídas generalizadas. Para un inversionista principiante, el panorama exige prudencia y evitar compras apresuradas.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
-      "simbolo": "TSLA",
-      "nombre": "Tesla",
-      "precio": 410.65,
-      "cambio_pct": -3.32,
+      "simbolo": "NVDA",
+      "nombre": "Nvidia",
+      "precio": 138.81,
+      "cambio_pct": -7.81,
       "senal": "VENDER",
-      "confianza": 50,
+      "confianza": 70,
       "razones": [
-        "El precio cae más de 3% en medio de la volatilidad del mercado y oposición a miembros de la junta.",
-        "Las declaraciones sobre criptomonedas distraen la atención del negocio principal."
+        "Retrasó la entrega de su reporte oficial ante la SEC por una investigación interna a su presidente ejecutivo.",
+        "Los problemas de gobernanza y dudas en la alta dirección suelen provocar ventas continuas a corto plazo."
       ],
       "riesgos": [
-        "Alta volatilidad propia de la acción que puede intensificar las pérdidas en días de rojo en el mercado."
+        "Posible rebote técnico si la compañía aclara rápidamente la situación con el regulador."
       ],
       "noticias": [
         {
-          "titulo": "Tesla Stocks Move Lower as One in Four Votes Opposes Chair Denholm",
+          "titulo": "Nvidia delays quarterly report over Huang’s affair",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c01ebcafc27be81a3732b2be68144697ddb0d2dc2c202a09f5de32f323a4d81e",
-          "fecha": "2026-12-04T18:50:59Z"
+          "url": "https://finnhub.io/api/news?id=dafcfc045137d73bc3e110eb67c1afc1462f24ee31897e5a2f3703a52656406a",
+          "fecha": "2026-12-05T01:34:49Z"
+        },
+        {
+          "titulo": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ba6f4af217d9bb919da870490f140ab4ef74a22e7c8f1585e489b6bd07e48c46",
+          "fecha": "2026-12-05T01:34:31Z"
+        },
+        {
+          "titulo": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=aa8f6a552be031bfbaa26ada48304326002be81a05d74c85203e55152f46cd1a",
+          "fecha": "2026-12-05T01:29:08Z"
         }
       ]
     },
@@ -33,26 +45,26 @@
       "precio": 728.08,
       "cambio_pct": -1.5,
       "senal": "MANTENER",
-      "confianza": 60,
+      "confianza": 70,
       "razones": [
-        "El mercado general cae un 1.5% presionado por datos de empleo más flojos y caídas en tecnológicas.",
-        "Ante la incertidumbre general, es mejor esperar antes de tomar posiciones nuevas."
+        "Es un fondo diversificado que funciona mejor manteniendo la posición durante turbulencias.",
+        "La baja de hoy está muy concentrada en el golpe puntual a las grandes empresas de chips."
       ],
       "riesgos": [
-        "Riesgo de una corrección más prolongada si los datos macroeconómicos empeoran."
+        "Que la corrección del sector tecnológico arrastre al resto de la economía estadounidense."
       ],
       "noticias": [
         {
-          "titulo": "Kevin Hassett Says November Jobs Report Doesn’t Signal Weakness: It’s 'What Full Employment Looks Like'",
+          "titulo": "Buying SPY At Once Won 38 Of 47 Dips",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=09768f7958c181e42a516d2b5faf1ef965e19c8d4664aaeafb10302c569b42eb",
-          "fecha": "2026-12-04T16:34:49Z"
+          "url": "https://finnhub.io/api/news?id=22ab7148ad6a5f396626208233840cf58de2759026d90f596a58d790f31bd8c3",
+          "fecha": "2026-12-04T23:36:11Z"
         },
         {
-          "titulo": "S&P 500 Crashes: How Long Until Your Savings Recover?",
+          "titulo": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3563c8d284de95822d261e044f4be5f2bdc72c5e40b7b7d921a741031b6cdc58",
-          "fecha": "2026-12-04T15:25:30Z"
+          "url": "https://finnhub.io/api/news?id=cf3153a64c2245f177d96aea2b918b6be95aed7f2b61a01d7ca654d62aeb87c4",
+          "fecha": "2026-12-04T22:58:08Z"
         }
       ]
     },
@@ -62,20 +74,26 @@
       "precio": 345.87,
       "cambio_pct": -0.28,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 65,
       "razones": [
-        "Apple es vista como más defensiva frente a los problemas de gasto en infraestructura de IA.",
-        "El precio muestra resistencia relativa frente a la caída general de tecnología."
+        "Demostró gran resistencia cayendo mucho menos que el resto del sector tecnológico.",
+        "No enfrenta noticias corporativas negativas directas en este momento."
       ],
       "riesgos": [
-        "Amenazas de competencia potencial y la volatilidad general del mercado."
+        "El pesimismo generalizado sobre la inteligencia artificial puede limitar su avance."
       ],
       "noticias": [
         {
-          "titulo": "Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report",
+          "titulo": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e99bf12dabc085a1b405479faceebd445aafc469f3900efa76e4535682b6f9a4",
-          "fecha": "2026-12-04T18:46:03Z"
+          "url": "https://finnhub.io/api/news?id=3638f5dac488ed2e6b9ac926daff041f8a5273b634874b4e44f5b796a9729cc2",
+          "fecha": "2026-12-05T00:42:01Z"
+        },
+        {
+          "titulo": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=96167643eb66897ba3eaf2599f4908dbff211f01e5696468ddc72fdad8afffc7",
+          "fecha": "2026-12-04T21:59:18Z"
         }
       ]
     },
@@ -85,20 +103,113 @@
       "precio": 625.7,
       "cambio_pct": -0.29,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 65,
       "razones": [
-        "Recibió respaldo de analistas con objetivos altos por su monetización de IA a futuro.",
-        "Su precio se ha mantenido más estable que el de otros fabricantes de chips."
+        "Se mantuvo casi plana en un día muy adverso para las empresas de tecnología.",
+        "No tiene noticias adversas de gobernanza ni tropiezos inmediatos en ingresos."
       ],
       "riesgos": [
-        "Altos costos asociados a sus inversiones masivas en inteligencia artificial."
+        "Escrutinio de los inversionistas sobre sus altos costos en desarrollo de inteligencia artificial."
       ],
       "noticias": [
         {
-          "titulo": "Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
+          "titulo": "If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1634618d783ba0ac48a4a70b147098f201400f075859e409d1ad5448856c398a",
-          "fecha": "2026-12-04T19:09:25Z"
+          "url": "https://finnhub.io/api/news?id=e1c7b9be292c576a59df24f35f04cefd2d2d482f24398c1252d4cd31e1a9ff65",
+          "fecha": "2026-12-04T21:53:50Z"
+        },
+        {
+          "titulo": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6e70783877ecce41b89b02e81175e794f9bcc943ce07d549bdc72a19e5b4b9e3",
+          "fecha": "2026-12-04T20:16:19Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "MSFT",
+      "nombre": "Microsoft",
+      "precio": 450,
+      "cambio_pct": -3.66,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "El fuerte retroceso de hoy ya descuenta en gran medida la noticia de menores ingresos de OpenAI.",
+        "Es mejor esperar que el mercado asimile el impacto antes de tomar una decisión drástica."
+      ],
+      "riesgos": [
+        "Dudas sobre la rentabilidad de las enormes inversiones que ha hecho en centros de datos e IA."
+      ],
+      "noticias": [
+        {
+          "titulo": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=246689310c2b4cd94b41ca416d693bf2755c473021bb1e9ded672283f0a4975a",
+          "fecha": "2026-12-04T22:17:46Z"
+        },
+        {
+          "titulo": "OpenAI's miss exposes the AI trade's concentration problem",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e03e8dd4b271370f50575c2d1f9bd387b167d5f50dbbba5efdfc5b889999ad25",
+          "fecha": "2026-12-04T22:11:48Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AMZN",
+      "nombre": "Amazon",
+      "precio": 254.52,
+      "cambio_pct": -1.65,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "La diversificación de su negocio le otorga un perfil más defensivo frente a caídas severas.",
+        "El retroceso actual parece responder al ánimo negativo general del mercado y no a fallas operativas."
+      ],
+      "riesgos": [
+        "Efecto de contagio si se frena el gasto empresarial en servicios de la nube."
+      ],
+      "noticias": [
+        {
+          "titulo": "Why Amazon fits this portfolio manager's defensive strategy",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a79c0ae8e87bd159ab3ff645be5e17f3792c4c3162031c214148bfe946ca39eb",
+          "fecha": "2026-12-05T01:25:19Z"
+        },
+        {
+          "titulo": "OpenAI's miss exposes the AI trade's concentration problem",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e03e8dd4b271370f50575c2d1f9bd387b167d5f50dbbba5efdfc5b889999ad25",
+          "fecha": "2026-12-04T22:11:48Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet (Google)",
+      "precio": 285.39,
+      "cambio_pct": -2.17,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "Las noticias recientes abordan temas técnicos de ciberseguridad sin impacto financiero inmediato.",
+        "La caída del precio está alineada con el comportamiento bajista de todo el índice Nasdaq."
+      ],
+      "riesgos": [
+        "Presión vendedora prolongada en el sector tecnológico global."
+      ],
+      "noticias": [
+        {
+          "titulo": "Google reveals major deadline amid quantum risks",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=282581c2aa31f8ea18a7ba74299a2723a354feb5fc21c345839514e96fe56f6b",
+          "fecha": "2026-12-05T01:00:00Z"
+        },
+        {
+          "titulo": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=32073df38e89fd167b1ca683781151a702c17d6d7c534422878f01da63fd5c1c",
+          "fecha": "2026-12-04T22:35:00Z"
         }
       ]
     },
@@ -108,13 +219,13 @@
       "precio": 12.8,
       "cambio_pct": -1.08,
       "senal": "MANTENER",
-      "confianza": 50,
+      "confianza": 55,
       "razones": [
-        "El precio del petróleo cayó tras menores datos de empleo en EE. UU.",
-        "Indicadores técnicos sugieren que está sobrevendida y podría haber valor."
+        "El precio se encuentra en niveles de sobreventa técnica tras caídas recientes.",
+        "Las tensiones en Medio Oriente podrían dar soporte al precio internacional del crudo."
       ],
       "riesgos": [
-        "La debilidad continua en los precios del crudo puede seguir presionando la acción a la baja."
+        "Incertidumbre política local y debilidad en la demanda global de petróleo."
       ],
       "noticias": [
         {
@@ -126,131 +237,49 @@
       ]
     },
     {
+      "simbolo": "TSLA",
+      "nombre": "Tesla",
+      "precio": 410.65,
+      "cambio_pct": -3.32,
+      "senal": "MANTENER",
+      "confianza": 55,
+      "razones": [
+        "La caída de hoy ya refleja los reportes sobre retrasos en el desarrollo de sus chips.",
+        "Dada su alta volatilidad habitual, vender tras una caída fuerte puede materializar pérdidas innecesarias."
+      ],
+      "riesgos": [
+        "Mayores tropiezos en la producción de semiconductores para sus vehículos autónomos."
+      ],
+      "noticias": [
+        {
+          "titulo": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a213c38d12b81639f64f36dd8baefe84eae7e1ca16ab9a4769c3b19f36c19a1d",
+          "fecha": "2026-12-05T00:19:35Z"
+        },
+        {
+          "titulo": "Elon Musk’s Tesla Scraps AI4.5 Chip Over Memory Issues, Eyes AI5 and AI6 for Cars: Report",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6a452a77cfc2eaace4f51c7faa13597ed7f4d1e186d0cddf033b2d73dccd4358",
+          "fecha": "2026-12-04T23:30:05Z"
+        }
+      ]
+    },
+    {
       "simbolo": "CIB",
       "nombre": "Grupo Cibest / Bancolombia (ADR)",
       "precio": 79.29,
       "cambio_pct": 0.65,
       "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "Bancolombia cerró la compra de activos logísticos importantes en Bogotá.",
-        "La acción se mantiene relativamente estable a pesar del entorno volátil."
-      ],
-      "riesgos": [
-        "Sensibilidad a las tasas de interés locales y la tasa de cambio en Colombia."
-      ],
-      "noticias": [
-        {
-          "titulo": "Logistic Properties of the Americas Closes Largest Asset Sale in Company History",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3e97ec6c1fbf474080ac1aad2058f077b1a97c43b4f541edd63a087d3adb5bec",
-          "fecha": "2026-12-02T21:10:00Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AMZN",
-      "nombre": "Amazon",
-      "precio": 254.52,
-      "cambio_pct": -1.65,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "Expande sus iniciativas como la entrega con drones en Australia.",
-        "El sector tecnológico y de nube se ve arrastrado por el sentimiento general de IA."
-      ],
-      "riesgos": [
-        "Corrección general en acciones de gran capitalización."
-      ],
-      "noticias": [
-        {
-          "titulo": "Amazon prepares to launch drone delivery in Australia",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=57f568241fe8da092593f22994864734585ca4a456e772dffd4147a4f26449f7",
-          "fecha": "2026-12-04T19:19:14Z"
-        },
-        {
-          "titulo": "Amazon Stocks Move Lower as AWS Courts Korean Memory for Trainium4",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0e2416e5b6f95e72579d401b07729d1cd0366c122b299565ba23ea3d6a5534c7",
-          "fecha": "2026-12-04T19:06:46Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "GOOGL",
-      "nombre": "Alphabet (Google)",
-      "precio": 285.39,
-      "cambio_pct": -2.17,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "Su modelo de distribución de chips a través de socios ha amortiguado parte del golpe.",
-        "El negocio de la nube sigue creciendo pero enfrenta dudas institucionales."
-      ],
-      "riesgos": [
-        "La cautela de los grandes fondos de inversión con el negocio de búsquedas y gasto en IA."
-      ],
-      "noticias": [
-        {
-          "titulo": "Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=131664ad0191b01caebcbc40e4d4bb50065cebf34b93557449cefd42b26326fb",
-          "fecha": "2026-12-04T19:05:46Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "MSFT",
-      "nombre": "Microsoft",
-      "precio": 450,
-      "cambio_pct": -3.66,
-      "senal": "MANTENER",
       "confianza": 45,
       "razones": [
-        "Las dudas sobre los ingresos de OpenAI y su impacto en Azure generan presión bajista.",
-        "La acción cayó más de 3% hoy reflejando la incertidumbre."
+        "No se reportaron noticias nuevas que alteren sus fundamentos en el corto plazo.",
+        "El precio se mantuvo estable y con leve variación positiva en la jornada."
       ],
       "riesgos": [
-        "La desaceleración en el ritmo de crecimiento de la IA puede afectar sus múltiplos."
+        "Sensibilidad al rumbo de las tasas de interés en Colombia y a la tasa de cambio."
       ],
-      "noticias": [
-        {
-          "titulo": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=177cdf93701f0f82912cc08beaa2021217d53de398a39662f4b95ef6dc882f39",
-          "fecha": "2026-12-04T19:25:19Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "NVDA",
-      "nombre": "Nvidia",
-      "precio": 138.81,
-      "cambio_pct": -7.81,
-      "senal": "MANTENER",
-      "confianza": 40,
-      "razones": [
-        "Fuerte caída del precio tras la posible demora en la presentación de su reporte financiero 10-Q.",
-        "El sentimiento está muy golpeado tras audiencias y reportes débiles del sector."
-      ],
-      "riesgos": [
-        "Problemas regulatorios y retrasos en reportes que generan alta incertidumbre a corto plazo."
-      ],
-      "noticias": [
-        {
-          "titulo": "Nvidia's Delayed 10-Q Adds to Anxiety",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c8d0d7d11a69545c6eb6bc99c2d3ed680ded5b5c5e9b3153033e6e103ca76b1c",
-          "fecha": "2026-12-04T19:45:09Z"
-        },
-        {
-          "titulo": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e39c2f6232408c8b3d4214dbe68f4161b19dce00491e27c7d53bfd578ac9da58",
-          "fecha": "2026-12-04T19:42:02Z"
-        }
-      ]
+      "noticias": []
     }
   ]
 }

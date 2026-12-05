@@ -938,13 +938,27 @@
       "confianza": 40,
       "precio": 138.81,
       "fecha": "2026-12-04T21:31:40Z"
+    },
+    {
+      "simbolo": "NVDA",
+      "senal": "VENDER",
+      "confianza": 70,
+      "precio": 138.81,
+      "fecha": "2026-12-05T03:02:40Z"
+    },
+    {
+      "simbolo": "TSLA",
+      "senal": "MANTENER",
+      "confianza": 55,
+      "precio": 410.65,
+      "fecha": "2026-12-05T03:02:40Z"
     }
   ],
   "estadisticas": {
     "total": 79,
     "aciertos": 29,
     "porcentaje": 36.7,
-    "pendientes": 10,
+    "pendientes": 12,
     "por_senal": {
       "MANTENER": {
         "total": 61,

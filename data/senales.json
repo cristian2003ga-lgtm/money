@@ -1,258 +1,294 @@
 {
-  "actualizado": "2026-12-10T04:04:35Z",
+  "actualizado": "2026-12-11T06:32:53Z",
   "demo": false,
-  "resumen_mercado": "La Reserva Federal subió las tasas de interés un cuarto de punto y advirtió de posibles alzas adicionales en 2027. Esto generó volatilidad y cautela, afectando con caídas a varias grandes tecnológicas mientras el índice general cerró plano. Además, el petróleo retrocedió tras un aumento en los inventarios de crudo en Estados Unidos.",
+  "resumen_mercado": "Los mercados globales viven una jornada de fuertes caídas, lideradas por el sector tecnológico y temores sobre el financiamiento de la inteligencia artificial. Además, datos de inflación alta y alzas de tasas en EE. UU. reducen el apetito por riesgo, mientras el petróleo retrocede por distensión geopolítica.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
       "simbolo": "SPY",
       "nombre": "ETF S&P 500",
-      "precio": 724.75,
-      "cambio_pct": 0.05,
+      "precio": 703.5,
+      "cambio_pct": -2.93,
       "senal": "MANTENER",
-      "confianza": 60,
+      "confianza": 70,
       "razones": [
-        "El mercado cerró plano, mostrando resistencia pese al alza de tasas de la Fed.",
-        "El tono restrictivo de la Reserva Federal aconseja no precipitar compras apresuradas."
+        "El índice cayó cerca del 3% y entró en zona técnica de sobreventa extrema.",
+        "Ante la alta volatilidad por datos de inflación y tasas, lo más sensato es no precipitarse."
       ],
       "riesgos": [
-        "Persistencia de tasas de interés altas que frenen el crecimiento corporativo en 2027."
+        "Que los temores de tasas de interés más altas provoquen caídas adicionales a corto plazo."
       ],
       "noticias": [
         {
-          "titulo": "Fed's Interest Rate Decision: December 9, 2026",
+          "titulo": "Consumer Price Index: Inflation At 3.7% In November",
           "fuente": "SeekingAlpha",
-          "url": "https://finnhub.io/api/news?id=4f94e7d1fd20d96e1d808e934d17470579d0a4cc68555b86560e9f6b03a7a3c1",
-          "fecha": "2026-12-09T22:30:00Z"
+          "url": "https://finnhub.io/api/news?id=d871381add375df536263b8562b24bc892f1c5e832dce7898c6d059399a78b8b",
+          "fecha": "2026-12-11T00:30:00Z"
         },
         {
-          "titulo": "December FOMC: Another Hike, With More Tightening In View",
+          "titulo": "S&P 500 Returns To Oversold",
           "fuente": "SeekingAlpha",
-          "url": "https://finnhub.io/api/news?id=1f9b6c9772f11727a8ca4b44773cf180caeefb7a4604b10c63af063b3c79604d",
-          "fecha": "2026-12-09T19:59:45Z"
+          "url": "https://finnhub.io/api/news?id=e67273af0eaa3930923413a81416963f34bc0b8cef24996add971232a71800fd",
+          "fecha": "2026-12-11T00:15:00Z"
+        },
+        {
+          "titulo": "AI's Financing Woes Rattle Wall Street",
+          "fuente": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=2fbb74a90333e98dcf837fac1d77167d7d521408e6b52e184ba4b5e005bad3bb",
+          "fecha": "2026-12-10T23:58:00Z"
         }
       ]
     },
     {
       "simbolo": "NVDA",
       "nombre": "Nvidia",
-      "precio": 132.82,
-      "cambio_pct": 2.28,
+      "precio": 125.57,
+      "cambio_pct": -5.46,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 65,
       "razones": [
-        "La presentación retrasada del reporte 10-Q redujo la incertidumbre a corto plazo.",
-        "El reporte trajo advertencias explícitas sobre ventas en China y desafíos operativos, mostrando señales mixtas."
+        "Registró una fuerte caída de más del 5% tras dudas de financiamiento en proyectos de IA.",
+        "El golpe en el precio ya fue severo hoy; no conviene vender por pánico ni intentar adivinar el piso."
       ],
       "riesgos": [
-        "Nuevas restricciones de exportación que afecten ingresos en Asia."
+        "Continuidad en la liquidación de acciones de semiconductores en Asia y Wall Street."
       ],
       "noticias": [
         {
-          "titulo": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
+          "titulo": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=fbf581c2999092670437be3b7de7d0cb243012ee47f23c2afb0404f39d6c2d4f",
-          "fecha": "2026-12-10T00:40:18Z"
+          "url": "https://finnhub.io/api/news?id=b92dbf2fefa0ba300d2a526e76a9bb6c4ee64d2804ec8c515ee7ab2a9f19348b",
+          "fecha": "2026-12-11T05:50:42Z"
         },
         {
-          "titulo": "Nvidia just issued a slew of new warnings about problems with its business",
+          "titulo": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6d9853b75713f3d4519575771c1a4a32020d49a8c1148369d56f2728efd6d56b",
-          "fecha": "2026-12-10T00:38:14Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AAPL",
-      "nombre": "Apple",
-      "precio": 352.27,
-      "cambio_pct": -0.5,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "El precio tuvo una variación mínima (-0.5%).",
-        "Las menciones en noticias son solo listas de fondos de inversión, sin impacto operativo nuevo."
-      ],
-      "riesgos": [
-        "Valoraciones exigentes en un entorno de tasas de interés más altas."
-      ],
-      "noticias": [
-        {
-          "titulo": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6ba1e7e76a92a3ade32dc323e8b419b8e8cb6edaf988bb2ab3dec1a9a28425d1",
-          "fecha": "2026-12-09T22:49:58Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "MSFT",
-      "nombre": "Microsoft",
-      "precio": 457.89,
-      "cambio_pct": -3.98,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "La acción ya cayó cerca de 4% asimilando una falla de seguridad en su plataforma .NET.",
-        "A pesar del golpe técnico, el despliegue de clientes de Copilot se multiplicó por ocho."
-      ],
-      "riesgos": [
-        "Mayor escrutinio o gastos derivados de la vulnerabilidad de ciberseguridad."
-      ],
-      "noticias": [
-        {
-          "titulo": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2ec360a0a4da3ed0a49fb23dc0dcb3d3d31d58732ab8bdd1629526e967768a8d",
-          "fecha": "2026-12-10T00:13:39Z"
+          "url": "https://finnhub.io/api/news?id=39771d4b7da87efb116cefe7ded709fb36cba3d7f2b38b2ca4f1900e1ee6a52c",
+          "fecha": "2026-12-11T05:24:05Z"
         },
         {
-          "titulo": "Microsoft Security Shock Puts Check Point Stock In Focus",
+          "titulo": "Asia stocks tumble as AI funding fears hammer chipmakers",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8c249c69249e2890927d1e942e2d6883a554ba6bc15161f3adc6135383cbff72",
-          "fecha": "2026-12-09T22:11:00Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AMZN",
-      "nombre": "Amazon",
-      "precio": 257.55,
-      "cambio_pct": -0.72,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "El precio se mantuvo prácticamente estable (-0.7%).",
-        "No hay catalizadores urgentes más allá del impacto general de las tasas en la tecnología."
-      ],
-      "riesgos": [
-        "Tasas de interés elevadas que encarezcan nueva deuda tras su reciente emisión de bonos."
-      ],
-      "noticias": [
-        {
-          "titulo": "Is Amazon Stock a Buy After AWS re:Invent?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=7deaea633d268be5af0e1895af7e3fd06046b38856480fc6514eae7062301f8b",
-          "fecha": "2026-12-10T01:02:02Z"
-        },
-        {
-          "titulo": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=7498396c974d2046a8a1513ecc396f212ef0da5a0eaca463785b7ec6c20d5a14",
-          "fecha": "2026-12-09T21:24:03Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "GOOGL",
-      "nombre": "Alphabet (Google)",
-      "precio": 282.54,
-      "cambio_pct": -0.71,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "La ligera baja de precio acompaña la prudencia general del mercado.",
-        "Las noticias sobre computación cuántica y YouTube son de largo plazo y no mueven el corto plazo."
-      ],
-      "riesgos": [
-        "Presión general sobre el sector tecnológico por la postura restrictiva de la Fed."
-      ],
-      "noticias": [
-        {
-          "titulo": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f1a007cfb588f4dd094ab246a6e8f3905fbf01963656d1529ae5ad6264ead37d",
-          "fecha": "2026-12-10T01:26:52Z"
-        },
-        {
-          "titulo": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=45893c38548cdd87ef335038c6e9c99cfc8f121c4e12e4b16c44e88da5711d43",
-          "fecha": "2026-12-09T23:35:23Z"
+          "url": "https://finnhub.io/api/news?id=28b50dd6c126300fce21fde6d133310d58be53c9e28a085b17d6cd4ec38ff211",
+          "fecha": "2026-12-11T03:46:38Z"
         }
       ]
     },
     {
       "simbolo": "META",
       "nombre": "Meta",
-      "precio": 651.17,
-      "cambio_pct": -1.43,
+      "precio": 649.34,
+      "cambio_pct": -0.28,
       "senal": "MANTENER",
-      "confianza": 45,
+      "confianza": 65,
       "razones": [
-        "Enfrenta una investigación antimonopolio en Reino Unido por su asistente de IA en WhatsApp.",
-        "Sigue expandiendo herramientas de programación con la compra de Conductor, compensando el ruido legal."
+        "Demostró gran fortaleza relativa, cayendo apenas 0.28% mientras sus pares perdieron más de 3%.",
+        "El interés previo al split de acciones programado para enero ayuda a sostener el precio."
       ],
       "riesgos": [
-        "Trabas regulatorias o sanciones sobre sus productos de inteligencia artificial en Europa."
+        "Trabas regulatorias y ambientales en la construcción de sus nuevos centros de datos."
       ],
       "noticias": [
         {
-          "titulo": "Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
+          "titulo": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=74026f927cbaf8080751578388a5e6d8bde661e21ce277b0dd702720c9a8379d",
-          "fecha": "2026-12-10T01:34:02Z"
+          "url": "https://finnhub.io/api/news?id=aec8475ee44d841c93b567c3b0c404a2399cf20c32090224b6121c294f71bdf8",
+          "fecha": "2026-12-11T02:19:09Z"
         },
         {
-          "titulo": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
+          "titulo": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a782f711d9e531876e79f007a2728ff160b5d42f143e362fb3bbfbcd7381049f",
-          "fecha": "2026-12-09T21:13:30Z"
+          "url": "https://finnhub.io/api/news?id=0e8be3673241bb145297afe3a396a8b83b9f80ab0d9569d6791aefd29b4dbee0",
+          "fecha": "2026-12-10T21:50:01Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AAPL",
+      "nombre": "Apple",
+      "precio": 341.43,
+      "cambio_pct": -3.08,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "La acción retrocedió más de 3% arrastrada por la corrección tecnológica.",
+        "Analistas advierten que la valoración venía algo exigente tras máximos recientes."
+      ],
+      "riesgos": [
+        "Presión continua sobre las grandes tecnológicas si suben las tasas de interés."
+      ],
+      "noticias": [
+        {
+          "titulo": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=1e78a129ee88f1ee1eaa837038f3f592281aa64aed6cc44877a181b46cd84edc",
+          "fecha": "2026-12-11T02:45:57Z"
+        },
+        {
+          "titulo": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=22e6b27eccb774ae3808d4491c911ccafcf020fd4337eea7301db0e7c1a8a244",
+          "fecha": "2026-12-11T00:20:02Z"
+        },
+        {
+          "titulo": "How the Fed just crushed the stock market",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2c74a9e3aff62aa3cccd98e9f72220ef064813549bef5a8cbc5dfcdb480d98a4",
+          "fecha": "2026-12-10T20:29:30Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "MSFT",
+      "nombre": "Microsoft",
+      "precio": 441.6,
+      "cambio_pct": -3.56,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "Fuerte retroceso diario del 3.5% por dudas del mercado sobre el gasto en IA.",
+        "Es prudente esperar a que se frene la ola de ventas antes de tomar posiciones."
+      ],
+      "riesgos": [
+        "Desaceleración o dudas en el retorno de inversión en infraestructura de nube e IA."
+      ],
+      "noticias": [
+        {
+          "titulo": "Tech leads fresh rout across Asian markets as AI fears grow",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f7268429f539a70a71bd0fea7671a1d043094b7c6119e8828bfef3df116216b6",
+          "fecha": "2026-12-11T02:40:52Z"
+        },
+        {
+          "titulo": "Large Cap Growth Outlook: Positioning For Stabilization",
+          "fuente": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=f833214fa8e138cf085cd421fb9d7c7c36439ecaa7cf776bcaff1d72ec118ccc",
+          "fecha": "2026-12-11T00:43:32Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet (Google)",
+      "precio": 271.98,
+      "cambio_pct": -3.74,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "Cayó casi 3.7% acompañando el mal momento del sector tecnológico.",
+        "Los nuevos lanzamientos de hardware quedan opacados de momento por el entorno macro."
+      ],
+      "riesgos": [
+        "Mayor ajuste en las valoraciones del sector si las tasas siguen presionando."
+      ],
+      "noticias": [
+        {
+          "titulo": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=1b4d2deaa0b6063a095299aeb06e725545060e43753537a016f8e52cfb288e2e",
+          "fecha": "2026-12-10T21:45:05Z"
+        },
+        {
+          "titulo": "Alphabet (GOOGL) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f2d227aad374236d6c2e791261879f94c1a4e0f32f08e3e646898211426995bd",
+          "fecha": "2026-12-10T21:45:05Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AMZN",
+      "nombre": "Amazon",
+      "precio": 249.89,
+      "cambio_pct": -2.97,
+      "senal": "MANTENER",
+      "confianza": 55,
+      "razones": [
+        "La caída responde al sentimiento macroeconómico negativo del día.",
+        "Reportes indirectos muestran que la demanda en servicios como AWS se mantiene firme."
+      ],
+      "riesgos": [
+        "Efecto de la inflación persistente sobre el consumo minorista y costos corporativos."
+      ],
+      "noticias": [
+        {
+          "titulo": "Jabil poised to beat first-quarter estimates and raise 2027 outlook, UBS says",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f767585c0c93c0eaa68d7da07d4f073535690c2f7c4e1698c31bea42d075263e",
+          "fecha": "2026-12-10T21:45:00Z"
+        },
+        {
+          "titulo": "Large Cap Growth Outlook: Positioning For Stabilization",
+          "fuente": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=f833214fa8e138cf085cd421fb9d7c7c36439ecaa7cf776bcaff1d72ec118ccc",
+          "fecha": "2026-12-11T00:43:32Z"
         }
       ]
     },
     {
       "simbolo": "TSLA",
       "nombre": "Tesla",
-      "precio": 349.02,
-      "cambio_pct": -4.3,
+      "precio": 347.87,
+      "cambio_pct": -0.33,
       "senal": "MANTENER",
-      "confianza": 45,
+      "confianza": 50,
       "razones": [
-        "El precio ya absorbió una fuerte caída de 4.3% hoy.",
-        "Morgan Stanley enfrió expectativas de una fusión cercana con SpaceX, reduciendo el entusiasmo especulativo."
+        "El precio se mantuvo estable hoy tras el fuerte castigo por el fin de las charlas con SpaceX.",
+        "Persiste gran incertidumbre sobre si las negociaciones se retomarán pronto."
       ],
       "riesgos": [
-        "Fuerte volatilidad habitual y enfriamiento de narrativas externas a su negocio de autos."
+        "Alta volatilidad y opiniones divididas sobre su valoración sin el negocio espacial."
       ],
       "noticias": [
         {
-          "titulo": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+          "titulo": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=48aa73fb5f15fc78a2bfd353fbebb36559ea1ffb8a8efd1a77f54dc53302a88f",
-          "fecha": "2026-12-10T01:05:39Z"
+          "url": "https://finnhub.io/api/news?id=3dc3aeba7dbe45bc39466418a9eacd04e72e7df872797c9f3808b95801b7131c",
+          "fecha": "2026-12-11T03:21:02Z"
+        },
+        {
+          "titulo": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e0f67c27078630560aade08ca750c72c3ecf6cb5f2ed616df8eb97cfbe5d837e",
+          "fecha": "2026-12-11T03:20:02Z"
+        },
+        {
+          "titulo": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5980a992e72af25940e347e711eaf1c0cbb495cdf3a6be2b7d81d4e7291cc62c",
+          "fecha": "2026-12-11T02:47:04Z"
         }
       ]
     },
     {
       "simbolo": "EC",
       "nombre": "Ecopetrol (ADR)",
-      "precio": 12.78,
-      "cambio_pct": 1.51,
+      "precio": 12.7,
+      "cambio_pct": -0.63,
       "senal": "MANTENER",
       "confianza": 35,
       "razones": [
-        "No presenta noticias corporativas recientes.",
-        "El petróleo retrocedió un dólar en los mercados globales."
+        "No tiene noticias corporativas recientes.",
+        "La caída global del precio del petróleo sugiere cautela a corto plazo."
       ],
       "riesgos": [
-        "Caída en los precios internacionales del crudo y riesgo político local."
+        "Mayor debilidad en los precios internacionales del crudo."
       ],
       "noticias": []
     },
     {
       "simbolo": "CIB",
       "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 79.99,
-      "cambio_pct": 1.13,
+      "precio": 78.46,
+      "cambio_pct": -1.91,
       "senal": "MANTENER",
       "confianza": 35,
       "razones": [
-        "No cuenta con noticias relevantes de la entidad en las últimas horas.",
-        "El alza de 1.1% no responde a un catalizador claro y la tasa de la Fed presiona a mercados emergentes."
+        "Sin noticias específicas de la compañía hoy.",
+        "El retroceso diario sigue la aversión general al riesgo en los mercados."
       ],
       "riesgos": [
-        "Presión sobre monedas de la región por la política monetaria estricta en EE. UU."
+        "Volatilidad en activos emergentes por tasas altas en Estados Unidos."
       ],
       "noticias": []
     }

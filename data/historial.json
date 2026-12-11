@@ -1116,82 +1116,192 @@
       "senal": "MANTENER",
       "confianza": 60,
       "precio": 724.75,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 703.5,
+      "cambio_pct": -2.93,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "NVDA",
       "senal": "MANTENER",
       "confianza": 55,
       "precio": 132.82,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 125.57,
+      "cambio_pct": -5.46,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "AAPL",
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 352.27,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 341.43,
+      "cambio_pct": -3.08,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "MSFT",
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 457.89,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 441.6,
+      "cambio_pct": -3.56,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "AMZN",
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 257.55,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 249.89,
+      "cambio_pct": -2.97,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "GOOGL",
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 282.54,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 271.98,
+      "cambio_pct": -3.74,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "META",
       "senal": "MANTENER",
       "confianza": 45,
       "precio": 651.17,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 649.34,
+      "cambio_pct": -0.28,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "TSLA",
       "senal": "MANTENER",
       "confianza": 45,
       "precio": 349.02,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 347.87,
+      "cambio_pct": -0.33,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "EC",
       "senal": "MANTENER",
       "confianza": 35,
       "precio": 12.78,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 12.7,
+      "cambio_pct": -0.63,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "CIB",
       "senal": "MANTENER",
       "confianza": 35,
       "precio": 79.99,
-      "fecha": "2026-12-10T04:04:35Z"
+      "fecha": "2026-12-10T04:04:35Z",
+      "precio_final": 78.46,
+      "cambio_pct": -1.91,
+      "fecha_evaluacion": "2026-12-11T06:32:53Z",
+      "resultado": "fallo"
+    },
+    {
+      "simbolo": "SPY",
+      "senal": "MANTENER",
+      "confianza": 70,
+      "precio": 703.5,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "NVDA",
+      "senal": "MANTENER",
+      "confianza": 65,
+      "precio": 125.57,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "META",
+      "senal": "MANTENER",
+      "confianza": 65,
+      "precio": 649.34,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "AAPL",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 341.43,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "MSFT",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 441.6,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "GOOGL",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 271.98,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "AMZN",
+      "senal": "MANTENER",
+      "confianza": 55,
+      "precio": 249.89,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "TSLA",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 347.87,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "EC",
+      "senal": "MANTENER",
+      "confianza": 35,
+      "precio": 12.7,
+      "fecha": "2026-12-11T06:32:53Z"
+    },
+    {
+      "simbolo": "CIB",
+      "senal": "MANTENER",
+      "confianza": 35,
+      "precio": 78.46,
+      "fecha": "2026-12-11T06:32:53Z"
     }
   ],
   "estadisticas": {
-    "total": 101,
-    "aciertos": 39,
-    "porcentaje": 38.6,
+    "total": 111,
+    "aciertos": 42,
+    "porcentaje": 37.8,
     "pendientes": 10,
     "por_senal": {
       "MANTENER": {
-        "total": 80,
-        "aciertos": 29,
-        "porcentaje": 36.2
+        "total": 90,
+        "aciertos": 32,
+        "porcentaje": 35.6
       },
       "VENDER": {
         "total": 6,

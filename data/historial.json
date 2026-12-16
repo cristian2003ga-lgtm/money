@@ -1400,13 +1400,34 @@
       "confianza": 50,
       "precio": 78.3,
       "fecha": "2026-12-15T10:50:25Z"
+    },
+    {
+      "simbolo": "TSLA",
+      "senal": "COMPRAR",
+      "confianza": 65,
+      "precio": 366.18,
+      "fecha": "2026-12-16T06:28:43Z"
+    },
+    {
+      "simbolo": "NVDA",
+      "senal": "VENDER",
+      "confianza": 70,
+      "precio": 119.22,
+      "fecha": "2026-12-16T06:28:43Z"
+    },
+    {
+      "simbolo": "AMZN",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 250.87,
+      "fecha": "2026-12-16T06:28:43Z"
     }
   ],
   "estadisticas": {
     "total": 121,
     "aciertos": 45,
     "porcentaje": 37.2,
-    "pendientes": 10,
+    "pendientes": 13,
     "por_senal": {
       "MANTENER": {
         "total": 100,

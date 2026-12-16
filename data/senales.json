@@ -1,283 +1,314 @@
 {
-  "actualizado": "2026-12-15T10:50:25Z",
+  "actualizado": "2026-12-16T06:28:43Z",
   "demo": false,
-  "resumen_mercado": "El mercado accionario muestra una tendencia bajista hoy, arrastrado por caídas en el sector tecnológico y preocupaciones sobre la financiación de la inteligencia artificial. A pesar de esto, algunos valores específicos muestran resistencia o noticias positivas aisladas.",
+  "resumen_mercado": "El mercado global muestra cautela y debilidad, con el S&P 500 marcando su nivel de cierre más bajo desde abril. La fuerte caída del precio del petróleo y las dudas sobre la rentabilidad de las inversiones en inteligencia artificial están presionando a las principales acciones tecnológicas.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
-      "simbolo": "AMZN",
-      "nombre": "Amazon",
-      "precio": 253.28,
-      "cambio_pct": 0.35,
+      "simbolo": "TSLA",
+      "nombre": "Tesla",
+      "precio": 366.18,
+      "cambio_pct": 1.0,
       "senal": "COMPRAR",
-      "confianza": 70,
-      "razones": [
-        "Nvidia le extendió un plazo de pago de hasta un año para chips de IA, lo que alivia su flujo de caja a corto plazo.",
-        "Es mencionada por firmas como Evercore entre las favoritas para el próximo periodo."
-      ],
-      "riesgos": [
-        "Costos elevados asociados a la expansión de centros de datos y competencia en la nube."
-      ],
-      "noticias": [
-        {
-          "titulo": "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 —  ‘It’s The Most Attractive Setup I’ve Seen Since 2023’",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=5405a76f369132b86451cae71133047202364e1e97732319c63df86d4ab70168",
-          "fecha": "2026-12-15T08:10:32Z"
-        },
-        {
-          "titulo": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=24b258017cbf9e59a12e71413cc369eb1add700c740bf53a44ee032203786c70",
-          "fecha": "2026-12-15T06:55:51Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AAPL",
-      "nombre": "Apple",
-      "precio": 332.67,
-      "cambio_pct": -1.77,
-      "senal": "MANTENER",
       "confianza": 65,
       "razones": [
-        "A pesar de su historia positiva, las noticias recientes son más de carácter retrospectivo o general.",
-        "El precio registra una caída cercana al 1.7% siguiendo el retroceso del sector tecnológico."
+        "Subió 1.0% hoy, mostrando fortaleza a contracorriente de un mercado que caía.",
+        "La Unión Europea votó a favor de aprobar su sistema de conducción autónoma supervisada (FSD), abriendo un mercado millonario."
       ],
       "riesgos": [
-        "Corrección general en las grandes empresas tecnológicas (megacaps)."
+        "Es una acción sumamente volátil y sensible a las noticias sobre su directiva y proyectos fallidos de fusión."
       ],
       "noticias": [
         {
-          "titulo": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
+          "titulo": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2ed50b7717b2aaad6b325cf48de0c6867654121c4dce1104f016bdcec7b3f47e",
-          "fecha": "2026-12-15T09:24:40Z"
+          "url": "https://finnhub.io/api/news?id=5d93d7ff995df76193a9330b3b3550861b2d484217de65cbd9be6bc2d34c841f",
+          "fecha": "2026-12-15T21:45:04Z"
         },
         {
-          "titulo": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+          "titulo": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c2a7418044830208751c98c8c17ad8fbded3d320b01aba8dabe4f5a27277e8e8",
-          "fecha": "2026-12-15T06:45:01Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "SPY",
-      "nombre": "ETF S&P 500",
-      "precio": 697.43,
-      "cambio_pct": -1.11,
-      "senal": "MANTENER",
-      "confianza": 65,
-      "razones": [
-        "El mercado general cae (-1.1%) presionado por la cautela en torno a la financiación de centros de datos de IA.",
-        "Ante la alta volatilidad y datos mixtos, es prudente mantener la posición en el índice amplio."
-      ],
-      "riesgos": [
-        "Riesgo de una corrección más amplia si los temores de liquidez en la tecnología se extienden a otros sectores."
-      ],
-      "noticias": [
-        {
-          "titulo": "Short And Long-Term Future Views - Weekly Blog #971",
-          "fuente": "SeekingAlpha",
-          "url": "https://finnhub.io/api/news?id=62794373b9bf98ea0fc78576986f373e7c507af65fb04cda25d748adde70e8a8",
-          "fecha": "2026-12-15T01:25:00Z"
-        },
-        {
-          "titulo": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f4f831583f4ed039e55daae77d8b9f1226e37359908974802aba7dee22e08196",
-          "fecha": "2026-12-15T00:07:28Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "EC",
-      "nombre": "Ecopetrol (ADR)",
-      "precio": 12.37,
-      "cambio_pct": -2.83,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "Aparece en listas de valor y buenos dividendos de Zacks, lo que respalda su atractivo a largo plazo.",
-        "El precio cayó hoy un 2.8%, reflejando la volatilidad general del petróleo y los mercados."
-      ],
-      "riesgos": [
-        "Alta sensibilidad a los precios internacionales del petróleo y la situación política local."
-      ],
-      "noticias": [
-        {
-          "titulo": "Best Income Stocks to Buy for December 14th",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c8e852aab77910487b6f09a97f67f367c8d7f82e85f9d5beb997a16d6d6c25b5",
-          "fecha": "2026-12-14T10:16:00Z"
-        },
-        {
-          "titulo": "Best Value Stocks to Buy for December 14th",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=cbb6bbeba5f3d07bbf2ea245aacc195a231b7f725634739ed04d6d01cf63e3e9",
-          "fecha": "2026-12-14T10:05:00Z"
-        },
-        {
-          "titulo": "New Strong Buy Stocks for December 14th",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4cd671f4623105a5976fdae491daabeb4558d5f2315a2c45daf691cb00d0cd51",
-          "fecha": "2026-12-14T09:55:00Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "MSFT",
-      "nombre": "Microsoft",
-      "precio": 428.19,
-      "cambio_pct": -2.66,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "Mantiene métricas sólidas de dividendos y rentabilidad según analistas.",
-        "El precio cae más de un 2.6% debido a la presión vendedora en tecnología hoy."
-      ],
-      "riesgos": [
-        "Altas valoraciones y presión por los costos de infraestructura de IA."
-      ],
-      "noticias": [
-        {
-          "titulo": "Microsoft (NASDAQ:MSFT) Dividend Quality Beats Headline Yield for Dividend Investors",
-          "fuente": "ChartMill",
-          "url": "https://finnhub.io/api/news?id=495a63690d44390f9f3ac055a6dfadd92b7f1d8ebf30d148365216d1a5668236",
-          "fecha": "2026-12-15T10:20:42Z"
-        },
-        {
-          "titulo": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2ed50b7717b2aaad6b325cf48de0c6867654121c4dce1104f016bdcec7b3f47e",
-          "fecha": "2026-12-15T09:24:40Z"
+          "url": "https://finnhub.io/api/news?id=f15ad81caeb7669475137fc035ab7a26a960e0aa69b960814f35b17dc9360bfb",
+          "fecha": "2026-12-15T21:20:45Z"
         }
       ]
     },
     {
       "simbolo": "NVDA",
       "nombre": "Nvidia",
-      "precio": 123.62,
-      "cambio_pct": -3.07,
-      "senal": "MANTENER",
-      "confianza": 60,
+      "precio": 119.22,
+      "cambio_pct": -3.56,
+      "senal": "VENDER",
+      "confianza": 70,
       "razones": [
-        "La competencia en el mercado de chips de IA y la presión sobre competidores como Broadcom generan incertidumbre a corto plazo.",
-        "El precio bajó más de un 3% hoy."
+        "La acción cayó más de 3.5% hoy y tocó mínimos de varios meses.",
+        "Pierde cuota de mercado clave en China y firmas de análisis sugieren tomar pérdidas ante el riesgo de mayores caídas."
       ],
       "riesgos": [
-        "Posible desaceleración en el ritmo de crecimiento de la demanda de hardware de IA."
+        "Si el sector tecnológico rebota rápido, la acción podría recuperar terreno con fuerza."
       ],
       "noticias": [
         {
-          "titulo": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
+          "titulo": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=bb784430509cacff366fa9b2923bf6fa95d0f7b174946e199eb59e13bb57ebc5",
-          "fecha": "2026-12-15T09:22:02Z"
+          "url": "https://finnhub.io/api/news?id=ad31b9ea9710f9e8dc5af25ec77c2ed60524ee570d24b9c74205e6bd2106eda7",
+          "fecha": "2026-12-16T04:45:32Z"
+        },
+        {
+          "titulo": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0afb2544d1787060b42976608103f10db5675c5656542219fe9fcef460d263bd",
+          "fecha": "2026-12-16T04:30:00Z"
+        },
+        {
+          "titulo": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c3998965315557b9d3a6a88bc88f2ba49033c91ac74219b9ba011cf365140979",
+          "fecha": "2026-12-16T04:21:26Z"
         }
       ]
     },
     {
-      "simbolo": "META",
-      "nombre": "Meta",
-      "precio": 659.14,
-      "cambio_pct": -4.1,
+      "simbolo": "SPY",
+      "nombre": "ETF S&P 500",
+      "precio": 688.57,
+      "cambio_pct": -1.27,
       "senal": "MANTENER",
-      "confianza": 60,
+      "confianza": 65,
       "razones": [
-        "Evercore la mantiene entre sus preferidas para el futuro, a pesar de las condiciones actuales.",
-        "El precio cayó con fuerza (-4.1%) en la sesión por el castigo generalizado a las grandes tecnológicas."
+        "Es el fondo más diversificado para invertir a largo plazo.",
+        "Señales técnicas históricas indican que tras ventas fuertes suelen aparecer oportunidades de compra."
       ],
       "riesgos": [
-        "Altos niveles de inversión en inteligencia artificial sin retorno inmediato garantizado."
+        "Cerró en su nivel más bajo desde abril y la tendencia de muy corto plazo sigue siendo bajista.",
+        "El desapalancamiento de inversionistas podría prolongar la caída unos días más."
       ],
       "noticias": [
         {
-          "titulo": "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 —  ‘It’s The Most Attractive Setup I’ve Seen Since 2023’",
+          "titulo": "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=5405a76f369132b86451cae71133047202364e1e97732319c63df86d4ab70168",
-          "fecha": "2026-12-15T08:10:32Z"
+          "url": "https://finnhub.io/api/news?id=47db818469b90aa074db94e2050bca52d8ce75ebb353a50871406aefe7a61045",
+          "fecha": "2026-12-16T02:30:04Z"
         },
         {
-          "titulo": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers",
+          "titulo": "WSJ Says Retirees Are 60% in Stocks. It’s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c965a5d017499366c8ec09b3c37abbbecff5a972cb645ec4f950a6fb7ad0cbc4",
-          "fecha": "2026-12-15T07:42:00Z"
+          "url": "https://finnhub.io/api/news?id=0dbf56d1ae3ef57b10e2254f0bd81675fcd78e7f3974f10c65098f83b8c1f255",
+          "fecha": "2026-12-15T18:41:39Z"
+        },
+        {
+          "titulo": "FINRA Margin Debt Update: The Leverage Downtrend I Warned You About Is Here",
+          "fuente": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=9bbe5f0ce00ab79e10d67c8668ece42168b98f983c875855f412efacc19e311a",
+          "fecha": "2026-12-15T18:20:33Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AAPL",
+      "nombre": "Apple",
+      "precio": 327.68,
+      "cambio_pct": -1.5,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "Sigue posicionada como una de las marcas más influyentes del mundo.",
+        "Las perspectivas a largo plazo para sus servicios y ventas siguen estables."
+      ],
+      "riesgos": [
+        "El aumento en los costos de chips de memoria amenaza sus márgenes de ganancia.",
+        "La acción cayó 1.5% arrastrada por la debilidad general de la tecnología."
+      ],
+      "noticias": [
+        {
+          "titulo": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b39d1d33d1b83bdbc8adcbe270388896617f49c92636b6a1c0e0b592eda77544",
+          "fecha": "2026-12-16T01:30:04Z"
+        },
+        {
+          "titulo": "Apple: A Closer Look At Its Growth Equation And Margin Pressures",
+          "fuente": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=c2dd5c48e145379871fe8fac968528357e9206533025f6562b6a2db8348affa2",
+          "fecha": "2026-12-15T23:49:02Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AMZN",
+      "nombre": "Amazon",
+      "precio": 250.87,
+      "cambio_pct": -0.95,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "Varios analistas la ubican como una de las acciones grandes favoritas para el próximo periodo.",
+        "Continúa expandiendo con éxito sus entregas ultrarrápidas de 30 minutos."
+      ],
+      "riesgos": [
+        "Tensiones laborales con sindicatos de repartidores en ciudades clave.",
+        "El ánimo bajista del mercado limita las subidas inmediatas."
+      ],
+      "noticias": [
+        {
+          "titulo": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=87b8027e03365d78f18e6512904507390ff67876f28cecc85a9dfa4f0d6f629e",
+          "fecha": "2026-12-15T23:08:00Z"
+        },
+        {
+          "titulo": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f58012afa50795561771776c59df5e309cfe5acb772ff82deea8b9d8ec94f9b7",
+          "fecha": "2026-12-15T23:07:05Z"
+        },
+        {
+          "titulo": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=35071be4179edd23c40a8d6eeb9440f285aec613e0b0ffac33a6edfc579ae867",
+          "fecha": "2026-12-15T22:50:56Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "EC",
+      "nombre": "Ecopetrol (ADR)",
+      "precio": 12.17,
+      "cambio_pct": -1.62,
+      "senal": "MANTENER",
+      "confianza": 55,
+      "razones": [
+        "Aparece con buenas calificaciones de valor y dividendos en listados recientes.",
+        "Tiene planes de reactivación energética y de gas con Venezuela."
+      ],
+      "riesgos": [
+        "El petróleo cayó a mínimos de cuatro meses a nivel global.",
+        "Alta incertidumbre política y operativa en proyectos transfronterizos."
+      ],
+      "noticias": [
+        {
+          "titulo": "Ecopetrol Eyes Venezuela Oil Fields Recovery, Gas Pipeline Revival",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=41c41e395a4011a3278fc690ca408fde048517a162e5bd64ab1b825e37bb34ee",
+          "fecha": "2026-12-15T15:48:00Z"
+        },
+        {
+          "titulo": "Best Income Stocks to Buy for December 14th",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c8e852aab77910487b6f09a97f67f367c8d7f82e85f9d5beb997a16d6d6c25b5",
+          "fecha": "2026-12-14T10:16:00Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "MSFT",
+      "nombre": "Microsoft",
+      "precio": 422.28,
+      "cambio_pct": -1.38,
+      "senal": "MANTENER",
+      "confianza": 55,
+      "razones": [
+        "Analistas de JPMorgan consideran exagerados los temores de mercado tras su reciente caída.",
+        "La empresa mantiene liderazgo indiscutible en la infraestructura tecnológica global."
+      ],
+      "riesgos": [
+        "Crecen las críticas sobre el enorme gasto en inteligencia artificial frente a su baja productividad actual.",
+        "El sector tecnológico continúa corrigiendo a la baja."
+      ],
+      "noticias": [
+        {
+          "titulo": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f85b0cf8c08f211aec9d1621cbce966cda6877b3846c930c73f2c23db41141ae",
+          "fecha": "2026-12-15T22:39:16Z"
+        },
+        {
+          "titulo": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=908b6aa672eacd2f92339043e46b8696640380b67409b6d179aa5085cf7fd245",
+          "fecha": "2026-12-15T22:30:00Z"
         }
       ]
     },
     {
       "simbolo": "GOOGL",
       "nombre": "Alphabet (Google)",
-      "precio": 266.59,
-      "cambio_pct": -0.84,
+      "precio": 262.57,
+      "cambio_pct": -1.51,
       "senal": "MANTENER",
       "confianza": 55,
       "razones": [
-        "Nuevas investigaciones sobre cuántica y ciberseguridad generan ruido pero sin impacto inmediato en ingresos.",
-        "El precio muestra una caída moderada menor al 1%."
+        "Continúa ampliando alianzas estratégicas para llevar sus modelos de inteligencia artificial a empresas.",
+        "Cotiza a múltiplos más moderados que otros rivales del sector."
       ],
       "riesgos": [
-        "Presión regulatoria y competencia creciente en el espacio de IA y publicidad."
+        "El mercado castiga actualmente a las grandes empresas que gastan mucho en centros de datos.",
+        "La acción retrocedió 1.5% acompañando la caída del índice general."
       ],
       "noticias": [
         {
-          "titulo": "Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.",
+          "titulo": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4aa01a203eb6e4c9bb218923bd74455687a94e0f9c087e41693617b460266836",
-          "fecha": "2026-12-15T09:20:02Z"
+          "url": "https://finnhub.io/api/news?id=b6510e1556824bcf7a8d0b6ba778627bb5a733846f8d424a10197b654d303cb5",
+          "fecha": "2026-12-16T00:31:54Z"
+        },
+        {
+          "titulo": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=267f2dbb41a625f3b2aad1c333ff4c4937b16b67228915b289fe7ee16d30fa95",
+          "fecha": "2026-12-16T00:16:32Z"
         }
       ]
     },
     {
-      "simbolo": "TSLA",
-      "nombre": "Tesla",
-      "precio": 362.57,
-      "cambio_pct": 3.84,
+      "simbolo": "META",
+      "nombre": "Meta",
+      "precio": 657.72,
+      "cambio_pct": -0.22,
       "senal": "MANTENER",
       "confianza": 55,
       "razones": [
-        "A pesar de subir un 3.8% hoy y mantener la recomendación de compra de Stifel, enfrenta recortes en precio objetivo.",
-        "Nuevos riesgos políticos en Texas y retos regulatorios locales para Elon Musk."
+        "Mostró mayor resistencia que el resto de tecnológicas, cayendo solo 0.2% hoy.",
+        "Mantiene recomendaciones positivas por parte de analistas de inversión."
       ],
       "riesgos": [
-        "Extrema volatilidad y posibles impactos por la revisión de beneficios fiscales en su estado principal."
+        "Propuestas legislativas en EE. UU. buscan gravar el consumo eléctrico de centros de datos de IA.",
+        "Dudas del mercado sobre cuándo se monetizará el gasto masivo en infraestructura."
       ],
       "noticias": [
         {
-          "titulo": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside",
+          "titulo": "Amazon & Meta shares could rise before their free cash flow rebounds",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d98f99a48d355a26ecc22b8310e2231ff29cadae4c5312b4d73289206c75ab49",
-          "fecha": "2026-12-15T06:00:35Z"
+          "url": "https://finnhub.io/api/news?id=3db15a1cdfa420f5427b115d94184097a8c8f18f0c1bc1c8366a0ab462691c40",
+          "fecha": "2026-12-16T02:56:41Z"
         },
         {
-          "titulo": "‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges",
+          "titulo": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f348e229d924d705ba9ca693e1d8dc9d6d3d5993c7201093d5d480f190ee6ddb",
-          "fecha": "2026-12-15T04:05:04Z"
+          "url": "https://finnhub.io/api/news?id=35071be4179edd23c40a8d6eeb9440f285aec613e0b0ffac33a6edfc579ae867",
+          "fecha": "2026-12-15T22:50:56Z"
         },
         {
-          "titulo": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
+          "titulo": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=df457b4d45f6c2e9c4248078bd9e19792e59baab7e3498177c7e5c99ad5e74b5",
-          "fecha": "2026-12-15T00:12:37Z"
+          "url": "https://finnhub.io/api/news?id=9b72e7f902c344ca2fa799eb434602398211597882bf5e4ba1acf1d669c7c577",
+          "fecha": "2026-12-15T21:59:28Z"
         }
       ]
     },
     {
       "simbolo": "CIB",
       "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 78.3,
-      "cambio_pct": -1.14,
+      "precio": 78.33,
+      "cambio_pct": 0.04,
       "senal": "MANTENER",
-      "confianza": 50,
+      "confianza": 40,
       "razones": [
-        "No hay noticias recientes que justifiquen un cambio drástico de postura.",
-        "El precio bajó levemente en línea con el comportamiento general de los ADRs colombianos."
+        "El precio se mantuvo prácticamente plano hoy sin variaciones bruscas.",
+        "No hay noticias negativas directas sobre la entidad financiera."
       ],
       "riesgos": [
-        "Dependencia de las tasas de interés locales en Colombia y la tasa de cambio."
+        "Falta total de catalizadores o noticias recientes para prever su dirección a corto plazo."
       ],
       "noticias": []
     }

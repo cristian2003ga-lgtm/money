@@ -1446,21 +1446,33 @@
       "senal": "COMPRAR",
       "confianza": 65,
       "precio": 366.18,
-      "fecha": "2026-12-16T06:28:43Z"
+      "fecha": "2026-12-16T06:28:43Z",
+      "precio_final": 377.15,
+      "cambio_pct": 3.0,
+      "fecha_evaluacion": "2026-12-17T18:24:30Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "NVDA",
       "senal": "VENDER",
       "confianza": 70,
       "precio": 119.22,
-      "fecha": "2026-12-16T06:28:43Z"
+      "fecha": "2026-12-16T06:28:43Z",
+      "precio_final": 137.37,
+      "cambio_pct": 15.22,
+      "fecha_evaluacion": "2026-12-17T18:24:30Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "AMZN",
       "senal": "MANTENER",
       "confianza": 60,
       "precio": 250.87,
-      "fecha": "2026-12-16T06:28:43Z"
+      "fecha": "2026-12-16T06:28:43Z",
+      "precio_final": 259.59,
+      "cambio_pct": 3.48,
+      "fecha_evaluacion": "2026-12-17T18:24:30Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "NVDA",
@@ -1524,28 +1536,56 @@
       "confianza": 50,
       "precio": 363.56,
       "fecha": "2026-12-16T21:42:47Z"
+    },
+    {
+      "simbolo": "SPY",
+      "senal": "MANTENER",
+      "confianza": 65,
+      "precio": 717.41,
+      "fecha": "2026-12-17T18:24:30Z"
+    },
+    {
+      "simbolo": "GOOGL",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 278.56,
+      "fecha": "2026-12-17T18:24:30Z"
+    },
+    {
+      "simbolo": "AMZN",
+      "senal": "MANTENER",
+      "confianza": 55,
+      "precio": 259.59,
+      "fecha": "2026-12-17T18:24:30Z"
+    },
+    {
+      "simbolo": "META",
+      "senal": "MANTENER",
+      "confianza": 55,
+      "precio": 708.46,
+      "fecha": "2026-12-17T18:24:30Z"
     }
   ],
   "estadisticas": {
-    "total": 131,
-    "aciertos": 52,
-    "porcentaje": 39.7,
-    "pendientes": 12,
+    "total": 134,
+    "aciertos": 53,
+    "porcentaje": 39.6,
+    "pendientes": 13,
     "por_senal": {
       "MANTENER": {
-        "total": 109,
+        "total": 110,
         "aciertos": 42,
-        "porcentaje": 38.5
+        "porcentaje": 38.2
       },
       "VENDER": {
-        "total": 6,
+        "total": 7,
         "aciertos": 3,
-        "porcentaje": 50.0
+        "porcentaje": 42.9
       },
       "COMPRAR": {
-        "total": 16,
-        "aciertos": 7,
-        "porcentaje": 43.8
+        "total": 17,
+        "aciertos": 8,
+        "porcentaje": 47.1
       }
     }
   }

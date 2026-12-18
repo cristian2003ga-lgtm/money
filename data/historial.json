@@ -1642,13 +1642,20 @@
       "confianza": 45,
       "precio": 79.95,
       "fecha": "2026-12-17T22:30:04Z"
+    },
+    {
+      "simbolo": "EC",
+      "senal": "MANTENER",
+      "confianza": 65,
+      "precio": 12.18,
+      "fecha": "2026-12-18T18:05:04Z"
     }
   ],
   "estadisticas": {
     "total": 143,
     "aciertos": 59,
     "porcentaje": 41.3,
-    "pendientes": 10,
+    "pendientes": 11,
     "por_senal": {
       "MANTENER": {
         "total": 114,

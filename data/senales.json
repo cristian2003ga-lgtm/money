@@ -1,23 +1,138 @@
 {
-  "actualizado": "2026-12-18T18:05:04Z",
+  "actualizado": "2026-12-18T21:53:39Z",
   "demo": false,
-  "resumen_mercado": "El mercado estadounidense muestra un rebote tras días de caídas, impulsado por el sector tecnológico. Sin embargo, persisten dudas sobre la inflación por la IA y tensiones geopolíticas. Se recomienda cautela y no perseguir subidas repentinas.",
+  "resumen_mercado": "Los mercados estadounidenses rebotaron con fuerza hoy tras jornadas de ventas, liderados por el sector tecnológico. Sin embargo, las tensiones geopolíticas en Medio Oriente y la incertidumbre sobre tasas de interés siguen generando cautela para los próximos días.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
-      "simbolo": "EC",
-      "nombre": "Ecopetrol (ADR)",
-      "precio": 12.18,
-      "cambio_pct": -2.95,
+      "simbolo": "MSFT",
+      "nombre": "Microsoft",
+      "precio": 452.15,
+      "cambio_pct": 2.95,
       "senal": "MANTENER",
       "confianza": 65,
       "razones": [
-        "Presentó su plan estratégico 'El Renacer' con metas de producción e inversiones.",
-        "UBS mantuvo recomendación neutral, aunque redujo su precio objetivo a 14 dólares."
+        "Morgan Stanley la destacó como acción favorita de software empresarial para 2027.",
+        "El precio ya subió cerca de 3% hoy, por lo que entrar de inmediato puede tener poco margen a corto plazo."
       ],
       "riesgos": [
-        "La acción cayó cerca del 3% hoy por dudas sobre el alto gasto de capital.",
-        "Riesgos regulatorios y políticos en el sector petrolero local."
+        "Altas inversiones de capital en IA que consumen gran parte del flujo de caja."
+      ],
+      "noticias": [
+        {
+          "titulo": "Citi Cuts Microsoft Stock Target to $650 but Remains Bullish",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f7c4123b3ac67593d3866ee4d4c75adf8e103acd2f01935fe1769a91b9dbe2ae",
+          "fecha": "2026-12-18T18:09:01Z"
+        },
+        {
+          "titulo": "Microsoft Stock Named Top Large-Cap Pick For 2027",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d106c1b2cdce710790dde3b8daed98d553d6feef1d9564e4b0035431f0b30340",
+          "fecha": "2026-12-18T17:30:12Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "SPY",
+      "nombre": "ETF S&P 500",
+      "precio": 727.39,
+      "cambio_pct": 1.15,
+      "senal": "MANTENER",
+      "confianza": 65,
+      "razones": [
+        "Buen rebote diario (+1.1%) tras tocar zonas de sobreventa.",
+        "Declaraciones recientes de miembros de la Fed alertan sobre posibles alzas de tasas futuras."
+      ],
+      "riesgos": [
+        "Rendimientos de bonos elevados que compiten contra las valoraciones de las acciones."
+      ],
+      "noticias": [
+        {
+          "titulo": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3d5d42e1e4060d0cb6790513821d18af18f3406e8d68bb53b4edfae34e44186c",
+          "fecha": "2026-12-18T17:43:09Z"
+        },
+        {
+          "titulo": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e18c6b0597c8fb0f6144e31e22daebd16adf3999631315fd5cba7e4b1f352308",
+          "fecha": "2026-12-18T15:09:52Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AAPL",
+      "nombre": "Apple",
+      "precio": 337.76,
+      "cambio_pct": 2.75,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "La acción subió más de 2.7% hoy acompañando el rebote del mercado.",
+        "El recorte en el desarrollo del Vision Pro muestra pragmatismo pero reduce expectativas de nuevos ingresos."
+      ],
+      "riesgos": [
+        "Posible presión en márgenes en 2027 por mayores costos de memoria."
+      ],
+      "noticias": [
+        {
+          "titulo": "Apple (AAPL) Is Scaling Back Vision Pro Development",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f503621c8e30a7822cfaa3a0c36a4b8c44a494650ae5f0e0270a0da7ed6d8231",
+          "fecha": "2026-12-18T19:11:35Z"
+        },
+        {
+          "titulo": "MoffettNathanson Flags Growing Risks for Apple Stock in 2027",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=4c48e3d1f2822fd6cb91df01e62b1737175c2d09470d03fa9fabc6e1dd077924",
+          "fecha": "2026-12-18T18:07:52Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "META",
+      "nombre": "Meta",
+      "precio": 712.46,
+      "cambio_pct": 1.23,
+      "senal": "MANTENER",
+      "confianza": 60,
+      "razones": [
+        "RBC la seleccionó como una de sus mejores ideas de inversión para 2027.",
+        "Enfrenta reveses legales recientes en Reino Unido por cálculo de multas."
+      ],
+      "riesgos": [
+        "Riesgos regulatorios en Europa y continuo incremento en gastos de capital."
+      ],
+      "noticias": [
+        {
+          "titulo": "Meta Loses UK Court Fight Over 10% Revenue Penalty Rules",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6e95a1a23ed3d88e933b5df1f66eb01d52117cbc4e8933a8f38c0aeb7fd580cd",
+          "fecha": "2026-12-18T18:12:51Z"
+        },
+        {
+          "titulo": "Meta Stocks Rise as RBC Names It a Best Idea for 2027",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=595661ba280786819e7a985db41253972775e65d017144bd0777a3858c353777",
+          "fecha": "2026-12-18T16:50:47Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "EC",
+      "nombre": "Ecopetrol (ADR)",
+      "precio": 12.12,
+      "cambio_pct": -3.43,
+      "senal": "MANTENER",
+      "confianza": 55,
+      "razones": [
+        "El nuevo plan estratégico 'El Renacer' busca asegurar producción a largo plazo.",
+        "El mercado reaccionó con caídas hoy (-3.4%) y UBS rebajó su precio objetivo."
+      ],
+      "riesgos": [
+        "Alto gasto de capital necesario que puede presionar las finanzas de la empresa."
       ],
       "noticias": [
         {
@@ -35,256 +150,136 @@
       ]
     },
     {
-      "simbolo": "SPY",
-      "nombre": "ETF S&P 500",
-      "precio": 726.02,
-      "cambio_pct": 0.96,
-      "senal": "MANTENER",
-      "confianza": 65,
-      "razones": [
-        "El índice rebotó casi un 1% tras entrar en niveles de sobreventa técnica.",
-        "Diversificación adecuada que reduce el impacto de tropiezos en empresas individuales."
-      ],
-      "riesgos": [
-        "Comentarios de la Reserva Federal sobre tasas altas por presiones de inflación."
-      ],
-      "noticias": [
-        {
-          "titulo": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e18c6b0597c8fb0f6144e31e22daebd16adf3999631315fd5cba7e4b1f352308",
-          "fecha": "2026-12-18T15:09:52Z"
-        },
-        {
-          "titulo": "Glancing Back at a Busy Week of Market Data",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=14669dbb30fdff75c2feb3228469b6326e0055f5400b3d2164a7f0b05d3f40df",
-          "fecha": "2026-12-18T14:25:00Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AAPL",
-      "nombre": "Apple",
-      "precio": 337.54,
-      "cambio_pct": 2.68,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "La acción subió más del 2.6% apoyada por el optimismo en semiconductores.",
-        "Reportes destacan una demanda sólida de grandes fondos en el trimestre."
-      ],
-      "riesgos": [
-        "El precio ya incorporó el rebote del día y podría frenarse a corto plazo."
-      ],
-      "noticias": [
-        {
-          "titulo": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9c27753fe24feba1ba8fed42e1ad44ec71c35389bab5866f7bfc86dd51a92d39",
-          "fecha": "2026-12-18T15:20:02Z"
-        },
-        {
-          "titulo": "Underweight Position in Apple (AAPL) Detracts as Stock Rallies on Strong Demand",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b9d0648eacec5ee442ceaabdfd2393a8571f3edc3c97da38117f6030a7e0704b",
-          "fecha": "2026-12-18T14:03:26Z"
-        }
-      ]
-    },
-    {
       "simbolo": "NVDA",
       "nombre": "Nvidia",
-      "precio": 139.03,
-      "cambio_pct": 0.91,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "Los ingresos de TSMC confirman que la demanda de chips de IA sigue viva.",
-        "El precio se mantuvo estable con ligera alza del 0.9%."
-      ],
-      "riesgos": [
-        "Mayores presiones de cumplimiento y controles a la exportación de microchips."
-      ],
-      "noticias": [
-        {
-          "titulo": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=fb4c99cb0df2c2c41165f2e1a9f0b9c2d52870b08e9a2d26ba1189c8a3055d4f",
-          "fecha": "2026-12-18T15:22:03Z"
-        },
-        {
-          "titulo": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9c27753fe24feba1ba8fed42e1ad44ec71c35389bab5866f7bfc86dd51a92d39",
-          "fecha": "2026-12-18T15:20:02Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "GOOGL",
-      "nombre": "Alphabet (Google)",
-      "precio": 282.79,
-      "cambio_pct": 1.03,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "Avanzan las negociaciones para renovar su acuerdo de datos con Reddit.",
-        "Mantiene un avance moderado del 1% sin sobresaltos operativos."
-      ],
-      "riesgos": [
-        "El alto gasto de capital en infraestructura de IA genera dudas de rentabilidad."
-      ],
-      "noticias": [
-        {
-          "titulo": "Reddit Says Google Data Deal Has Entered Final Stretch",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3dc01434c77b032b6220c095f515b4b49a31fd6f4a7bfca3ebfb2da26ee44c60",
-          "fecha": "2026-12-18T15:02:26Z"
-        },
-        {
-          "titulo": "Can Alphabet's Business Pay For Its Spending?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0100f5f34a3d542412df7b2e14b44eaac57a2f409804a8e31ee0b97e14f6ef37",
-          "fecha": "2026-12-18T14:59:03Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "MSFT",
-      "nombre": "Microsoft",
-      "precio": 448.55,
-      "cambio_pct": 2.13,
+      "precio": 141.22,
+      "cambio_pct": 2.5,
       "senal": "MANTENER",
       "confianza": 55,
       "razones": [
-        "El precio rebotó más del 2% siguiendo la ola tecnológica.",
-        "El negocio de IA sigue creciendo con proyecciones positivas hacia 2027."
+        "Rebotó 2.5% hoy tras días de ventas generalizadas en tecnología.",
+        "La fuerte caída de Micron demuestra que el sector de chips sigue muy nervioso."
       ],
       "riesgos": [
-        "Noticias señalan desaceleración en el crecimiento de usuarios de pago en Copilot."
+        "Alta volatilidad del sector semiconductores a corto plazo."
       ],
       "noticias": [
         {
-          "titulo": "Microsoft’s Copilot Reportedly Has 38 Million Paid Seats, and Growth Is Slowing. That’s a Problem for Its AI Payback",
+          "titulo": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027.",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ca024824658d8853a3073936da96531fb4587cb6db154398018005597afaa344",
-          "fecha": "2026-12-18T15:51:24Z"
+          "url": "https://finnhub.io/api/news?id=39cf236df29e7ffe1a2d804b4f70e2f280bfb03467b5ae5232d2bb3c3f0e3c9e",
+          "fecha": "2026-12-18T19:35:01Z"
         },
         {
-          "titulo": "Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027",
+          "titulo": "Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9a6f22a38faf59a9335fc1f982a3902770d7363f80b2766c5e6d155d421dc064",
-          "fecha": "2026-12-18T14:47:48Z"
+          "url": "https://finnhub.io/api/news?id=0d8a48d02c92f948b75db1032bbee9d3f02813651ea8e33b84d1ed55db8e5ed3",
+          "fecha": "2026-12-18T18:55:50Z"
         }
       ]
     },
     {
       "simbolo": "AMZN",
       "nombre": "Amazon",
-      "precio": 265.79,
-      "cambio_pct": 2.45,
+      "precio": 264.38,
+      "cambio_pct": 1.91,
       "senal": "MANTENER",
       "confianza": 55,
       "razones": [
-        "Subió más del 2.4% acompañando la recuperación del mercado.",
-        "Mantiene su liderazgo operativo en comercio electrónico e infraestructura tecnológica."
+        "Acompañó la subida del mercado con un avance de casi 2%.",
+        "Nuevas reglas laborales en Nueva York podrían complicar su logística."
       ],
       "riesgos": [
-        "Nueva regulación laboral en Nueva York podría elevar costos de entrega."
+        "Aumento en costos operativos de entrega y licencias de almacenes."
       ],
       "noticias": [
         {
-          "titulo": "Amazon Threatens to Serve New York City “From Surrounding Areas Instead.” UPS Could Be the Real Winner",
+          "titulo": "Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ef10c58151eb509c7250932e84ab7e96b7c1e253d5111674b2dccfbd8708135d",
-          "fecha": "2026-12-18T15:41:30Z"
+          "url": "https://finnhub.io/api/news?id=cd8dc0bf1ba6e7be0537d641e37633fce7e561b60ff057990acf2c598aff3ef2",
+          "fecha": "2026-12-18T18:26:32Z"
         },
         {
-          "titulo": "Will NYC's new delivery rules drive up Amazon prices?",
+          "titulo": "Amazon Risks Higher Delivery Costs After 41-8 New York Vote",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4196ec32e857f7ef1c177d547920fd3b4631508e33d752262b0bc4f26ce7098f",
-          "fecha": "2026-12-18T14:54:19Z"
+          "url": "https://finnhub.io/api/news?id=f8f93e884014b224ddcc00c778aab8b8793e5cd33ff29893542290c0f91d578b",
+          "fecha": "2026-12-18T18:18:23Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet (Google)",
+      "precio": 282.49,
+      "cambio_pct": 0.92,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "Tuvo un avance modesto (+0.9%) y no cuenta con noticias determinantes hoy.",
+        "Los acuerdos de datos y el debate sobre gasto en IA mantienen expectativas mixtas."
+      ],
+      "riesgos": [
+        "Creciente costo para procesar búsquedas impulsadas por inteligencia artificial."
+      ],
+      "noticias": [
+        {
+          "titulo": "2 Reasons to Buy Alphabet Stock Heading Into 2027, and 1 Reason to Hesitate",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=dd26b0cb0fc39c57a76d6b7b0e1b32d4fa480ad64fab46889d653e11ee38902b",
+          "fecha": "2026-12-18T18:42:01Z"
+        },
+        {
+          "titulo": "Reddit (RDDT) Valuation Back In Focus As Google Data Deal Nears Final 120 Days",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=9c51d7ed806ec78c54a7a7e1d7d72eac127f72de75d979ce16714cd1ee1fc7e8",
+          "fecha": "2026-12-18T18:08:23Z"
         }
       ]
     },
     {
       "simbolo": "TSLA",
       "nombre": "Tesla",
-      "precio": 390.36,
-      "cambio_pct": 3.81,
+      "precio": 393.33,
+      "cambio_pct": 4.6,
       "senal": "MANTENER",
       "confianza": 50,
       "razones": [
-        "Fuerte subida del 3.8% hoy por el rebote general de las acciones de crecimiento.",
-        "Volumen alto de operaciones que favorece movimientos especulativos rápidos."
+        "Subió un fuerte 4.6% hoy impulsada por ajustes al alza de analistas.",
+        "La suspensión temporal de Cybercab en Texas tras un accidente es una alerta técnica importante."
       ],
       "riesgos": [
-        "Un choque de su robotaxi en Texas pone trabas a su plan de expansión.",
-        "Alta volatilidad que puede borrar ganancias del día rápidamente."
+        "Problemas y restricciones regulatorias en el despliegue de conducción autónoma."
       ],
       "noticias": [
         {
-          "titulo": "Another Threat to Its Future, Tesla Robotaxi Crash",
+          "titulo": "Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1de0e6143db51eb1f82854dc31ea120393af39c1a0a8921acd8899565ee3f17c",
-          "fecha": "2026-12-18T15:38:37Z"
+          "url": "https://finnhub.io/api/news?id=ce1d2bc8ef4d5181655d9b11d3e9b5c255aace6c7b115828673a1c0300d2e71d",
+          "fecha": "2026-12-18T19:13:41Z"
         },
         {
-          "titulo": "Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion",
+          "titulo": "Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=62df2cf5da4791221ba9cdcce21e82e16109fff06fd200e307c81e7ee7e63574",
-          "fecha": "2026-12-18T14:40:09Z"
+          "url": "https://finnhub.io/api/news?id=118bb4c088d144bea5abedefeeaedd853cdb1794b8e4ce3034d9b0b4cbbeef96",
+          "fecha": "2026-12-18T18:15:55Z"
         }
       ]
     },
     {
       "simbolo": "CIB",
       "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 78.75,
-      "cambio_pct": -1.5,
+      "precio": 78.82,
+      "cambio_pct": -1.41,
       "senal": "MANTENER",
       "confianza": 40,
       "razones": [
-        "No se reportaron noticias corporativas recientes relevantes hoy.",
-        "La caída diaria del 1.5% parece responder al flujo general del mercado local."
+        "No presenta noticias corporativas recientes.",
+        "La caída diaria fue moderada y no hay catalizadores claros a corto plazo."
       ],
       "riesgos": [
-        "Sensibilidad a tasas de interés en Colombia y a la tasa de cambio peso-dólar."
+        "Sensibilidad a las decisiones de tasas del Banco de la República y al dólar."
       ],
       "noticias": []
-    },
-    {
-      "simbolo": "META",
-      "nombre": "Meta",
-      "precio": 715.37,
-      "cambio_pct": 1.64,
-      "senal": "MANTENER",
-      "confianza": 0,
-      "razones": [
-        "Sin análisis disponible"
-      ],
-      "riesgos": [],
-      "noticias": [
-        {
-          "titulo": "Why Oracle Stock Surged Over 20% This Week",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=566a3864690decbb1e96e51a4d6453caafdf5cd85a79d4b3e98d34ed81c7a5c4",
-          "fecha": "2026-12-18T15:50:24Z"
-        },
-        {
-          "titulo": "Oracle Stock Has Risen for 5 Straight Days. Buy or Take Profits?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a2f4bc310144f14fe757e5a5566c8876dc2ad68015792f48817e3f87e2b39475",
-          "fecha": "2026-12-18T15:08:36Z"
-        },
-        {
-          "titulo": "Spider AF Adds TikTok Ads API Integration to Automate Audience Exclusions",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3ad6965ffb5d90d0c08674c7a51186e8db7b29c0810ab2e20b40fe846eb1fd16",
-          "fecha": "2026-12-18T14:30:00Z"
-        }
-      ]
     }
   ]
 }

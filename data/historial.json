@@ -1578,28 +1578,44 @@
       "senal": "MANTENER",
       "confianza": 65,
       "precio": 717.41,
-      "fecha": "2026-12-17T18:24:30Z"
+      "fecha": "2026-12-17T18:24:30Z",
+      "precio_final": 727.39,
+      "cambio_pct": 1.39,
+      "fecha_evaluacion": "2026-12-18T21:53:39Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "GOOGL",
       "senal": "MANTENER",
       "confianza": 60,
       "precio": 278.56,
-      "fecha": "2026-12-17T18:24:30Z"
+      "fecha": "2026-12-17T18:24:30Z",
+      "precio_final": 282.49,
+      "cambio_pct": 1.41,
+      "fecha_evaluacion": "2026-12-18T21:53:39Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "AMZN",
       "senal": "MANTENER",
       "confianza": 55,
       "precio": 259.59,
-      "fecha": "2026-12-17T18:24:30Z"
+      "fecha": "2026-12-17T18:24:30Z",
+      "precio_final": 264.38,
+      "cambio_pct": 1.85,
+      "fecha_evaluacion": "2026-12-18T21:53:39Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "META",
       "senal": "MANTENER",
       "confianza": 55,
       "precio": 708.46,
-      "fecha": "2026-12-17T18:24:30Z"
+      "fecha": "2026-12-17T18:24:30Z",
+      "precio_final": 712.46,
+      "cambio_pct": 0.56,
+      "fecha_evaluacion": "2026-12-18T21:53:39Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "EC",
@@ -1649,18 +1665,46 @@
       "confianza": 65,
       "precio": 12.18,
       "fecha": "2026-12-18T18:05:04Z"
+    },
+    {
+      "simbolo": "SPY",
+      "senal": "MANTENER",
+      "confianza": 65,
+      "precio": 727.39,
+      "fecha": "2026-12-18T21:53:39Z"
+    },
+    {
+      "simbolo": "META",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 712.46,
+      "fecha": "2026-12-18T21:53:39Z"
+    },
+    {
+      "simbolo": "AMZN",
+      "senal": "MANTENER",
+      "confianza": 55,
+      "precio": 264.38,
+      "fecha": "2026-12-18T21:53:39Z"
+    },
+    {
+      "simbolo": "GOOGL",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 282.49,
+      "fecha": "2026-12-18T21:53:39Z"
     }
   ],
   "estadisticas": {
-    "total": 143,
-    "aciertos": 59,
-    "porcentaje": 41.3,
+    "total": 147,
+    "aciertos": 62,
+    "porcentaje": 42.2,
     "pendientes": 11,
     "por_senal": {
       "MANTENER": {
-        "total": 114,
-        "aciertos": 43,
-        "porcentaje": 37.7
+        "total": 118,
+        "aciertos": 46,
+        "porcentaje": 39.0
       },
       "VENDER": {
         "total": 7,

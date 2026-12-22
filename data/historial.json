@@ -1807,13 +1807,27 @@
       "confianza": 45,
       "precio": 81.15,
       "fecha": "2026-12-21T21:39:37Z"
+    },
+    {
+      "simbolo": "NVDA",
+      "senal": "VENDER",
+      "confianza": 70,
+      "precio": 135.2,
+      "fecha": "2026-12-22T19:53:56Z"
+    },
+    {
+      "simbolo": "META",
+      "senal": "MANTENER",
+      "confianza": 55,
+      "precio": 732.7,
+      "fecha": "2026-12-22T19:53:56Z"
     }
   ],
   "estadisticas": {
     "total": 158,
     "aciertos": 65,
     "porcentaje": 41.1,
-    "pendientes": 10,
+    "pendientes": 12,
     "por_senal": {
       "MANTENER": {
         "total": 128,

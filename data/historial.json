@@ -1917,13 +1917,41 @@
       "confianza": 45,
       "precio": 81.22,
       "fecha": "2026-12-23T00:21:32Z"
+    },
+    {
+      "simbolo": "AAPL",
+      "senal": "COMPRAR",
+      "confianza": 65,
+      "precio": 342.97,
+      "fecha": "2026-12-23T19:34:25Z"
+    },
+    {
+      "simbolo": "NVDA",
+      "senal": "COMPRAR",
+      "confianza": 65,
+      "precio": 138.74,
+      "fecha": "2026-12-23T19:34:25Z"
+    },
+    {
+      "simbolo": "SPY",
+      "senal": "COMPRAR",
+      "confianza": 60,
+      "precio": 732.67,
+      "fecha": "2026-12-23T19:34:25Z"
+    },
+    {
+      "simbolo": "AMZN",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 272.34,
+      "fecha": "2026-12-23T19:34:25Z"
     }
   ],
   "estadisticas": {
     "total": 168,
     "aciertos": 73,
     "porcentaje": 43.5,
-    "pendientes": 10,
+    "pendientes": 14,
     "por_senal": {
       "MANTENER": {
         "total": 136,

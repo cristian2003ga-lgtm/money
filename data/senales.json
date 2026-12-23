@@ -1,254 +1,272 @@
 {
-  "actualizado": "2026-12-23T00:21:32Z",
+  "actualizado": "2026-12-23T19:34:25Z",
   "demo": false,
-  "resumen_mercado": "El mercado general muestra cautela por nuevas restricciones a la exportación de chips en EE. UU. y tensiones geopolíticas en Oriente Medio y Ucrania. El petróleo subió más de 3%, lo que favorece al sector energético, mientras que la tecnología lideró las caídas.",
+  "resumen_mercado": "El mercado muestra un optimismo moderado con ligeras alzas, impulsado por el inicio de la temporada festiva, a pesar de la preocupación por una inflación persistente (PCE caliente) y tensiones geopolíticas globales.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
-      "simbolo": "AMZN",
-      "nombre": "Amazon",
-      "precio": 272.83,
-      "cambio_pct": 1.19,
+      "simbolo": "AAPL",
+      "nombre": "Apple",
+      "precio": 342.97,
+      "cambio_pct": 0.42,
       "senal": "COMPRAR",
       "confianza": 65,
       "razones": [
-        "Aseguró suministro de energía nuclear a largo plazo con X-Energy para sus centros de datos.",
-        "Mostró fuerza relativa subiendo 1.19% en un día negativo para el sector tecnológico general."
+        "Apple lidera al grupo de las 'Magníficas Siete' con un fuerte desempeño y ganancias anuales sólidas.",
+        "El precio se mantiene estable al alza, reflejando confianza de los inversionistas."
       ],
       "riesgos": [
-        "Presión bajista si continúa la venta masiva en el índice Nasdaq."
+        "Costos de memoria y posibles presiones inflacionarias generales."
       ],
       "noticias": [
         {
-          "titulo": "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley",
+          "titulo": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c41abcac1b8a7f3e15e8c7379421cea4a8be2cb3c26477aac544f04e9ad947c2",
-          "fecha": "2026-12-22T23:14:53Z"
+          "url": "https://finnhub.io/api/news?id=450c5d29107ac16c5850ae286421f26e0db110bb4a81e803cad1f7cae2199d3c",
+          "fecha": "2026-12-23T17:20:03Z"
         },
         {
-          "titulo": "Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?",
+          "titulo": "Apple Stock Leads the Magnificent Seven With a 26% Gain. Memory Costs Are Next",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b44b69d10a3871d9aceb86c378d77ad8a2da98b60a5239977a2ecbed9b774d7c",
-          "fecha": "2026-12-22T22:10:17Z"
+          "url": "https://finnhub.io/api/news?id=4b5cbaf04a195659bf8daac32c183ca8095eff6579511a6e5ad35dd5f9dd9dc5",
+          "fecha": "2026-12-23T17:15:36Z"
         }
       ]
     },
     {
       "simbolo": "NVDA",
       "nombre": "Nvidia",
-      "precio": 134.93,
-      "cambio_pct": -4.6,
-      "senal": "VENDER",
-      "confianza": 75,
+      "precio": 138.74,
+      "cambio_pct": 2.82,
+      "senal": "COMPRAR",
+      "confianza": 65,
       "razones": [
-        "El Congreso de EE. UU. aprobó leyes más estrictas de control de exportación de chips de IA a China.",
-        "S&P Global redujo inesperadamente la calificación crediticia de la compañía y la acción cayó 4.60% con presión vendedora."
+        "Registra un repunte importante de más del 2.8% hoy respaldado por expectativas de ingresos sólidos en IA.",
+        "La demanda de infraestructura de inteligencia artificial sigue siendo el motor principal de la empresa."
       ],
       "riesgos": [
-        "Posible rebote técnico de alivio tras la fuerte caída del día."
+        "Nuevas restricciones a la exportación de chips a China y posibles riesgos regulatorios."
       ],
       "noticias": [
         {
-          "titulo": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
+          "titulo": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c7f5d39357667154585859e3ae99810906038bf798acd68b58a5c3ab569f020a",
-          "fecha": "2026-12-22T21:32:04Z"
+          "url": "https://finnhub.io/api/news?id=a25345c6c04edc4f6992e7a88aa1c9a1a412e7c1f3f8fa4e729d10b332552dce",
+          "fecha": "2026-12-23T17:40:21Z"
         },
         {
-          "titulo": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
+          "titulo": "Congress Targets China's Access To AI Chips. Beijing Could Hit Back With An Outright Rare Earth Export Ban.",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9266cb47f21e6869f6eb28d08bb98be99e866028a6396a28eba2848919f52795",
-          "fecha": "2026-12-22T21:24:07Z"
+          "url": "https://finnhub.io/api/news?id=63ae555e42eaa5d190c4d65bc042f00637006ece2c6244e706060556c9103338",
+          "fecha": "2026-12-23T17:28:22Z"
         }
       ]
     },
     {
       "simbolo": "SPY",
       "nombre": "ETF S&P 500",
-      "precio": 728.7,
-      "cambio_pct": -0.38,
-      "senal": "MANTENER",
-      "confianza": 65,
+      "precio": 732.67,
+      "cambio_pct": 0.54,
+      "senal": "COMPRAR",
+      "confianza": 60,
       "razones": [
-        "El índice retrocedió de forma moderada (-0.38%), frenando su racha alcista de cuatro días.",
-        "Es prudente esperar que se asimilen las noticias regulatorias sobre tecnología antes de abrir posiciones."
+        "El índice S&P 500 sube más de 0.5% en la jornada, apuntando al inicio del tradicional rally navideño.",
+        "A pesar de datos de inflación altos, la economía general se mantiene fuerte y el mercado muestra resiliencia."
       ],
       "riesgos": [
-        "Aumento en el precio del petróleo que impulse la inflación y retrase recortes de tasas."
+        "Temores sobre futuras alzas de tasas de la Reserva Federal y tensiones geopolíticas."
       ],
       "noticias": [
         {
-          "titulo": "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: ‘Serious Money’",
+          "titulo": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=5a4b01ebc36ddae0df6f215d00626ff6686b03548aad57dc505e397d8e01fb40",
-          "fecha": "2026-12-22T20:30:05Z"
+          "url": "https://finnhub.io/api/news?id=a8143c509ced1418c609d147e205df348fed2fed705ac54b639b9d9308dcd40c",
+          "fecha": "2026-12-23T14:59:22Z"
+        },
+        {
+          "titulo": "Big Morning for Economic Data, Pre-Markets Mixed",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=885fd6179ad98a1170abef7c1da9718d8005696aed1a557210202ccb10dc1396",
+          "fecha": "2026-12-23T14:43:00Z"
         }
       ]
     },
     {
-      "simbolo": "AAPL",
-      "nombre": "Apple",
-      "precio": 341.54,
-      "cambio_pct": -0.14,
+      "simbolo": "MSFT",
+      "nombre": "Microsoft",
+      "precio": 458.89,
+      "cambio_pct": -0.0,
       "senal": "MANTENER",
-      "confianza": 60,
+      "confianza": 55,
       "razones": [
-        "El precio se mantuvo prácticamente plano (-0.14%) a pesar de la caída del sector tecnológico.",
-        "Las menciones en noticias son generales y no alteran sus fundamentales a corto plazo."
+        "Continúa expandiendo su infraestructura de inteligencia artificial con un crecimiento sólido en Azure.",
+        "El precio permanece prácticamente plano hoy sin una dirección clara."
       ],
       "riesgos": [
-        "Un arrastre bajista prolongado en el sector tecnológico estadounidense."
+        "Valuaciones elevadas en comparación con algunos de sus rivales tecnológicos."
       ],
       "noticias": [
         {
-          "titulo": "Why Apple Remains Matt Maley’s Favorite Big Tech Stock",
+          "titulo": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=53706c199f15d7422ba88063bfd20fe4d802995bd91205bf08770db4b05b0fe5",
-          "fecha": "2026-12-22T22:21:30Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "GOOGL",
-      "nombre": "Alphabet (Google)",
-      "precio": 289.92,
-      "cambio_pct": -0.08,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "Gemini gana terreno frente a OpenAI y Anthropic en gasto de desarrolladores.",
-        "El precio se mantuvo casi sin cambios hoy (-0.08%), mostrando equilibrio entre compradores y vendedores."
-      ],
-      "riesgos": [
-        "Incertidumbre regulatoria global sobre infraestructura de IA."
-      ],
-      "noticias": [
+          "url": "https://finnhub.io/api/news?id=276fe8071bce22c00ebc28c45b06e8fe725641e60d87b97d94bcd177f962f236",
+          "fecha": "2026-12-23T17:41:54Z"
+        },
         {
-          "titulo": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
+          "titulo": "Are You Overpaying For Microsoft Stock Versus Its Rivals?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3a6f1a6137b77d563ccec3e7931a224507424068b3a8b3508686443ddf8b8019",
-          "fecha": "2026-12-22T21:10:14Z"
+          "url": "https://finnhub.io/api/news?id=06c003e07765f3d0e9ddaa71a9aa33e0fd0e6736c45ede88f868f28111be6d86",
+          "fecha": "2026-12-23T17:02:43Z"
         }
       ]
     },
     {
       "simbolo": "META",
       "nombre": "Meta",
-      "precio": 732.04,
-      "cambio_pct": 1.32,
+      "precio": 730.68,
+      "cambio_pct": -0.19,
       "senal": "MANTENER",
-      "confianza": 60,
+      "confianza": 55,
       "razones": [
-        "Subió 1.32% desacoplándose de la caída general de las grandes tecnológicas.",
-        "Aunque hay respaldo de analistas en su deuda, el alto gasto en infraestructura de IA divide opiniones."
+        "Consiguió aprobaciones regulatorias clave para sus proyectos de centros de datos de IA.",
+        "El precio muestra estabilidad con una leve baja diaria dentro de un rango normal."
       ],
       "riesgos": [
-        "Gran volumen de gasto de capital que podría presionar el flujo de caja."
+        "Nuevas salvaguardas y límites de tiempo para adolescentes que podrían afectar el engagement."
       ],
       "noticias": [
         {
-          "titulo": "Why the Market Dipped But Meta Platforms (META) Gained Today",
+          "titulo": "Meta Begins Rolling Out New Teen Safeguards, Plans Daily Time Limit for Facebook, Instagram",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2de9470901002eb24aa523f5b0c5ca274a0d04ab506254043fc8fe6d3c0c01b0",
-          "fecha": "2026-12-22T21:45:04Z"
+          "url": "https://finnhub.io/api/news?id=86bfee0dea4e493b0982322a80beb71769cf79463ea8364a621e96cbcffa9e40",
+          "fecha": "2026-12-23T17:34:34Z"
         },
         {
-          "titulo": "Meta Platforms Bonds: Why Morgan Stanley Sees a Buying Opportunity",
+          "titulo": "Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=07b53f0b43ec57476357950369581fb2cbfcb8588b9e688252f6bd63a1b12d04",
-          "fecha": "2026-12-22T21:03:42Z"
-        },
-        {
-          "titulo": "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=66012cac26b868ddac7324fe9da884d0d7e50d469067a4b89d02dd8c43993ac5",
-          "fecha": "2026-12-22T20:47:00Z"
+          "url": "https://finnhub.io/api/news?id=e7dbfbe23a1a45922e2b1b5da84bd54085629922998fd8af495fd35e1a47d98e",
+          "fecha": "2026-12-23T17:15:00Z"
         }
       ]
     },
     {
       "simbolo": "EC",
       "nombre": "Ecopetrol (ADR)",
-      "precio": 12.36,
-      "cambio_pct": 2.74,
+      "precio": 12.41,
+      "cambio_pct": 0.4,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "El precio del petróleo subió más de 3% por tensiones geopolíticas y la acción subió hoy 2.74%.",
-        "No hay noticias internas recientes de la empresa para justificar compras adicionales."
+        "No hay noticias recientes específicas para Ecopetrol hoy.",
+        "Los precios del petróleo caen cerca de un 3% tras descartarse acciones militares inmediatas en Irán, lo que limita su atractivo a corto plazo."
       ],
       "riesgos": [
-        "Si la tensión internacional se modera, el petróleo podría corregir a la baja rápidamente."
+        "La caída en el precio del crudo puede presionar a la baja la acción."
       ],
       "noticias": []
     },
     {
-      "simbolo": "MSFT",
-      "nombre": "Microsoft",
-      "precio": 458.91,
-      "cambio_pct": 0.03,
+      "simbolo": "CIB",
+      "nombre": "Grupo Cibest / Bancolombia (ADR)",
+      "precio": 81.82,
+      "cambio_pct": 0.74,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "La acción cerró estable frente a las turbulencias en semiconductores.",
-        "No presenta noticias corporativas individuales de alto impacto hoy."
+        "Sin noticias corporativas recientes para Bancolombia.",
+        "El comportamiento se mantiene estable en línea con el mercado local."
       ],
       "riesgos": [
-        "Efecto secundario de las nuevas restricciones a la exportación de chips de IA."
+        "Sensibilidad a las tasas de interés locales y fluctuaciones de la tasa de cambio."
+      ],
+      "noticias": []
+    },
+    {
+      "simbolo": "AMZN",
+      "nombre": "Amazon",
+      "precio": 272.34,
+      "cambio_pct": -0.18,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "Variación menor en el precio hoy y noticias mixtas sobre competencia en la nube y retail.",
+        "Buen flujo de caja pero con desafíos regulatorios proyectados para 2027."
+      ],
+      "riesgos": [
+        "Batallas legales y presión competitiva en el sector tecnológico."
       ],
       "noticias": [
         {
-          "titulo": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+          "titulo": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=85ee1b74aa1d753a91a961ffaac272a3b1276e4543d69ce5ad0c4f4b49ed69af",
-          "fecha": "2026-12-22T22:28:02Z"
+          "url": "https://finnhub.io/api/news?id=c55ef6f754eb462d5c68a1f6d784b970788dee5b1771227147f99f0504a0cf82",
+          "fecha": "2026-12-23T17:27:44Z"
+        },
+        {
+          "titulo": "Jeff Bezos Gains Fresh Ammunition in His SpaceX Rivalry",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d0d3066ec24192f299a6d60962b3ce049f3ffeaecde035e5cdfcc70b4e799dd3",
+          "fecha": "2026-12-23T17:12:08Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet (Google)",
+      "precio": 289.36,
+      "cambio_pct": -0.19,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "El precio se mantiene casi sin cambios en una jornada de cautela general para las grandes tecnológicas.",
+        "Se beneficia de la adopción a largo plazo de inteligencia artificial, pero sin catalizadores inmediatos."
+      ],
+      "riesgos": [
+        "Restricciones a los chips de IA y posible desaceleración del gasto corporativo."
+      ],
+      "noticias": [
+        {
+          "titulo": "Global Cognitive Media Market to Reach $45.48 Billion by 2031 as AI Adoption Accelerates | IBM, Google, AWS, Microsoft, and Salesforce Dominate",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ab7be5f8db3592bd5be5d3ddae265d64244abaedd6d03862d98d4aafd27e6f93",
+          "fecha": "2026-12-23T16:51:00Z"
+        },
+        {
+          "titulo": "Is AI A Bubble? Ask Microsoft, Alphabet, Meta, Amazon",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=4d6e8de101d6b74073f1b226d78a98a190599d3ad9487bda27ef571e919dd397",
+          "fecha": "2026-12-23T16:50:08Z"
         }
       ]
     },
     {
       "simbolo": "TSLA",
       "nombre": "Tesla",
-      "precio": 392.16,
-      "cambio_pct": 0.16,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "Pidió permisos para pruebas de robotaxis sin conductor en California, un avance positivo.",
-        "Persisten dudas en el mercado por el alto costo de 8 mil millones de dólares en su fábrica de chips."
-      ],
-      "riesgos": [
-        "Alta volatilidad habitual y reducción reciente de flujo de caja libre."
-      ],
-      "noticias": [
-        {
-          "titulo": "Tesla applied for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=af5263ee8df64020f73b48a1f82d76404a8a348d0e31dad88750e06f39a16deb",
-          "fecha": "2026-12-22T21:47:24Z"
-        },
-        {
-          "titulo": "Tesla’s $8 Billion Chip Gamble: What Do Shareholders Get?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d866399bc36196292d5b053a407a5a83d7413938da5f45b69111f56e70e675db",
-          "fecha": "2026-12-22T20:16:15Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "CIB",
-      "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 81.22,
-      "cambio_pct": 0.09,
+      "precio": 394.66,
+      "cambio_pct": 0.64,
       "senal": "MANTENER",
       "confianza": 45,
       "razones": [
-        "No registra noticias nuevas ni movimientos significativos en su precio hoy.",
-        "El volumen y la volatilidad se mantienen neutros a corto plazo."
+        "Alta volatilidad: aunque ha subido en el último mes, enfrenta la pausa temporal de su servicio Cybercab en Texas tras un incidente.",
+        "Riesgos legales y debilidad de la demanda en China contrarrestan el optimismo."
       ],
       "riesgos": [
-        "Sensibilidad a cambios en tasas de interés locales e inflación."
+        "Problemas regulatorios con los taxis autónomos y alta sensibilidad a noticias de Elon Musk."
       ],
-      "noticias": []
+      "noticias": [
+        {
+          "titulo": "Tesla Stock Struggles to Reclaim $400 as Legal Risks and Delivery Fears Mount",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=23bfa2c5cd17b68663f6e77b69115f960860e761425f3316c604afa4138bd451",
+          "fecha": "2026-12-23T16:51:09Z"
+        },
+        {
+          "titulo": "Musk Calls Cybercab “Something Special.” Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8c4bbb307fc1594584e2acf4dc1c58601b9ad703a8d87530a0b0ff70f38a85b7",
+          "fecha": "2026-12-23T15:34:28Z"
+        }
+      ]
     }
   ]
 }

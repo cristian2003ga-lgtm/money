@@ -1853,14 +1853,22 @@
       "senal": "VENDER",
       "confianza": 70,
       "precio": 135.2,
-      "fecha": "2026-12-22T19:53:56Z"
+      "fecha": "2026-12-22T19:53:56Z",
+      "precio_final": 140.81,
+      "cambio_pct": 4.15,
+      "fecha_evaluacion": "2026-12-23T23:54:41Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "META",
       "senal": "MANTENER",
       "confianza": 55,
       "precio": 732.7,
-      "fecha": "2026-12-22T19:53:56Z"
+      "fecha": "2026-12-22T19:53:56Z",
+      "precio_final": 730.22,
+      "cambio_pct": -0.34,
+      "fecha_evaluacion": "2026-12-23T23:54:41Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "AMZN",
@@ -1945,23 +1953,44 @@
       "confianza": 50,
       "precio": 272.34,
       "fecha": "2026-12-23T19:34:25Z"
+    },
+    {
+      "simbolo": "TSLA",
+      "senal": "COMPRAR",
+      "confianza": 60,
+      "precio": 394.02,
+      "fecha": "2026-12-23T23:54:41Z"
+    },
+    {
+      "simbolo": "AAPL",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 342.43,
+      "fecha": "2026-12-23T23:54:41Z"
+    },
+    {
+      "simbolo": "META",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 730.22,
+      "fecha": "2026-12-23T23:54:41Z"
     }
   ],
   "estadisticas": {
-    "total": 168,
-    "aciertos": 73,
+    "total": 170,
+    "aciertos": 74,
     "porcentaje": 43.5,
-    "pendientes": 14,
+    "pendientes": 15,
     "por_senal": {
       "MANTENER": {
-        "total": 136,
-        "aciertos": 55,
-        "porcentaje": 40.4
+        "total": 137,
+        "aciertos": 56,
+        "porcentaje": 40.9
       },
       "VENDER": {
-        "total": 7,
+        "total": 8,
         "aciertos": 3,
-        "porcentaje": 42.9
+        "porcentaje": 37.5
       },
       "COMPRAR": {
         "total": 25,

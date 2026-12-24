@@ -1,51 +1,51 @@
 {
-  "actualizado": "2026-12-24T19:32:54Z",
+  "actualizado": "2026-12-24T23:46:09Z",
   "demo": false,
-  "resumen_mercado": "Las bolsas suben hoy impulsadas por una tregua comercial entre Estados Unidos y China y el habitual optimismo navideño. Sin embargo, el volumen de operaciones es bajo por ser víspera de festivos y persisten dudas sobre el sector inmobiliario y el gasto corporativo.",
+  "resumen_mercado": "El mercado muestra un repunte navideño impulsado por el sector tecnológico y la estabilidad en el petróleo. A pesar del optimismo festivo, la cautela persiste por tensiones regulatorias y políticas globales.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
-      "simbolo": "NVDA",
-      "nombre": "Nvidia",
-      "precio": 141.86,
-      "cambio_pct": 0.75,
+      "simbolo": "AAPL",
+      "nombre": "Apple",
+      "precio": 345.67,
+      "cambio_pct": 0.95,
       "senal": "COMPRAR",
-      "confianza": 65,
+      "confianza": 70,
       "razones": [
-        "Obtuvo una victoria legal relevante en la corte de Delaware contra un inversionista.",
-        "Se beneficia directamente de la distensión comercial entre Estados Unidos y China."
+        "Recuperó el puesto como la empresa más valiosa del mundo.",
+        "Analistas reiteran precio objetivo con potencial alcista de 17% por demanda en IA y hardware."
       ],
       "riesgos": [
-        "Alta volatilidad en el sector y posibles tomas de ganancias tras los festivos."
+        "Posible toma de ganancias tras tocar máximos recientes."
       ],
       "noticias": [
         {
-          "titulo": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+          "titulo": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c62771a3027ad7793cdb708b74a3b4051072d9e1c7630b3b109a4c6bc695f4f8",
-          "fecha": "2026-12-24T17:40:05Z"
+          "url": "https://finnhub.io/api/news?id=6ef18e86ec746682386222922953a4a2d324bd6dec9a54c050dcbaa3a58c68ee",
+          "fecha": "2026-12-24T21:10:23Z"
         },
         {
-          "titulo": "Nvidia Stock Climbs as Chipmaker Scores Crucial Court Victory",
+          "titulo": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0b6478e0e03a1e714dba143e2673f4387108b122ea4c021dfbca659bb6107616",
-          "fecha": "2026-12-24T17:37:51Z"
+          "url": "https://finnhub.io/api/news?id=005ebc5db09239f8865dab939b7e038fd1165832ab6695d8b7eb7b2e258741d8",
+          "fecha": "2026-12-24T20:04:46Z"
         }
       ]
     },
     {
       "simbolo": "MSFT",
       "nombre": "Microsoft",
-      "precio": 466.67,
+      "precio": 466.63,
       "cambio_pct": 1.4,
-      "senal": "MANTENER",
+      "senal": "COMPRAR",
       "confianza": 65,
       "razones": [
-        "La demanda de sus servicios supera su capacidad de entrega actual.",
-        "El precio ya reaccionó con una subida superior al 1.4% hoy."
+        "La demanda de sus servicios de IA supera su capacidad de oferta actual.",
+        "Los contratos firmados pendientes de entrega crecieron un 73% anual."
       ],
       "riesgos": [
-        "Inversionistas muestran cautela ante el elevado gasto en infraestructura de inteligencia artificial."
+        "Cuellos de botella en la infraestructura para cumplir con los contratos."
       ],
       "noticias": [
         {
@@ -55,107 +55,101 @@
           "fecha": "2026-12-24T16:35:28Z"
         },
         {
-          "titulo": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+          "titulo": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=244076cec9ade272e89a61d2cafa337755e420e540ef3b6ece83fd4a17e2188a",
-          "fecha": "2026-12-24T16:04:49Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AAPL",
-      "nombre": "Apple",
-      "precio": 345.71,
-      "cambio_pct": 0.96,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "Analistas reiteraron un precio objetivo optimista apoyado en inteligencia artificial.",
-        "La acción ya subió casi 1% hoy y el mercado entra en días de baja liquidez."
-      ],
-      "riesgos": [
-        "Falta de noticias operativas directas que aseguren continuidad del rebote a corto plazo."
-      ],
-      "noticias": [
-        {
-          "titulo": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=528b637bdfe6dbfe2b3dbb42ebf5384ef52e0542037dffc9151bac18e88b7ef7",
-          "fecha": "2026-12-24T17:28:07Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "GOOGL",
-      "nombre": "Alphabet (Google)",
-      "precio": 292.95,
-      "cambio_pct": 1.22,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "Analistas destacan el potencial de su negocio de chips propios para inteligencia artificial.",
-        "El repunte del 1.2% de hoy ya incorporó buena parte del entusiasmo."
-      ],
-      "riesgos": [
-        "Modelos competidores siguen mostrando avances rápidos en pruebas de rendimiento."
-      ],
-      "noticias": [
-        {
-          "titulo": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4412a5c4fd4ec6e94bcc085d43a8e3373692e273f2e392fe207a3abdcae1b86a",
-          "fecha": "2026-12-24T17:38:44Z"
-        },
-        {
-          "titulo": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=73fbfe568f31ac326127c7528c56c8d74170b0c4abda8e7c55e84505cf5d3e58",
-          "fecha": "2026-12-24T17:38:21Z"
+          "url": "https://finnhub.io/api/news?id=38ca7351033d9d32f5d418a8a7c2242f2a1b2c53a2fc7f5dedfb7dade99c29fa",
+          "fecha": "2026-12-24T16:08:10Z"
         }
       ]
     },
     {
       "simbolo": "SPY",
       "nombre": "ETF S&P 500",
-      "precio": 740.27,
+      "precio": 740.23,
       "cambio_pct": 0.79,
       "senal": "MANTENER",
       "confianza": 60,
       "razones": [
-        "El índice acompaña la subida general por la tregua comercial entre potencias.",
-        "Es prudente no perseguir precios altos en jornadas cortas y con poco volumen."
+        "Buen repunte del mercado amplio en la jornada festiva.",
+        "Indicadores económicos adelantados sugieren desaceleración global a vigilar."
       ],
       "riesgos": [
-        "Datos débiles en ventas de viviendas en EE. UU. alertan sobre enfriamiento económico."
+        "Bajo volumen por festividades que puede exagerar movimientos de corto plazo."
       ],
       "noticias": [
         {
-          "titulo": "Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period",
+          "titulo": "Global Leading Indicators, November 2026 - Downturn Underway",
+          "fuente": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=9b61dc02f946c30b5fb95bf06d689a7c44ba22405b2a36852880bd903d8c52d5",
+          "fecha": "2026-12-24T15:02:00Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "META",
+      "nombre": "Meta",
+      "precio": 736.89,
+      "cambio_pct": 0.91,
+      "senal": "MANTENER",
+      "confianza": 55,
+      "razones": [
+        "La acción subió siguiendo el rally general de la víspera navideña.",
+        "Un tribunal neerlandés ordenó frenar la venta de sus gafas inteligentes por privacidad."
+      ],
+      "riesgos": [
+        "Mayores trabas regulatorias en Europa para sus productos de hardware y privacidad."
+      ],
+      "noticias": [
+        {
+          "titulo": "Worrying News For Meta Stock Fans",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=5eeb7ef4e4727ee1cf52769fe0386d90943de8eb451fcf34e9786dcb44ae00b5",
-          "fecha": "2026-12-24T14:15:11Z"
+          "url": "https://finnhub.io/api/news?id=6329d14b01a3a6de70c95c308f55f8742ecba1b207e762cd7313d2bfc511f43e",
+          "fecha": "2026-12-24T17:37:40Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "NVDA",
+      "nombre": "Nvidia",
+      "precio": 141.83,
+      "cambio_pct": 0.72,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "El alivio sobre el veto a exportación de chips da soporte.",
+        "El precio tuvo un avance moderado y hay dudas sobre la sostenibilidad del crecimiento en 2027."
+      ],
+      "riesgos": [
+        "Escándalos recientes sobre la gerencia y restricciones comerciales continuas."
+      ],
+      "noticias": [
+        {
+          "titulo": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e7c473ff3c58e66b40490786304945f241d777c3724431b00a7dc6e0c261a9e5",
+          "fecha": "2026-12-24T21:05:02Z"
         },
         {
-          "titulo": "New Home Sales Are Flashing A Recession Warning: What It Means For The S&P 500",
-          "fuente": "SeekingAlpha",
-          "url": "https://finnhub.io/api/news?id=21382db2e07ba2c4d9b800061a5f83ec88fedd6b00aad42e2f16c1c87fd540ff",
-          "fecha": "2026-12-24T13:54:09Z"
+          "titulo": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=465d099ba8a07a6e239bb96c65898c06928c89c41f15a6eb217880dcd3d0d17b",
+          "fecha": "2026-12-24T20:36:18Z"
         }
       ]
     },
     {
       "simbolo": "AMZN",
       "nombre": "Amazon",
-      "precio": 274.25,
-      "cambio_pct": 0.37,
+      "precio": 274.21,
+      "cambio_pct": 0.35,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "Recibió alivio judicial temporal frente a regulaciones laborales en Nueva York.",
-        "Su inversión en Anthropic aún no se refleja con claridad en el precio de la acción."
+        "Obtuvo una victoria judicial temporal sobre reglas de repartidores en Nueva York.",
+        "El movimiento de precio fue muy tímido (+0.35%) sin catalizadores mayores."
       ],
       "riesgos": [
-        "Disputas legales abiertas y alta competencia en comercio y logística."
+        "Bajo impacto en su cotización de inversiones clave como Anthropic."
       ],
       "noticias": [
         {
@@ -175,84 +169,84 @@
     {
       "simbolo": "TSLA",
       "nombre": "Tesla",
-      "precio": 393.56,
-      "cambio_pct": -0.12,
+      "precio": 393.52,
+      "cambio_pct": -0.13,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "Entregó su primer Cybercab privado cumpliendo una meta clave.",
-        "El precio cerró ligeramente a la baja, mostrando cautela entre los inversionistas."
+        "Comenzó la primera entrega del Cybercab a un cliente privado.",
+        "A pesar del hito, el precio cerró ligeramente en rojo y siguen revisiones de seguridad."
       ],
       "riesgos": [
-        "Continúa la investigación federal sobre la seguridad del vehículo."
+        "Investigaciones federales de seguridad sobre sus vehículos autónomos."
       ],
       "noticias": [
+        {
+          "titulo": "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=92b139316c8a7050243459606c0c617096b46fa3ef20d949536375c205a026d8",
+          "fecha": "2026-12-24T21:34:34Z"
+        },
         {
           "titulo": "Tesla Delivers First $29,990 Cybercab to Private Customer",
           "fuente": "Yahoo",
           "url": "https://finnhub.io/api/news?id=be6a7f8b6721767a289fb909d02e8de83752349a9c4288ad9f9200a1b1725a6f",
           "fecha": "2026-12-24T17:38:34Z"
-        },
-        {
-          "titulo": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=057ba0561328c85ec5903a6055fb7626c85800a0be8d6d707d0c4303332b27d5",
-          "fecha": "2026-12-24T17:27:55Z"
         }
       ]
     },
     {
-      "simbolo": "META",
-      "nombre": "Meta",
-      "precio": 736.93,
-      "cambio_pct": 0.92,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "El mercado general positivo ayudó a sostener su cotización hoy.",
-        "Es prudente esperar antes de abrir posiciones tras el golpe regulatorio."
-      ],
-      "riesgos": [
-        "Un tribunal neerlandés ordenó frenar ventas de sus gafas inteligentes por motivos de privacidad."
-      ],
-      "noticias": [
-        {
-          "titulo": "Worrying News For Meta Stock Fans",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6329d14b01a3a6de70c95c308f55f8742ecba1b207e762cd7313d2bfc511f43e",
-          "fecha": "2026-12-24T17:37:40Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "CIB",
-      "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 82.59,
-      "cambio_pct": 1.14,
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet (Google)",
+      "precio": 292.91,
+      "cambio_pct": 1.21,
       "senal": "MANTENER",
       "confianza": 45,
       "razones": [
-        "Sin noticias corporativas recientes que justifiquen compras nuevas.",
-        "El avance de hoy se alinea con la subida general del mercado."
+        "El repunte semanal ha sido bueno, pero acumula caídas en el trimestre.",
+        "No hubo noticias operativas internas de gran peso hoy."
       ],
       "riesgos": [
-        "Sensibilidad al tipo de cambio peso-dólar y a cambios en tasas de interés."
+        "Alta competencia en chips e infraestructura de inteligencia artificial."
       ],
-      "noticias": []
+      "noticias": [
+        {
+          "titulo": "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=815acd3c0f9cd32807272c46ad7ac0e07c4e4a6d2f254604eec793bf6c46d2af",
+          "fecha": "2026-12-24T20:16:50Z"
+        }
+      ]
     },
     {
       "simbolo": "EC",
       "nombre": "Ecopetrol (ADR)",
-      "precio": 12.39,
-      "cambio_pct": -0.08,
+      "precio": 12.38,
+      "cambio_pct": -0.16,
       "senal": "MANTENER",
-      "confianza": 40,
+      "confianza": 35,
       "razones": [
-        "No hay noticias nuevas sobre la compañía hoy.",
-        "El precio se mantuvo prácticamente sin cambios en la jornada."
+        "No hay noticias corporativas directas hoy.",
+        "El precio del crudo se mantiene estable y la acción apenas varió."
       ],
       "riesgos": [
-        "El petróleo cayó levemente por menor tensión geopolítica y persiste la incertidumbre política local."
+        "Incertidumbre política local en Colombia y volatilidad del petróleo."
+      ],
+      "noticias": []
+    },
+    {
+      "simbolo": "CIB",
+      "nombre": "Grupo Cibest / Bancolombia (ADR)",
+      "precio": 82.57,
+      "cambio_pct": 1.11,
+      "senal": "MANTENER",
+      "confianza": 35,
+      "razones": [
+        "Sin noticias corporativas nuevas durante la jornada.",
+        "El precio subió más de 1%, pero conviene esperar confirmación de tendencia."
+      ],
+      "riesgos": [
+        "Sensibilidad a cambios en tasas del Banco de la República y al tipo de cambio."
       ],
       "noticias": []
     }

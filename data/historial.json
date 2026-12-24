@@ -1963,28 +1963,44 @@
       "senal": "COMPRAR",
       "confianza": 65,
       "precio": 342.97,
-      "fecha": "2026-12-23T19:34:25Z"
+      "fecha": "2026-12-23T19:34:25Z",
+      "precio_final": 345.67,
+      "cambio_pct": 0.79,
+      "fecha_evaluacion": "2026-12-24T23:46:09Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "NVDA",
       "senal": "COMPRAR",
       "confianza": 65,
       "precio": 138.74,
-      "fecha": "2026-12-23T19:34:25Z"
+      "fecha": "2026-12-23T19:34:25Z",
+      "precio_final": 141.83,
+      "cambio_pct": 2.23,
+      "fecha_evaluacion": "2026-12-24T23:46:09Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "SPY",
       "senal": "COMPRAR",
       "confianza": 60,
       "precio": 732.67,
-      "fecha": "2026-12-23T19:34:25Z"
+      "fecha": "2026-12-23T19:34:25Z",
+      "precio_final": 740.23,
+      "cambio_pct": 1.03,
+      "fecha_evaluacion": "2026-12-24T23:46:09Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "AMZN",
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 272.34,
-      "fecha": "2026-12-23T19:34:25Z"
+      "fecha": "2026-12-23T19:34:25Z",
+      "precio_final": 274.21,
+      "cambio_pct": 0.69,
+      "fecha_evaluacion": "2026-12-24T23:46:09Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "TSLA",
@@ -2048,18 +2064,46 @@
       "confianza": 40,
       "precio": 12.39,
       "fecha": "2026-12-24T19:32:54Z"
+    },
+    {
+      "simbolo": "AAPL",
+      "senal": "COMPRAR",
+      "confianza": 70,
+      "precio": 345.67,
+      "fecha": "2026-12-24T23:46:09Z"
+    },
+    {
+      "simbolo": "MSFT",
+      "senal": "COMPRAR",
+      "confianza": 65,
+      "precio": 466.63,
+      "fecha": "2026-12-24T23:46:09Z"
+    },
+    {
+      "simbolo": "NVDA",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 141.83,
+      "fecha": "2026-12-24T23:46:09Z"
+    },
+    {
+      "simbolo": "AMZN",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 274.21,
+      "fecha": "2026-12-24T23:46:09Z"
     }
   ],
   "estadisticas": {
-    "total": 178,
-    "aciertos": 79,
-    "porcentaje": 44.4,
+    "total": 182,
+    "aciertos": 83,
+    "porcentaje": 45.6,
     "pendientes": 13,
     "por_senal": {
       "MANTENER": {
-        "total": 144,
-        "aciertos": 60,
-        "porcentaje": 41.7
+        "total": 145,
+        "aciertos": 61,
+        "porcentaje": 42.1
       },
       "VENDER": {
         "total": 8,
@@ -2067,9 +2111,9 @@
         "porcentaje": 37.5
       },
       "COMPRAR": {
-        "total": 26,
-        "aciertos": 16,
-        "porcentaje": 61.5
+        "total": 29,
+        "aciertos": 19,
+        "porcentaje": 65.5
       }
     }
   }

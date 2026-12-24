@@ -1875,56 +1875,88 @@
       "senal": "COMPRAR",
       "confianza": 65,
       "precio": 272.83,
-      "fecha": "2026-12-23T00:21:32Z"
+      "fecha": "2026-12-23T00:21:32Z",
+      "precio_final": 274.25,
+      "cambio_pct": 0.52,
+      "fecha_evaluacion": "2026-12-24T19:32:54Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "SPY",
       "senal": "MANTENER",
       "confianza": 65,
       "precio": 728.7,
-      "fecha": "2026-12-23T00:21:32Z"
+      "fecha": "2026-12-23T00:21:32Z",
+      "precio_final": 740.27,
+      "cambio_pct": 1.59,
+      "fecha_evaluacion": "2026-12-24T19:32:54Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "AAPL",
       "senal": "MANTENER",
       "confianza": 60,
       "precio": 341.54,
-      "fecha": "2026-12-23T00:21:32Z"
+      "fecha": "2026-12-23T00:21:32Z",
+      "precio_final": 345.71,
+      "cambio_pct": 1.22,
+      "fecha_evaluacion": "2026-12-24T19:32:54Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "GOOGL",
       "senal": "MANTENER",
       "confianza": 60,
       "precio": 289.92,
-      "fecha": "2026-12-23T00:21:32Z"
+      "fecha": "2026-12-23T00:21:32Z",
+      "precio_final": 292.95,
+      "cambio_pct": 1.05,
+      "fecha_evaluacion": "2026-12-24T19:32:54Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "EC",
       "senal": "MANTENER",
       "confianza": 55,
       "precio": 12.36,
-      "fecha": "2026-12-23T00:21:32Z"
+      "fecha": "2026-12-23T00:21:32Z",
+      "precio_final": 12.39,
+      "cambio_pct": 0.24,
+      "fecha_evaluacion": "2026-12-24T19:32:54Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "MSFT",
       "senal": "MANTENER",
       "confianza": 55,
       "precio": 458.91,
-      "fecha": "2026-12-23T00:21:32Z"
+      "fecha": "2026-12-23T00:21:32Z",
+      "precio_final": 466.67,
+      "cambio_pct": 1.69,
+      "fecha_evaluacion": "2026-12-24T19:32:54Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "TSLA",
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 392.16,
-      "fecha": "2026-12-23T00:21:32Z"
+      "fecha": "2026-12-23T00:21:32Z",
+      "precio_final": 393.56,
+      "cambio_pct": 0.36,
+      "fecha_evaluacion": "2026-12-24T19:32:54Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "CIB",
       "senal": "MANTENER",
       "confianza": 45,
       "precio": 81.22,
-      "fecha": "2026-12-23T00:21:32Z"
+      "fecha": "2026-12-23T00:21:32Z",
+      "precio_final": 82.59,
+      "cambio_pct": 1.69,
+      "fecha_evaluacion": "2026-12-24T19:32:54Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "AAPL",
@@ -1974,18 +2006,60 @@
       "confianza": 50,
       "precio": 730.22,
       "fecha": "2026-12-23T23:54:41Z"
+    },
+    {
+      "simbolo": "MSFT",
+      "senal": "MANTENER",
+      "confianza": 65,
+      "precio": 466.67,
+      "fecha": "2026-12-24T19:32:54Z"
+    },
+    {
+      "simbolo": "GOOGL",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 292.95,
+      "fecha": "2026-12-24T19:32:54Z"
+    },
+    {
+      "simbolo": "SPY",
+      "senal": "MANTENER",
+      "confianza": 60,
+      "precio": 740.27,
+      "fecha": "2026-12-24T19:32:54Z"
+    },
+    {
+      "simbolo": "TSLA",
+      "senal": "MANTENER",
+      "confianza": 55,
+      "precio": 393.56,
+      "fecha": "2026-12-24T19:32:54Z"
+    },
+    {
+      "simbolo": "CIB",
+      "senal": "MANTENER",
+      "confianza": 45,
+      "precio": 82.59,
+      "fecha": "2026-12-24T19:32:54Z"
+    },
+    {
+      "simbolo": "EC",
+      "senal": "MANTENER",
+      "confianza": 40,
+      "precio": 12.39,
+      "fecha": "2026-12-24T19:32:54Z"
     }
   ],
   "estadisticas": {
-    "total": 170,
-    "aciertos": 74,
-    "porcentaje": 43.5,
-    "pendientes": 15,
+    "total": 178,
+    "aciertos": 79,
+    "porcentaje": 44.4,
+    "pendientes": 13,
     "por_senal": {
       "MANTENER": {
-        "total": 137,
-        "aciertos": 56,
-        "porcentaje": 40.9
+        "total": 144,
+        "aciertos": 60,
+        "porcentaje": 41.7
       },
       "VENDER": {
         "total": 8,
@@ -1993,9 +2067,9 @@
         "porcentaje": 37.5
       },
       "COMPRAR": {
-        "total": 25,
-        "aciertos": 15,
-        "porcentaje": 60.0
+        "total": 26,
+        "aciertos": 16,
+        "porcentaje": 61.5
       }
     }
   }

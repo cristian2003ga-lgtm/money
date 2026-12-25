@@ -2007,21 +2007,33 @@
       "senal": "COMPRAR",
       "confianza": 60,
       "precio": 394.02,
-      "fecha": "2026-12-23T23:54:41Z"
+      "fecha": "2026-12-23T23:54:41Z",
+      "precio_final": 393.56,
+      "cambio_pct": -0.12,
+      "fecha_evaluacion": "2026-12-25T19:19:42Z",
+      "resultado": "fallo"
     },
     {
       "simbolo": "AAPL",
       "senal": "MANTENER",
       "confianza": 60,
       "precio": 342.43,
-      "fecha": "2026-12-23T23:54:41Z"
+      "fecha": "2026-12-23T23:54:41Z",
+      "precio_final": 345.71,
+      "cambio_pct": 0.96,
+      "fecha_evaluacion": "2026-12-25T19:19:42Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "META",
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 730.22,
-      "fecha": "2026-12-23T23:54:41Z"
+      "fecha": "2026-12-23T23:54:41Z",
+      "precio_final": 736.93,
+      "cambio_pct": 0.92,
+      "fecha_evaluacion": "2026-12-25T19:19:42Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "MSFT",
@@ -2092,18 +2104,46 @@
       "confianza": 50,
       "precio": 274.21,
       "fecha": "2026-12-24T23:46:09Z"
+    },
+    {
+      "simbolo": "SPY",
+      "senal": "COMPRAR",
+      "confianza": 60,
+      "precio": 740.27,
+      "fecha": "2026-12-25T19:19:42Z"
+    },
+    {
+      "simbolo": "AAPL",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 345.71,
+      "fecha": "2026-12-25T19:19:42Z"
+    },
+    {
+      "simbolo": "MSFT",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 466.67,
+      "fecha": "2026-12-25T19:19:42Z"
+    },
+    {
+      "simbolo": "META",
+      "senal": "MANTENER",
+      "confianza": 45,
+      "precio": 736.93,
+      "fecha": "2026-12-25T19:19:42Z"
     }
   ],
   "estadisticas": {
-    "total": 182,
-    "aciertos": 83,
-    "porcentaje": 45.6,
-    "pendientes": 13,
+    "total": 185,
+    "aciertos": 85,
+    "porcentaje": 45.9,
+    "pendientes": 14,
     "por_senal": {
       "MANTENER": {
-        "total": 145,
-        "aciertos": 61,
-        "porcentaje": 42.1
+        "total": 147,
+        "aciertos": 63,
+        "porcentaje": 42.9
       },
       "VENDER": {
         "total": 8,
@@ -2111,9 +2151,9 @@
         "porcentaje": 37.5
       },
       "COMPRAR": {
-        "total": 29,
+        "total": 30,
         "aciertos": 19,
-        "porcentaje": 65.5
+        "porcentaje": 63.3
       }
     }
   }

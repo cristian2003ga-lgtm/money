@@ -1,80 +1,51 @@
 {
-  "actualizado": "2026-12-29T20:44:39Z",
+  "actualizado": "2026-12-30T01:50:31Z",
   "demo": false,
-  "resumen_mercado": "El mercado opera con cautela y caídas leves en la mayoría de acciones. Las crecientes tensiones geopolíticas globales y las dudas sobre la rentabilidad del gasto masivo en inteligencia artificial mantienen a los inversores prudentes.",
+  "resumen_mercado": "El mercado opera con cautela y bajo volumen de fin de año, presionado por tensiones geopolíticas globales y debilidad en las grandes tecnológicas tras un ciberataque reportado en Google. El petróleo retrocede levemente a pesar de los conflictos en Medio Oriente.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
       "simbolo": "SPY",
       "nombre": "ETF S&P 500",
-      "precio": 736.24,
-      "cambio_pct": -0.32,
-      "senal": "MANTENER",
-      "confianza": 65,
-      "razones": [
-        "Retroceso leve de 0.32% que refleja toma de ganancias de fin de año.",
-        "El mercado se mantiene cauto pero ordenado frente a noticias geopolíticas."
-      ],
-      "riesgos": [
-        "Escalada de conflictos geopolíticos que afecte el comercio internacional."
-      ],
-      "noticias": [
-        {
-          "titulo": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d33cd3d7b69df05d92115fd3419b0e47a154df8bbae439f8376024c46d47cb01",
-          "fecha": "2026-12-29T19:28:18Z"
-        },
-        {
-          "titulo": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b28ff83477a21809b2918305b3d6ea94d3ec26c0153f7bcac88adfebf459c4cb",
-          "fecha": "2026-12-29T18:47:02Z"
-        },
-        {
-          "titulo": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0b29e8474cbb057dd09a46bca67dd399330e2765b9e67c018bfd88c63ac3eb17",
-          "fecha": "2026-12-29T18:37:20Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AAPL",
-      "nombre": "Apple",
-      "precio": 343.29,
-      "cambio_pct": -0.14,
+      "precio": 736.27,
+      "cambio_pct": -0.31,
       "senal": "MANTENER",
       "confianza": 60,
       "razones": [
-        "El precio se mantuvo prácticamente plano (-0.14%).",
-        "El acceso a chips DRAM más baratos tiene obstáculos pendientes y no moverá el precio de inmediato."
+        "Ligera corrección en el índice general provocada por el sector tecnológico.",
+        "El ambiente de fin de año suele presentar bajo volumen y poca dirección clara."
       ],
       "riesgos": [
-        "Restricciones comerciales adicionales entre Estados Unidos y China."
+        "Escalada de tensiones geopolíticas entre EE.UU., Cuba y Medio Oriente."
       ],
       "noticias": [
         {
-          "titulo": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
+          "titulo": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1ff8eb1f4f98258d293921043eaf8377124871f573daa7bff7fbceb209e288f6",
-          "fecha": "2026-12-29T17:13:44Z"
+          "url": "https://finnhub.io/api/news?id=aa433dac53d0e45b9d02403ef65d020b4866aa189f42e0534dcc08a41b88ee14",
+          "fecha": "2026-12-29T22:53:25Z"
+        },
+        {
+          "titulo": "S&P 500 Outlook For 2027: Don't Count The Bull Market Out Yet",
+          "fuente": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=cf5e7c914315d455091846ad8a28d98654134a0bb6076deb3809e134af0ca022",
+          "fecha": "2026-12-29T17:28:11Z"
         }
       ]
     },
     {
       "simbolo": "EC",
       "nombre": "Ecopetrol (ADR)",
-      "precio": 12.33,
-      "cambio_pct": -1.75,
+      "precio": 12.26,
+      "cambio_pct": -2.31,
       "senal": "MANTENER",
       "confianza": 55,
       "razones": [
-        "La acción retrocedió 1.75% hoy en un entorno de petróleo volátil.",
-        "Los acuerdos de Chevron en Venezuela alteran la dinámica petrolera regional y generan incertidumbre."
+        "El precio del crudo retrocedió hoy pese a las tensiones en el Golfo Pérsico.",
+        "La acción ya cayó más del 2% en la jornada reflejando la cautela del sector."
       ],
       "riesgos": [
-        "Mayor caída en los precios del crudo y tensiones geopolíticas globales."
+        "Caídas adicionales en los precios internacionales del petróleo o mayor volatilidad regional."
       ],
       "noticias": [
         {
@@ -86,186 +57,215 @@
       ]
     },
     {
-      "simbolo": "MSFT",
-      "nombre": "Microsoft",
-      "precio": 461.84,
-      "cambio_pct": -0.41,
-      "senal": "MANTENER",
-      "confianza": 55,
-      "razones": [
-        "La acción viene corrigiendo un 17% desde sus máximos y hoy cayó 0.41%.",
-        "El alto gasto de capital en IA genera dudas a corto plazo, pero no hay pánico vendedor."
-      ],
-      "riesgos": [
-        "Mayor rotación fuera de grandes tecnológicas si el mercado en general corrige."
-      ],
-      "noticias": [
-        {
-          "titulo": "How Deep Could Microsoft Stock's Next Fall Go?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=40fea2ac5c327eb32eecdc7ed878fc4bddf04fbc38fa28c4305f57399a32f9bc",
-          "fecha": "2026-12-29T19:11:04Z"
-        },
-        {
-          "titulo": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b28ff83477a21809b2918305b3d6ea94d3ec26c0153f7bcac88adfebf459c4cb",
-          "fecha": "2026-12-29T18:47:02Z"
-        }
-      ]
-    },
-    {
       "simbolo": "NVDA",
       "nombre": "Nvidia",
-      "precio": 140.04,
-      "cambio_pct": -1.28,
+      "precio": 140.11,
+      "cambio_pct": -1.23,
       "senal": "MANTENER",
       "confianza": 55,
       "razones": [
-        "Cae 1.28% hoy ante informes de clientes buscando alternativas en Google y AMD.",
-        "A pesar de los vientos en contra, mantiene fuerte demanda para 2027."
+        "La acción retrocedió 1.22% contagiada por la debilidad tecnológica general.",
+        "Analistas muestran cautela para 2027, pero la demanda de IA sigue activa."
       ],
       "riesgos": [
-        "Pérdida de cuota de mercado frente a competidores y escrutinio político en EE. UU."
+        "Clientes evaluando alternativas de procesadores competidores."
       ],
       "noticias": [
         {
-          "titulo": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+          "titulo": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=75b8add8e9bd4a6fa1334f529c68786a8eabd649d9db2f6c6efc36f3165f682a",
-          "fecha": "2026-12-29T19:38:57Z"
-        },
-        {
-          "titulo": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=134325625f72492374e50713da9c894e3ec77f76e761728b33a74035b804a681",
-          "fecha": "2026-12-29T18:56:51Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "TSLA",
-      "nombre": "Tesla",
-      "precio": 384.86,
-      "cambio_pct": -0.25,
-      "senal": "MANTENER",
-      "confianza": 55,
-      "razones": [
-        "La investigación de seguridad sobre manijas de puertas se amplió a 3.7 millones de autos.",
-        "A pesar de la mala noticia regulatoria, la acción apenas varió (-0.25%)."
-      ],
-      "riesgos": [
-        "Costos asociados a un eventual llamado a revisión masivo por parte de los reguladores."
-      ],
-      "noticias": [
-        {
-          "titulo": "Tesla Door-Handle Probe Grows to 3.7 Million Vehicles From 174,000",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3ba8edd3e1f3a40cb877a590eda53e8f322071c51929c6a20316b2a2b5135a22",
-          "fecha": "2026-12-29T18:57:59Z"
+          "url": "https://finnhub.io/api/news?id=aa433dac53d0e45b9d02403ef65d020b4866aa189f42e0534dcc08a41b88ee14",
+          "fecha": "2026-12-29T22:53:25Z"
         }
       ]
     },
     {
       "simbolo": "GOOGL",
       "nombre": "Alphabet (Google)",
-      "precio": 286.12,
-      "cambio_pct": -1.39,
+      "precio": 285.55,
+      "cambio_pct": -1.59,
       "senal": "MANTENER",
-      "confianza": 50,
+      "confianza": 55,
       "razones": [
-        "Cayó 1.39% tras conocerse el robo de código de sus modelos Gemini.",
-        "Gana terreno en chips frente a Nvidia, lo que compensa parte del sentimiento negativo."
+        "La caída de 1.58% ya descontó parte del ciberataque a Gemini.",
+        "Conviene esperar a ver si surgen nuevos detalles técnicos antes de tomar decisiones apresuradas."
       ],
       "riesgos": [
-        "Consecuencias de seguridad por la filtración de código de Gemini."
+        "Daño reputacional o regulatorios adicionales por el robo de código de inteligencia artificial."
       ],
       "noticias": [
         {
-          "titulo": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+          "titulo": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=75b8add8e9bd4a6fa1334f529c68786a8eabd649d9db2f6c6efc36f3165f682a",
-          "fecha": "2026-12-29T19:38:57Z"
+          "url": "https://finnhub.io/api/news?id=5bc0478365850e0006f2d6648b8a26afc0a7bfaf4ba3c1c171a853a87137bc3b",
+          "fecha": "2026-12-29T22:14:31Z"
         },
         {
-          "titulo": "OpenAI Now Leads the AI Race, but Google’s Gemini Is Close Behind at Half the Price per Token",
+          "titulo": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=db9466df943f2aa7918103386e745fd7b4c33440e7bfa9905b610b5c883b3183",
-          "fecha": "2026-12-29T19:30:07Z"
+          "url": "https://finnhub.io/api/news?id=cb50de533d16c8576839b448d157bb216e609e5a8e9fe97eada0fcf7326628e6",
+          "fecha": "2026-12-29T21:55:06Z"
+        },
+        {
+          "titulo": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0614a8f615df8228723c6fd8f85311ea1c4ee59c218942edd07d6886bf0f8a9a",
+          "fecha": "2026-12-29T21:37:55Z"
         }
       ]
     },
     {
-      "simbolo": "META",
-      "nombre": "Meta",
-      "precio": 722.09,
-      "cambio_pct": -0.96,
+      "simbolo": "AAPL",
+      "nombre": "Apple",
+      "precio": 343.4,
+      "cambio_pct": -0.1,
       "senal": "MANTENER",
       "confianza": 50,
       "razones": [
-        "Descenso moderado de 0.96% en línea con el sector tecnológico.",
-        "Informes señalan preocupación por flujo de caja libre negativo y altos costos de deuda."
+        "El precio se mantuvo prácticamente plano hoy.",
+        "Las noticias del día son comentarios históricos o sectoriales sin impacto directo urgente."
       ],
       "riesgos": [
-        "Presión financiera por gastos excesivos en infraestructura de IA."
+        "Comentarios políticos sobre aranceles a chips que puedan generar incertidumbre."
       ],
       "noticias": [
         {
-          "titulo": "Opinion: The AI Trade “Looks Awfully Bubbly,” per Former CEA Chair Jared Bernstein. Meta’s Lenders Are Already Nervous",
+          "titulo": "HPQ Owners Should Watch Profit Per Share, Not P/E",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d686876e4e94d78474678c83c86625182f4a2440bcecd7c41f8056dabdcd453f",
-          "fecha": "2026-12-29T18:50:25Z"
+          "url": "https://finnhub.io/api/news?id=9121995b361f3b2f0326f55b0ab372e916c07da5e201502fb3c148515d3beca1",
+          "fecha": "2026-12-29T23:23:53Z"
+        },
+        {
+          "titulo": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2",
+          "fecha": "2026-12-29T21:48:40Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "MSFT",
+      "nombre": "Microsoft",
+      "precio": 461.84,
+      "cambio_pct": -0.41,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "El retroceso de hoy es leve (-0.41%) en un día flojo para la tecnología.",
+        "Las noticias sobre competencia en la nube ya son conocidas por el mercado."
+      ],
+      "riesgos": [
+        "Creciente competencia en servicios en la nube frente a sus rivales."
+      ],
+      "noticias": [
+        {
+          "titulo": "Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7ce1701ab393717d1a1cb9c41cfc082508e3a57d4ed3d209686fd828b8d89739",
+          "fecha": "2026-12-29T21:08:32Z"
         }
       ]
     },
     {
       "simbolo": "AMZN",
       "nombre": "Amazon",
-      "precio": 273.88,
-      "cambio_pct": -0.06,
+      "precio": 273.99,
+      "cambio_pct": -0.02,
       "senal": "MANTENER",
-      "confianza": 45,
+      "confianza": 50,
       "razones": [
-        "El precio se mantuvo casi sin cambios (-0.06%).",
-        "No se reportaron noticias corporativas directas de impacto para los próximos días."
+        "El precio cerró prácticamente sin cambios hoy.",
+        "Los analistas mantienen perspectivas favorables para su negocio en la nube para 2027."
       ],
       "riesgos": [
-        "Desaceleración en el consumo o en la división de nube."
+        "El bajo volumen de fin de año puede traer movimientos bruscos e inesperados."
       ],
       "noticias": [
         {
-          "titulo": "How Deep Could Microsoft Stock's Next Fall Go?",
+          "titulo": "One AI Stock to Buy in 2027 and Hold for Five Years",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=40fea2ac5c327eb32eecdc7ed878fc4bddf04fbc38fa28c4305f57399a32f9bc",
-          "fecha": "2026-12-29T19:11:04Z"
+          "url": "https://finnhub.io/api/news?id=f6bdac4f57504f40ede4d22cdb1bb0bf7e1b927d1ac9ec6c6790ec847e20565d",
+          "fecha": "2026-12-30T00:20:02Z"
         },
         {
-          "titulo": "The AI trade has swallowed the stock market. Investors are barely noticing — yet.",
+          "titulo": "3 of My Favorite AI Stocks for 2027",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6868d28a3875077b65a359f7e187dbf6e7c8c39ca22420e3f86281f95f330cc4",
-          "fecha": "2026-12-29T19:00:00Z"
+          "url": "https://finnhub.io/api/news?id=67dbae71c0b607930d9fad21458745761dfbbffe6af9259d9e09188db4540f58",
+          "fecha": "2026-12-29T21:50:02Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "META",
+      "nombre": "Meta",
+      "precio": 722.07,
+      "cambio_pct": -0.97,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "El descenso de hoy acompaña la debilidad del sector tecnológico general.",
+        "No se reportaron eventos corporativos adversos específicos de Meta."
+      ],
+      "riesgos": [
+        "Arrastre negativo si continúa la toma de ganancias en el sector tecnológico."
+      ],
+      "noticias": [
+        {
+          "titulo": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=59ee3bb1ce4bac4777ac117a809408c74b7ebacd19571a847f470515b5fedfd6",
+          "fecha": "2026-12-29T21:45:04Z"
         },
         {
-          "titulo": "Tradr Announces Liquidation of 11 Leveraged ETFs",
+          "titulo": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c51ed5d618b0c700af1c4d391910cfab3afa33e42cb3b48427050729312df351",
-          "fecha": "2026-12-29T18:50:00Z"
+          "url": "https://finnhub.io/api/news?id=b80fde0f51fee5bd0af6f95ad321db60f3132e16af6e8675fae4b525142a18df",
+          "fecha": "2026-12-29T21:07:38Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "TSLA",
+      "nombre": "Tesla",
+      "precio": 384.24,
+      "cambio_pct": -0.41,
+      "senal": "MANTENER",
+      "confianza": 50,
+      "razones": [
+        "El mercado espera un crecimiento interanual del 15% en entregas para el cuarto trimestre.",
+        "El precio se mantuvo relativamente estable hoy (-0.41%)."
+      ],
+      "riesgos": [
+        "Mayor competencia en el sector de vehículos híbridos y eléctricos en EE.UU."
+      ],
+      "noticias": [
+        {
+          "titulo": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7166466cac9a4cca30d9a7049b33e625f689aa768d9936e466585dfcd83d520a",
+          "fecha": "2026-12-30T00:20:53Z"
+        },
+        {
+          "titulo": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3cbed7258fe1b5a229d75c621b2f312c6cae51ffbb9976146a607d092fe049ee",
+          "fecha": "2026-12-30T00:17:57Z"
         }
       ]
     },
     {
       "simbolo": "CIB",
       "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 81.61,
-      "cambio_pct": 0.49,
+      "precio": 81.71,
+      "cambio_pct": 0.62,
       "senal": "MANTENER",
-      "confianza": 40,
+      "confianza": 35,
       "razones": [
-        "No presenta noticias corporativas recientes.",
-        "El precio mostró una leve alza (+0.49%) dentro de un rango normal."
+        "No hay noticias corporativas recientes para justificar compras o ventas.",
+        "El movimiento del día fue moderado y sin volumen relevante."
       ],
       "riesgos": [
-        "Volatilidad del peso colombiano y movimientos en tasas de interés."
+        "Sensibilidad al tipo de cambio peso-dólar y a cambios en tasas locales."
       ],
       "noticias": []
     }

@@ -2430,13 +2430,20 @@
       "confianza": 65,
       "precio": 280.82,
       "fecha": "2026-12-30T20:13:34Z"
+    },
+    {
+      "simbolo": "GOOGL",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 282.05,
+      "fecha": "2026-12-31T01:19:16Z"
     }
   ],
   "estadisticas": {
     "total": 214,
     "aciertos": 107,
     "porcentaje": 50.0,
-    "pendientes": 11,
+    "pendientes": 12,
     "por_senal": {
       "MANTENER": {
         "total": 173,

@@ -2480,7 +2480,11 @@
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 282.05,
-      "fecha": "2026-12-31T01:19:16Z"
+      "fecha": "2026-12-31T01:19:16Z",
+      "precio_final": 281.25,
+      "cambio_pct": -0.28,
+      "fecha_evaluacion": "2027-01-01T01:37:44Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "EC",
@@ -2544,18 +2548,32 @@
       "confianza": 45,
       "precio": 390.82,
       "fecha": "2026-12-31T20:30:57Z"
+    },
+    {
+      "simbolo": "EC",
+      "senal": "MANTENER",
+      "confianza": 55,
+      "precio": 12.27,
+      "fecha": "2027-01-01T01:37:44Z"
+    },
+    {
+      "simbolo": "GOOGL",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 281.25,
+      "fecha": "2027-01-01T01:37:44Z"
     }
   ],
   "estadisticas": {
-    "total": 225,
-    "aciertos": 111,
-    "porcentaje": 49.3,
-    "pendientes": 10,
+    "total": 226,
+    "aciertos": 112,
+    "porcentaje": 49.6,
+    "pendientes": 11,
     "por_senal": {
       "MANTENER": {
-        "total": 183,
-        "aciertos": 89,
-        "porcentaje": 48.6
+        "total": 184,
+        "aciertos": 90,
+        "porcentaje": 48.9
       },
       "VENDER": {
         "total": 9,

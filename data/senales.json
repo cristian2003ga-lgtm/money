@@ -1,22 +1,22 @@
 {
-  "actualizado": "2027-01-01T20:48:56Z",
+  "actualizado": "2027-01-02T01:59:14Z",
   "demo": false,
-  "resumen_mercado": "El mercado arranca 2027 con cautela y leves tomas de ganancias en las grandes tecnológicas. Prevalecen las dudas geopolíticas globales y las presiones regulatorias sobre la inteligencia artificial, lo que invita a la prudencia en operaciones de corto plazo.",
+  "resumen_mercado": "El mercado global muestra cautela y números negativos debido a la creciente tensión geopolítica en el Medio Oriente tras los ataques de EE.UU. e Israel contra Irán. Para un inversionista pequeño en Colombia, es un momento de prudencia extrema y de evitar decisiones apresuradas.",
   "aviso": "Señales generadas por IA a partir de noticias y precios. No son asesoría financiera ni garantizan ganancias. Invierte solo lo que puedas perder.",
   "acciones": [
     {
       "simbolo": "SPY",
       "nombre": "ETF S&P 500",
-      "precio": 723.45,
-      "cambio_pct": -0.84,
+      "precio": 723.41,
+      "cambio_pct": -0.85,
       "senal": "MANTENER",
-      "confianza": 65,
+      "confianza": 60,
       "razones": [
-        "El índice inicia el año con una ligera toma de utilidades sin señales de quiebre mayor.",
-        "Falta catalizadores macroeconómicos nuevos en los primeros días hábiles."
+        "El S&P 500 bajó hoy por la incertidumbre geopolítica internacional (conflictos en Medio Oriente).",
+        "Para montos pequeños en trii, comprar el índice a largo plazo siempre es una opción prudente, pero hoy el ánimo es bajista."
       ],
       "riesgos": [
-        "Posible contagio por correcciones en acciones tecnológicas de alta ponderación."
+        "Escalada de tensiones bélicas globales que puedan hundir temporalmente las bolsas."
       ],
       "noticias": [
         {
@@ -28,49 +28,20 @@
       ]
     },
     {
-      "simbolo": "GOOGL",
-      "nombre": "Alphabet (Google)",
-      "precio": 281.29,
-      "cambio_pct": -0.27,
-      "senal": "MANTENER",
-      "confianza": 60,
-      "razones": [
-        "Aceptó un acuerdo de 1.000 millones de dólares con la FTC por privacidad de menores en IA.",
-        "La acción apenas reaccionó a la baja (-0.27%), señal de que el mercado ya anticipaba el impacto legal."
-      ],
-      "riesgos": [
-        "La próxima comparecencia de su CEO ante el Congreso de EE.UU. podría generar volatilidad."
-      ],
-      "noticias": [
-        {
-          "titulo": "Is Alphabet (GOOGL) Facing A Turning Point After Its $1 Billion AI Settlement?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=059b5305f9011c589f4473cd8a40dd9eb72bc4491c4595503d7c2ddf5dcf53ec",
-          "fecha": "2027-01-01T18:07:27Z"
-        }
-      ]
-    },
-    {
       "simbolo": "EC",
       "nombre": "Ecopetrol (ADR)",
-      "precio": 12.28,
-      "cambio_pct": 0.9,
+      "precio": 12.27,
+      "cambio_pct": 0.82,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "Avanzan los acuerdos con el gobierno para pagos pendientes del FEPC durante 2027.",
-        "Renovó su programa de creadores de mercado para dar soporte de liquidez a la acción."
+        "A pesar de la tensión en Medio Oriente que suele subir el petróleo, no hay noticias directas que garanticen un salto fuerte hoy.",
+        "La empresa continúa su programa de creadores de mercado para 2027, lo que da estabilidad pero sin prisa por comprar."
       ],
       "riesgos": [
-        "Volatilidad en los precios internacionales del crudo y dudas sobre la demanda global."
+        "Alta dependencia de los precios internacionales del crudo y del riesgo político en Colombia."
       ],
       "noticias": [
-        {
-          "titulo": "Ecopetrol Group and the National Government make progress on FEPC obligations, with payments for the first three quarters of 2026 scheduled for 2027",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b227498cdae8ecbe20cd047fcbe06962a5de479b6fe12297308ae817247e7af3",
-          "fecha": "2026-12-30T13:39:00Z"
-        },
         {
           "titulo": "Ecopetrol announces the continuation of its market maker program for its shares listed on the Bolsa de Colombia during 2027",
           "fuente": "Yahoo",
@@ -80,49 +51,107 @@
       ]
     },
     {
-      "simbolo": "AAPL",
-      "nombre": "Apple",
-      "precio": 337.37,
-      "cambio_pct": -0.77,
+      "simbolo": "CIB",
+      "nombre": "Grupo Cibest / Bancolombia (ADR)",
+      "precio": 81.64,
+      "cambio_pct": -0.1,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "El negocio mantiene una base sólida de usuarios, pero el impulso inicial post-cambio de CEO se ha frenado.",
-        "El incremento en costos de memoria podría presionar los márgenes en los próximos resultados."
+        "El banco levantó su perspectiva de crecimiento de préstamos para 2026 y separó a Nequi, lo cual es positivo a largo plazo.",
+        "El precio del día casi no tuvo variación y las noticias ya son conocidas."
       ],
       "riesgos": [
-        "Múltiplos de valoración altos que dejan poco margen de error ante el siguiente reporte financiero."
+        "Cambios en las tasas de interés del Banco de la República y la volatilidad del peso colombiano."
       ],
       "noticias": [
         {
-          "titulo": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+          "titulo": "Grupo Cibest Lifts Its 2026 Loan Growth Outlook",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=7b58b0a648636e0beafe7809aaf31f57d0706ad68ee3678721c42f2cebf27273",
-          "fecha": "2027-01-01T15:12:44Z"
-        },
-        {
-          "titulo": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=39b1ebebfea240c6d1a14edfeaca811f10d914accae516d1b6ef827efc165892",
-          "fecha": "2027-01-01T17:45:43Z"
+          "url": "https://finnhub.io/api/news?id=4cd5a2773c6a68e5582f8cb9f263fb75fda72aaefcd074c2f07448a95564699c",
+          "fecha": "2026-12-31T05:36:46Z"
         }
       ]
     },
     {
-      "simbolo": "NVDA",
-      "nombre": "Nvidia",
-      "precio": 134.88,
-      "cambio_pct": -1.31,
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet (Google)",
+      "precio": 281.25,
+      "cambio_pct": -0.28,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 50,
       "razones": [
-        "Hay expectativas favorables de crecimiento de utilidades para 2027.",
-        "Cerró 2026 con debilidad y hoy cede 1.31%, por lo que aún no confirma un rebote claro."
+        "Es mencionada por algunos expertos como opción defensiva para 2027, pero el mercado hoy opera a la baja.",
+        "No hay catalizadores de corto plazo muy fuertes."
       ],
       "riesgos": [
-        "Presión por investigaciones y escrutinio legislativo en Estados Unidos."
+        "Competencia directa en búsquedas y la nube frente a la inteligencia artificial."
       ],
       "noticias": [
+        {
+          "titulo": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=da290224bb5857220908e5bf832b4c647cd1c387cf4864fd0378f607b9032e1d",
+          "fecha": "2027-01-01T22:33:29Z"
+        },
+        {
+          "titulo": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=93e32a6120bff7c028e235d68453bcfaaf8d2575bf76f24cbc7f9571c853f399",
+          "fecha": "2027-01-01T20:32:13Z"
+        },
+        {
+          "titulo": "Gemini Predicts Where Solana Could Be by the End of January",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b909a20329b561c582a53283675a8ebd3faf8dd190a31a31fb603e7768e512b6",
+          "fecha": "2027-01-01T19:46:16Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AAPL",
+      "nombre": "Apple",
+      "precio": 337.33,
+      "cambio_pct": -0.78,
+      "senal": "MANTENER",
+      "confianza": 45,
+      "razones": [
+        "Existen advertencias sobre costos de memoria y dudas de si la acción está sobrevalorada tras años de fuerte subida.",
+        "El precio bajó levemente hoy siguiendo la tendencia general del mercado."
+      ],
+      "riesgos": [
+        "Aumento en costos de producción y menor margen por la alta competencia en tecnología."
+      ],
+      "noticias": [
+        {
+          "titulo": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5c2df3b9dfc5cc29aa9d5016113625807a33770c664f8bb9819e5dd1a1f4d37c",
+          "fecha": "2027-01-01T21:06:45Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "MSFT",
+      "nombre": "Microsoft",
+      "precio": 457.31,
+      "cambio_pct": -1.05,
+      "senal": "MANTENER",
+      "confianza": 45,
+      "razones": [
+        "No hay noticias operativas de impacto inmediato para los próximos días que justifiquen una compra o venta rápida.",
+        "La acción registró una leve caída en línea con el S&P 500."
+      ],
+      "riesgos": [
+        "Concentración de la inversión en inteligencia artificial y riesgos regulatorios."
+      ],
+      "noticias": [
+        {
+          "titulo": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a36d5feea77a7fa938bd20d30773f446eac556f340ba0498c525e5acc4a9e439",
+          "fecha": "2027-01-01T22:23:00Z"
+        },
         {
           "titulo": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
           "fuente": "Yahoo",
@@ -130,26 +159,107 @@
           "fecha": "2027-01-01T19:15:01Z"
         },
         {
-          "titulo": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+          "titulo": "How Much Risk is AI Market Concentration Posing?",
           "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3fd599fbbbbab7554d6a4ede62c389f40e48f31a6fff760c729b40f0bad0583a",
-          "fecha": "2027-01-01T18:36:24Z"
+          "url": "https://finnhub.io/api/news?id=43d1332dd7fad304709fc140df610eba07588d993a3004f4153b213e0a966562",
+          "fecha": "2027-01-01T18:00:00Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "NVDA",
+      "nombre": "Nvidia",
+      "precio": 134.85,
+      "cambio_pct": -1.33,
+      "senal": "MANTENER",
+      "confianza": 45,
+      "razones": [
+        "Aunque los analistas mantienen previsiones de ingresos sólidas, persisten dudas sobre controles de exportación y ajustes futuros.",
+        "El precio cayó más de 1% hoy, reflejando toma de ganancias."
+      ],
+      "riesgos": [
+        "Alta volatilidad y dependencia de la demanda continua de chips para IA."
+      ],
+      "noticias": [
+        {
+          "titulo": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a8b1c680c5151e8455ee01b4db1e1bb3389ef7539a63ca66e81799a52cd02279",
+          "fecha": "2027-01-01T22:53:02Z"
+        },
+        {
+          "titulo": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ac3a6d49ec3d7edb5b20058fefd7d20a0d2f00b97ade580d4b1e4071cd7dd560",
+          "fecha": "2027-01-01T22:50:16Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "AMZN",
+      "nombre": "Amazon",
+      "precio": 270.02,
+      "cambio_pct": -0.67,
+      "senal": "MANTENER",
+      "confianza": 45,
+      "razones": [
+        "Se posiciona bien para el uso de agentes de IA en compras, pero falta ver cómo reabre el mercado el lunes.",
+        "El precio tuvo una baja menor sin señales claras de cambio de tendencia."
+      ],
+      "riesgos": [
+        "Desaceleración del consumo masivo y costos logísticos."
+      ],
+      "noticias": [
+        {
+          "titulo": "1 Reason to Buy Amazon Stock for the New Year",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=387376002d6363dbf94f63cb908434c3080e8e57e674320a0e05733fa2d6df94",
+          "fecha": "2027-01-01T20:50:01Z"
+        }
+      ]
+    },
+    {
+      "simbolo": "META",
+      "nombre": "Meta",
+      "precio": 703.13,
+      "cambio_pct": -0.29,
+      "senal": "MANTENER",
+      "confianza": 45,
+      "razones": [
+        "Algunos analistas la ven atractiva por menores costos de infraestructura de IA, pero enfrenta una demanda judicial en California por estafas en anuncios.",
+        "El precio bajó ligeramente hoy."
+      ],
+      "riesgos": [
+        "Problemas legales y regulaciones estrictas sobre publicidad digital y datos de usuarios."
+      ],
+      "noticias": [
+        {
+          "titulo": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=865f9888a7174b410d5099269a43ce9553144bad71d1a12a8baefa8a78b6cea5",
+          "fecha": "2027-01-01T21:05:01Z"
+        },
+        {
+          "titulo": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+          "fuente": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=1290ea4170ce059d054460d49611b07e8fdea2a083de7250eb1fcdf074612923",
+          "fecha": "2027-01-01T20:07:01Z"
         }
       ]
     },
     {
       "simbolo": "TSLA",
       "nombre": "Tesla",
-      "precio": 390.03,
-      "cambio_pct": 0.64,
+      "precio": 389.99,
+      "cambio_pct": 0.63,
       "senal": "MANTENER",
-      "confianza": 55,
+      "confianza": 40,
       "razones": [
-        "Tuvo un leve rebote hoy (+0.64%) tras un 2026 difícil para el valor de su acción.",
-        "Existen expectativas de recuperación en entregas, pero el mercado aguarda cifras confirmadas."
+        "Viene de un año difícil con caídas a pesar de crecer en ventas, aunque algunos analistas ven un posible repunte.",
+        "Es una acción altamente volátil, por lo que ante la tensión mundial es mejor esperar."
       ],
       "riesgos": [
-        "Alta volatilidad habitual y riesgo de decepción en los reportes trimestrales que se avecinan."
+        "Alta volatilidad, guerra de precios en vehículos eléctricos y dependencia de la demanda global."
       ],
       "noticias": [
         {
@@ -163,104 +273,6 @@
           "fuente": "Yahoo",
           "url": "https://finnhub.io/api/news?id=5d407d050cd0994bd5e77e521b5a5ffd8fe0f2fd40ece3c7ccaee10bad0cccf9",
           "fecha": "2027-01-01T19:03:00Z"
-        },
-        {
-          "titulo": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a6ba908a112247f7a3e17a8d481ad6f9a9b27775b1dfc88a39463359142349c9",
-          "fecha": "2027-01-01T17:50:02Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "CIB",
-      "nombre": "Grupo Cibest / Bancolombia (ADR)",
-      "precio": 81.66,
-      "cambio_pct": -0.07,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "Mejoró sus expectativas de crecimiento de cartera e independizó a Nequi.",
-        "El precio se mantuvo prácticamente plano (-0.07%), sin catalizadores inmediatos de volatilidad."
-      ],
-      "riesgos": [
-        "Sensibilidad a las tasas de interés locales y a la desaceleración del crédito de consumo."
-      ],
-      "noticias": [
-        {
-          "titulo": "Grupo Cibest Lifts Its 2026 Loan Growth Outlook",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4cd5a2773c6a68e5582f8cb9f263fb75fda72aaefcd074c2f07448a95564699c",
-          "fecha": "2026-12-31T05:36:46Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "AMZN",
-      "nombre": "Amazon",
-      "precio": 270.06,
-      "cambio_pct": -0.65,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "Fue de las empresas de mayor resiliencia en su grupo durante 2026.",
-        "El flujo de noticias del día es escaso y el retroceso del precio (-0.65%) es moderado."
-      ],
-      "riesgos": [
-        "Fuerte quema de efectivo asociada al despliegue de centros de datos de inteligencia artificial."
-      ],
-      "noticias": [
-        {
-          "titulo": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=373019e2a125d8c188b49c53454c08cae26bd7744ff28adc4ce98389e3be9d31",
-          "fecha": "2027-01-01T14:12:37Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "META",
-      "nombre": "Meta",
-      "precio": 703.17,
-      "cambio_pct": -0.29,
-      "senal": "MANTENER",
-      "confianza": 50,
-      "razones": [
-        "No cuenta con noticias operativas directas que justifiquen movimientos agresivos.",
-        "La variación diaria fue mínima (-0.29%), mostrando equilibrio temporal."
-      ],
-      "riesgos": [
-        "Iniciativas legislativas en EE.UU. para imponer límites y regulaciones más duras a la IA."
-      ],
-      "noticias": [
-        {
-          "titulo": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6faf628bffce9a71f1a1acd43c5eb2c178bbbff27fe851d8e4124a5c943b0760",
-          "fecha": "2027-01-01T15:36:44Z"
-        }
-      ]
-    },
-    {
-      "simbolo": "MSFT",
-      "nombre": "Microsoft",
-      "precio": 457.35,
-      "cambio_pct": -1.04,
-      "senal": "MANTENER",
-      "confianza": 40,
-      "razones": [
-        "No presenta noticias corporativas directas de peso en el inicio del año.",
-        "La corrección del día (-1.04%) responde a debilidad general del sector tecnológico."
-      ],
-      "riesgos": [
-        "Incertidumbre en el mercado sobre la rentabilidad a corto plazo del enorme gasto en infraestructura de IA."
-      ],
-      "noticias": [
-        {
-          "titulo": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
-          "fuente": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=373019e2a125d8c188b49c53454c08cae26bd7744ff28adc4ce98389e3be9d31",
-          "fecha": "2027-01-01T14:12:37Z"
         }
       ]
     }

@@ -2590,14 +2590,22 @@
       "senal": "MANTENER",
       "confianza": 55,
       "precio": 12.27,
-      "fecha": "2027-01-01T01:37:44Z"
+      "fecha": "2027-01-01T01:37:44Z",
+      "precio_final": 12.27,
+      "cambio_pct": 0.0,
+      "fecha_evaluacion": "2027-01-02T01:59:14Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "GOOGL",
       "senal": "MANTENER",
       "confianza": 50,
       "precio": 281.25,
-      "fecha": "2027-01-01T01:37:44Z"
+      "fecha": "2027-01-01T01:37:44Z",
+      "precio_final": 281.25,
+      "cambio_pct": 0.0,
+      "fecha_evaluacion": "2027-01-02T01:59:14Z",
+      "resultado": "acierto"
     },
     {
       "simbolo": "SPY",
@@ -2654,18 +2662,32 @@
       "confianza": 40,
       "precio": 457.35,
       "fecha": "2027-01-01T20:48:56Z"
+    },
+    {
+      "simbolo": "EC",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 12.27,
+      "fecha": "2027-01-02T01:59:14Z"
+    },
+    {
+      "simbolo": "GOOGL",
+      "senal": "MANTENER",
+      "confianza": 50,
+      "precio": 281.25,
+      "fecha": "2027-01-02T01:59:14Z"
     }
   ],
   "estadisticas": {
-    "total": 235,
-    "aciertos": 120,
-    "porcentaje": 51.1,
+    "total": 237,
+    "aciertos": 122,
+    "porcentaje": 51.5,
     "pendientes": 10,
     "por_senal": {
       "MANTENER": {
-        "total": 192,
-        "aciertos": 98,
-        "porcentaje": 51.0
+        "total": 194,
+        "aciertos": 100,
+        "porcentaje": 51.5
       },
       "VENDER": {
         "total": 9,
